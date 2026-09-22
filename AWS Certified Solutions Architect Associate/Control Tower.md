@@ -1,0 +1,14 @@
+> 💡 Concepto: Tu mejor herramienta para governance y compliance para un entorno de multi-cuentas en AWS basado en las mejores prácticas.
+
+- 🌍 **Alcance (Scope)**
+	- [x] 🌐 Global (Regional)
+	- [ ] 🔒 AZ Locked (Atrapado en la Zona)
+- 🔑 **Keywords (Gatillos)**
+	- [ ] **Organizations -** Usa organizations para crear cuentas
+	- [ ] **Guardrails -** Es el secreto de este servicio, son guardias que te ayudan a controlar el estado de los usuarios IAM, en este caso son 2:
+		- **Preventive Guardrail:** Usa SCPs (Service Control Policies) y te permite por ejemplo restringir a todas tus cuenta ciertas regiones.
+		- **Detective Guardrail:** Te permite por ejemplo (usando Config) rastrear recursos sin tags.
+
+☠️ La Trampa (Exam Hint):
+
+Te permite usa SNS para enviar notificaciones a un admin por ejemplo si se intenta violar alguna restricción (pero SNS puede enviar a cualquier servicio por lo que puede hasta invocar una función lambda).

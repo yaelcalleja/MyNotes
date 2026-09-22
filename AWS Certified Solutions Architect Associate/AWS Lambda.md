@@ -1,0 +1,18 @@
+> 💡 Concepto: Ejecuta tu código sin necesidad de crear un servidor para ello (Serverless).
+
+- 🌍 **Alcance (Scope)**
+	- [x] 🌐 Global (Regional)
+	- [ ] 🔒 AZ Locked (Atrapado en la Zona)
+- 🔑 **Keywords (Gatillos)**
+	- [ ] **Timer needed -** Cuando usemos lambda para ejecutar cualquier código tenemos que considerar que lambda no puede durar más de 15 min ejecutándose.
+	- [ ] **On demand feature -** Solo se ejecutará (y pagarás) cuando lambda sea invocado, de otra forma no se mantendrá en ejecución (principal diferencia con una instancia EC2).
+	- [ ] **Benefits -** Integrado a los distintos servicios de AWS, con capacidad de correr muchos lenguajes de programación, fácil de monitorear con CloudWatch, fácil obtención de mayores recursos por función.
+	- [ ] **Reserved Concurrency -** Le dices el límite de funciones lambda a AWS y funcionará como una válvula de presión frente a tus apps, limitando la cantidad de funciones disponibles.
+	- [ ] **Provisioned Concurrency -** Le pides a AWS que siempre tenga lista una cantidad de funciones Lambda para lo que sea necesario y así evitas el cold start
+	- [ ] **Snap Start -** Mejora el rendimiento de nuestras funciones que usen los lenguajes nativos (python, java y .NET) realizando un pre inicio de nuestra app para evitar ese tiempo de ejecución.
+
+☠️ La Trampa (Exam Hint):
+
+- Si tu app requiere más de 15 min de ejecución, entonces Lambda **NO** es la solución.
+- Si tu app requiere arriba de 10 GB para su ejecución, entonces Lambda **NO** es la solución.
+- Si tu app necesita de un archivo mayor a 10 GB, entonces Lambda **NO** es la solución.

@@ -1,0 +1,255 @@
+{
+  "main": {
+    "id": "9063e1ce7252c8bb",
+    "type": "split",
+    "children": [
+      {
+        "id": "60056b60f57188c4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8a174fef5cdd28ef",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AWS Certified Solutions Architect Associate/🐕 Amazon GuardDuty.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "🐕 Amazon GuardDuty"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4ed2f17d7f2b3535",
+    "type": "split",
+    "children": [
+      {
+        "id": "650fb77277bb5806",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "28a85eafb5f5a648",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "4da8614525cc1f06",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "d0e511aa90a79711",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "eb7e5aaaed1a07e0",
+    "type": "split",
+    "children": [
+      {
+        "id": "98d6695319f52fe5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "15efca4f5b96b030",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "AWS CLI Troubleshooting.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "20d147eeb159e85b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "AWS CLI Troubleshooting.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "bf78ed79bc633b7a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "869bf757277c7e21",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "5d5b118cf37ea792",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "AWS CLI Troubleshooting.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          },
+          {
+            "id": "456f9124bd5b6b55",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false,
+      "obsidian-importer:Importar notas": false,
+      "obsidian-excalidraw-plugin:Nuevo Bosquejo": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "8a174fef5cdd28ef",
+  "lastOpenFiles": [
+    "AWS Certified Solutions Architect Associate/🏰 Arquitectura Anti-DDoS en AWS.md",
+    "AWS Certified Solutions Architect Associate/🐕 Amazon GuardDuty.md",
+    "AWS Certified Solutions Architect Associate/🎯 AWS Firewall Manager.md",
+    "AWS Certified Solutions Architect Associate/🛡️ AWS Shield (Protección DDoS).md",
+    "AWS Certified Solutions Architect Associate/🛡️ AWS WAF (Web Application Firewall).md",
+    "AWS Certified Solutions Architect Associate/🔐 AWS CloudHSM (Hardware Security Module).md",
+    "AWS Certified Solutions Architect Associate/🛡️ AWS Certificate Manager (ACM).md",
+    "Sin título.md",
+    "AWS CLI Troubleshooting.md",
+    "Python Troubleshooting.md",
+    "Universidad de Guadalajara/SEM4.md",
+    "Universidad de Guadalajara/Universidad de Guadalajara.md",
+    "step.jpg",
+    "AWS Certified Solutions Architect Associate/Textract.md",
+    "People.md",
+    "AWS Certified Solutions Architect Associate/Storage Gateway.md",
+    "AWS Certified Solutions Architect Associate/SSM Parameter Store.md",
+    "AWS Certified Solutions Architect Associate/SQS (Simple Queue Service).md",
+    "AWS Certified Solutions Architect Associate/SNS (Simple Notification Service).md",
+    "AWS Certified Solutions Architect Associate/Security Groups (Firewall).md",
+    "AWS Certified Solutions Architect Associate/S3 Storage Lens.md",
+    "AWS Certified Solutions Architect Associate/S3 Storage Classes.md",
+    "AWS Certified Solutions Architect Associate/S3 Replication Encryption.md",
+    "AWS Certified Solutions Architect Associate/S3 Pre-signed URL’s.md",
+    "AWS Certified Solutions Architect Associate/S3 Object Lock.md",
+    "AWS Certified Solutions Architect Associate/S3 Object Lambda.md",
+    "AWS Certified Solutions Architect Associate/S3 Object Encryption.md",
+    "image 10.png",
+    "image.png",
+    "image 1.png",
+    "DynamoDB.png",
+    "AWS Certified Solutions Architect Associate/Imagenes",
+    "Sin nombre",
+    "Amazon_Lambda_architecture_logo.svg.png",
+    "image 15.png",
+    "image 13.png",
+    "image 12.png",
+    "image 9.png",
+    "Universidad de Guadalajara/SEM4/Seguridad de aplicaciones web y móviles/2 Seguridad en aplicaciones web",
+    "Universidad de Guadalajara/SEM4/Seguridad de aplicaciones web y móviles/1 Introducción",
+    "Universidad de Guadalajara/SEM4/Seguridad de aplicaciones web y móviles",
+    "Universidad de Guadalajara/SEM4/Planificación y Conducción de Auditorías",
+    "Universidad de Guadalajara/SEM4/Topicos Avanzados en Privacidad de Datos",
+    "Universidad de Guadalajara/SEM4",
+    "People",
+    "Universidad de Guadalajara"
+  ]
+}

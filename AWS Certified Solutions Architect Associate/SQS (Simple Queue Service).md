@@ -1,0 +1,15 @@
+> 💡 Concepto: Maneja las queue’s dentro de AWS buscando ofrecer un espacio donde la información sea llamada como sea requerida.
+> 
+> - [x] 🌐 Global (Regional)
+> - [ ] 🔒 AZ Locked (Atrapado en la Zona)
+
+- 🔑 **Keywords (Gatillos)**
+	- [ ] **Queue -** Es una cola de espera, las peticiones que se hacen y que no son procesadas en el momento se mandan a la cola.
+	- [ ] **Almacén de mensajes -** Funciona como un almacén para poder recibir mensajes, los “producer” lo dejan en SQS y los “consumer” necesitan hacer un pull (jalar) para recibirlos.
+	- [ ] **The biggest small -** Puedes enviar cuantos mensajes que quieras a la queue, pero con un límite de 1024 kb de tamaño cada uno.
+	- [ ] **ASG friendly -** Nos permite escalar horizontalmente la cantidad de consumers (por ejemplo instancias EC2) para procesar todos los mensajes.
+
+☠️ La Trampa (Exam Hint):
+
+- Cuando en el examen se habla acerca de una arquitectura frágil, que se satura, que pierde datos cuando hay picos de tráfico, etc. Usualmente estamos hablando de que necesita decouple application e inmediatamente pensamos en SQS.
+- Cada mensaje dentro de SQS tiene un timeout, es decir, que cuando alguien jala el mensaje, por ese tiempo de timeout será invisible para los demás, pero al finalizar ese tiempo se regresará a la queue.

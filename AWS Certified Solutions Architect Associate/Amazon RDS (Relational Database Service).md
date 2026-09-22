@@ -1,0 +1,26 @@
+> 💡 Concepto: Servicio gestionado para bases de datos SQL. Tú te enfocas en el esquema y los datos; AWS se encarga de la infraestructura (Updates, Backups, Parches).
+
+🏆 **Beneficios (vs. DB en EC2)**
+
+- [ ] 🛠️ **Automated Patching:** El SO se actualiza solo.
+- [ ] 📸 **Backups:** Continuos y automáticos (Point-in-time restore).
+- [ ] 📊 **Monitoring:** Dashboards integrados con CloudWatch.
+- [ ] 🧱 **Storage Auto Scaling:** Si te quedas sin espacio, crece solo (tú pones el límite máximo).
+- [ ] 🏗️ **Multi-AZ:** Para sobrevivir si se cae una zona.
+
+🐬 **Motores Soportados (Engines)**
+
+- PostgreSQL
+- MySQL
+- MariaDB
+- Oracle
+- Microsoft SQL Server
+- IBM Db2
+- **Aurora** (El rey, compatible con MySQL/Postgres).
+
+☠️ La Trampa (Exam Hint):
+
+- **NO TIENE SSH:** Como es un servicio gestionado, **nunca** puedes entrar por consola al servidor. Si necesitas SSH, debes usar EC2.
+- **Multi-AZ vs Read Replicas:**
+	- **Multi-AZ:** Es **Síncrono** (Sync). Se usa para **Disaster Recovery** (Alta Disponibilidad).
+	- **Read Replicas:** Es **Asíncrono** (Async). Se usa para **Escalabilidad** (Mejorar rendimiento de lectura).

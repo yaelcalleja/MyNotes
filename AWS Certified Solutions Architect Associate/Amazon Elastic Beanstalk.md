@@ -1,0 +1,26 @@
+> 💡 Concepto: El "Piloto Automático" o el "Armador de Arquitecturas". Es un servicio **PaaS** (Platform as a Service) centrado en el desarrollador. Solo subes tu código y AWS provisiona toda la infraestructura (EC2, ASG, ELB, RDS) por ti.
+
+- 🌍 **Alcance (Scope)**
+	- [x] 📍 **Regional:** Tu entorno de Beanstalk vive en una región específica.
+	- [ ] 🔒 AZ Locked (Atrapado en la Zona)
+- 🔑 **Keywords (Gatillos)**
+	- [ ] **PaaS (Platform as a Service):** La palabra clave definitiva.
+	- [ ] **Developer Focused:** Si la pregunta dice "los desarrolladores no quieren administrar servidores", la respuesta es EB.
+	- [ ] **Upload code only:** Solo te preocupas por la aplicación, AWS maneja el aprovisionamiento.
+	- [ ] **Full Control:** A diferencia de otros servicios cerrados, en EB **sí** conservas el control total de las instancias EC2 subyacentes.
+
+☠️ La Trampa (Exam Hint):
+
+**El precio.**
+
+Te van a preguntar cuánto cuesta Elastic Beanstalk.
+
+**Respuesta:**
+
+Elastic Beanstalk es
+
+**100% GRATIS**
+
+. Solo pagas por los recursos que crea por debajo (las EC2, el Load Balancer, la base de datos).
+
+El servicio de "armado" no tiene costo extra.

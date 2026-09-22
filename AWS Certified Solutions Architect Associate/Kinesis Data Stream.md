@@ -1,0 +1,18 @@
+> 💡 Concepto: Tu recolector y almacenista de datos en tiempo real.
+
+- 🌍 **Alcance (Scope)**
+	- [x] 🌐 Global (Regional)
+	- [ ] 🔒 AZ Locked (Atrapado en la Zona)
+- 🔑 **Keywords (Gatillos)**
+	- [ ] **Real Time Data -** Cualquier suceso que está sucediendo en el momento, por ejemplo:
+		- Dispositivos IoT.
+		- Clicks específicos.
+		- Logs y métricas sucediendo en el momento.
+	- [ ] **Queue On-Live -** Esta herramienta almacena dichas interacciones por parte del “producer” en tiempo real y se las pasa a cualquier “consumer” que sea responsable de atender dicha interacción.
+	- [ ] **Shard Condition -** Para poder usar Kinesis, usamos lo que es un “shard”, es decir un bloque de información que puede u obtener 1000 records por segudo (1MB/s) o sacar 2000 records por segundo (2MB/s). Y claro que se paga por shard provisionado por hora ajustando **manualmente** la cantidad de shards.
+	- [ ] **On-demand -** Si queremos pagar solo por lo que usamos existe esta opción que nos permite una capacidad de 4000 records por segundo (4 MB/s) y pagas por stream, por hora y por salida y entrada de data por GB
+
+☠️ La Trampa (Exam Hint):
+
+- Este servicio tiene que venir a tu mente en cuanto escuches en el examen “información en tiempo real”.
+- La data se retiene desde que se subió hasta 365 días, tiene la capacidad para “re-procesar” la data por los consumers, no puedes borrar la data de Kinesis hasta que expire, hasta 10 MiB de data, la data se ordena garantizando el mismo “Partition ID”

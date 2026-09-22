@@ -1,0 +1,22 @@
+> 💡 Concepto: El rendimiento de partida para los buckets de S3
+
+- ㊙ Conceptos **(Concepts)**
+	- [ ] ⬇️**GET/HEAD**: Son conceptos de request methods para HTTP;
+		- **GET**: Pide un recurso especifico de la pagina.
+		- **HEAD:** Muy similar a GET pero el recurso lo obtienes sin “respond body”
+	- [ ] ⬆️ **PUT/COPY/POST/DELETE:** Son conceptos de request methods para HTTP;
+		- **PUT:** Reemplaza el recurso solicitado con el “request content”.
+		- **COPY:** Copia el recurso especificado.
+		- **POST:** Invoca a una entidad al recurso especifico normalmente causando cambios en el estado o efectos secundarios en el servidor.
+		- **DELETE:** Borra el recurso especificado.
+- 🔑 **Keywords (Gatillos)**
+	- [ ] **The 35-55 Rule:** Para los prefijos se pueden realizar 3,500 PUT y 5,500 GET por segundo
+	- [ ] **Prefix:** Es todo lo que se encuentra entre el bucket y el objeto (el PATH básicamente).
+	- [ ] **Multi-Part upload:** Divide y vencerás, para subir un archivo de forma rápida conviertes el archivo grande en archivos pequeños y posteriormente los subes para regresar al tamaño original.
+	- [ ] **S3 Transfer Acceleration:** El mirror de la nube, transfiere tu archivo desde una localización lejana hacia una edge location de CloudFront cercana al usuario y posteriormente ese servidor lo reenvía a tu localización por una red privada.
+	- [ ] **S3 Byte-Range Fetches:** Es la version de descarga de Multi-Part upload, permite descargar archivos de forma optimizada con divide y vencerás. Ademas permite descargar pedazos específicos del archivo.
+
+☠️ La Trampa (Exam Hint):
+
+- **Multi-Part Upload:** Se recomienda para archivos arriba de 100 MB y se debe usar para archivos arriba de 5 GB.
+- **S3 Transfer Acceleration:** Admite subir archivos con “Multi-Part Upload”
