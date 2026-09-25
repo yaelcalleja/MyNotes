@@ -1,0 +1,28 @@
+# ==========================================
+# Carpetas y notas privadas a ignorar
+# ==========================================
+Universidad de Guadalajara/
+
+# ==========================================
+# Archivos de Obsidian
+# ==========================================
+# Ignorar el estado del área de trabajo (pestañas abiertas)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspace.json.bak
+.obsidian/core-plugins-migration.json
+
+# Ignorar la papelera interna de Obsidian
+.trash/
+
+# ==========================================
+# Archivos del Sistema Operativo
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
