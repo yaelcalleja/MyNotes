@@ -1,0 +1,15 @@
+- **¿Qué es?**
+    
+    - Es una conexión de red directa y privada entre dos VPCs.
+        
+    - El tráfico viaja por el backbone privado de AWS (nunca toca el internet público).
+        
+    - **No discrimina:** Funciona entre VPCs de la misma región, distintas regiones (Cross-Region) y hasta distintas cuentas de AWS (Cross-Account).
+        
+- **Reglas de ORO para el examen:**
+    
+    - **Cero Overlapping CIDRs:** Si ambas VPCs tienen el rango `10.0.0.0/16`, AWS te va a mandar a volar. No puedes hacer peering con redes que tengan IPs superpuestas.
+        
+    - **NO es Transitivo:** A -> B y B -> C **NO** significa A -> C. Si quieres que A hable con C, tienes que crear un peering directo entre ellos.
+        
+    - **La conexión no es mágica:** Después de aceptar el Peering (el estado cambia a _Active_), **TIENES** que ir a las **Route Tables** de ambas VPCs y agregar la ruta apuntando al Peering Connection (empieza con `pcx-...`). Si no actualizas las rutas, no hay comunicación.
