@@ -26,3 +26,9 @@ Universidad de Guadalajara/
 ehthumbs.db
 Thumbs.db
 desktop.ini
+
+
+
+
+# Ignore Smart Environment folder
+.smart-env

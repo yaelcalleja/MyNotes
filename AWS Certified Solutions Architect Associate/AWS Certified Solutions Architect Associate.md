@@ -695,37 +695,37 @@ Nuestro servicio de IAM se encargara de crear un usuario en cualquier instancia 
 
 Notas de estudio:
 
-[[IAM (Identity and Access Management)]]
+[[👤 IAM (Identity and Access Management)]]
 
-[[EC2 (Elastic Compute Cloud)]]
+[[🖧 EC2 (Elastic Compute Cloud)]]
 
-[[EC2 Purchasing Options]]
+[[🖧 EC2 Purchasing Options]]
 
-[[EC2 Instance Store]]
+[[🖧 EC2 Instance Store]]
 
-[[Security Groups (Firewall)]]
+[[🖧 Security Groups (Firewall)]]
 
-[[EBS (Elastic Block Store)]]
+[[🖧 EBS (Elastic Block Store)]]
 
-[[EBS Snapshots]]
+[[🖧 EBS Snapshots]]
 
-[[AMI (Amazon Machine Image)]]
+[[🖧 AMI (Amazon Machine Image)]]
 
-[[EBS Volumes Types (Hard Drives)]]
+[[🖧 EBS Volumes Types (Hard Drives)]]
 
-[[EBS Encryption & Multi-Attach]]
+[[🖧 EBS Encryption & Multi-Attach]]
 
-[[EFS (Elastic File System)]]
+[[🖧 EFS (Elastic File System)]]
 
-[[EFS Performance & Modes]]
+[[🖧 EFS Performance & Modes]]
 
 [[ELB & ASG (High Availability)]]
 
-[[Amazon RDS (Relational Database Service)]]
+[[🗃️ Amazon RDS (Relational Database Service)]]
 
-[[Amazon Aurora (High Performance)]]
+[[🗃️ Amazon Aurora (High Performance)]]
 
-[[Amazon ElastiCache]]
+[[🗃️ Amazon ElastiCache]]
 
 [[Caching Patterns (Estrategias)]]
 
@@ -733,178 +733,178 @@ Notas de estudio:
 
 [[Amazon Elastic Beanstalk]]
 
-[[Amazon S3 buckets]]
+[[🪣 Amazon S3 buckets]]
 
-[[S3 Storage Classes]]
+[[🪣 S3 Storage Classes]]
 
-[[S3 Express Zone]]
+[[🪣 S3 Express Zone]]
 
-[[S3 Lifecycle Rules]]
+[[🌐 S3 Lifecycle Rules]]
 
-[[S3 Event notification]]
+[[🌐 S3 Event notification]]
 
-[[S3 Baseline Performance]]
+[[🌐 S3 Baseline Performance]]
 
-[[S3 Batch Operations]]
+[[🌐 S3 Batch Operations]]
 
-[[S3 Storage Lens]]
+[[🌐 S3 Storage Lens]]
 
-[[S3 Object Encryption]]
+[[🔑 S3 Object Encryption]]
 
-[[Amazon S3 CORS]]
+[[🔑 Amazon S3 CORS]]
 
-[[S3 MFA Delete]]
+[[🔑 S3 MFA Delete]]
 
-[[S3 Access Logs]]
+[[🔑 S3 Access Logs]]
 
-[[S3 Pre-signed URL’s]]
+[[🔑 S3 Pre-signed URL’s]]
 
-[[S3 Glacier Vault Lock]]
+[[🔑 S3 Glacier Vault Lock]]
 
-[[S3 Object Lock]]
+[[🔑 S3 Object Lock]]
 
-[[S3 Access Points]]
+[[🔑 S3 Access Points]]
 
-[[S3 Object Lambda]]
+[[🔑 S3 Object Lambda]]
 
-[[AWS CloudFront]]
+[[🌎 AWS CloudFront]]
 
-[[CloudFront ALB-EC2 Origin]]
+[[🌎 CloudFront ALB-EC2 Origin]]
 
-[[CloudFront Geo Restriction]]
+[[🌎 CloudFront Geo Restriction]]
 
-[[CloudFront Cache Invalidation]]
+[[🌎 CloudFront Cache Invalidation]]
 
-[[AWS Global Accelerator]]
+[[🌎 AWS Global Accelerator]]
 
-[[AWS Snowball]]
+[[💿 AWS Snowball]]
 
-[[FSX (File System “x”)]]
+[[💿 FSX (File System “x”)]]
 
-[[Storage Gateway]]
+[[💿 Storage Gateway]]
 
-[[AWS Transfer Family]]
+[[💿 AWS Transfer Family]]
 
-[[AWS DataSync]]
+[[💿 AWS DataSync]]
 
-[[SQS (Simple Queue Service)]]
+[[⛓️‍💥 SQS (Simple Queue Service)]]
 
-[[SNS (Simple Notification Service)]]
+[[⛓️‍💥 SNS (Simple Notification Service)]]
 
-[[Kinesis Data Stream]]
+[[⛓️‍💥 Kinesis Data Stream]]
 
-[[Data Firehose]]
+[[⛓️‍💥 Data Firehose]]
 
-[[MQ]]
+[[⛓️‍💥 MQ]]
 
-[[ECS (Elastic Container Service)]]
+[[🧊 ECS (Elastic Container Service)]]
 
-[[ECS extras]]
+[[🧊 ECS extras]]
 
-[[ECS architectures]]
+[[🧊 ECS architectures]]
 
-[[ECR (Elastic Container Registry)]]
+[[🧊 ECR (Elastic Container Registry)]]
 
-[[EKS (Elastic Kubernetes Service)]]
+[[🧊 EKS (Elastic Kubernetes Service)]]
 
-[[EKS extras]]
+[[🧊 EKS extras]]
 
-[[AWS App Runner]]
+[[🧊 AWS App Runner]]
 
-[[AWS App2Container (A2C)]]
+[[🧊 AWS App2Container (A2C)]]
 
-[[AWS Lambda]]
+[[⚡ AWS Lambda]]
 
-[[Lambda extras]]
+[[⚡ Lambda extras]]
 
-[[AWS DynamoDB]]
+[[⚡ AWS DynamoDB]]
 
-[[DynamoDB extras]]
+[[⚡ DynamoDB extras]]
 
-[[API Gateway]]
+[[⚡ API Gateway]]
 
-[[AWS Steps Functions]]
+[[⚡ AWS Steps Functions]]
 
-[[Amazon Cognito]]
+[[⚡ Amazon Cognito]]
 
-[[DB Choosing part 1]]
+[[🗃️ DB Choosing part 1]]
 
-[[DB Choosing part 2]]
+[[🗃️ DB Choosing part 2]]
 
-[[Amazon Athena]]
+[[📉 Amazon Athena]]
 
-[[Amazon Redshift]]
+[[📉 Amazon Redshift]]
 
-[[OpenSearch Service]]
+[[📉 OpenSearch Service]]
 
-[[EMR (Elastic MapReduce)]]
+[[📉 EMR (Elastic MapReduce)]]
 
-[[AWS Glue]]
+[[📉 AWS Glue]]
 
-[[AWS Lake Formation]]
+[[📉 AWS Lake Formation]]
 
-[[Amazon Managed Service for Apache Flink]]
+[[📉 Amazon Managed Service for Apache Flink]]
 
-[[MSK (Managed Streaming for Apache Kafka)]]
+[[📉 MSK (Managed Streaming for Apache Kafka)]]
 
-[[Amazon Rekognition]]
+[[🤖 Amazon Rekognition]]
 
-[[Amazon Transcribe]]
+[[🤖 Amazon Transcribe]]
 
-[[Amazon Polly]]
+[[🤖 Amazon Polly]]
 
-[[Amazon Lex & Connect]]
+[[🤖 Amazon Lex & Connect]]
 
-[[Amazon Comprehend]]
+[[🤖 Amazon Comprehend]]
 
-[[Amazon Comprehend Medical]]
+[[🤖 Amazon Comprehend Medical]]
 
-[[Amazon SageMaker AI]]
+[[🤖 Amazon SageMaker AI]]
 
-[[Amazon Kendra]]
+[[🤖 Amazon Kendra]]
 
-[[Amazon Personalize]]
+[[🤖 Amazon Personalize]]
 
-[[Textract]]
+[[🤖 Textract]]
 
-[[Amazon CloudWatch Metrics]]
+[[👀 Amazon CloudWatch Metrics]]
 
-[[Amazon CloudWatch Logs]]
+[[👀 Amazon CloudWatch Logs]]
 
-[[Amazon CloudWatch Agents]]
+[[👀 Amazon CloudWatch Agents]]
 
-[[Amazon CloudWatch Alarms]]
+[[👀 Amazon CloudWatch Alarms]]
 
-[[Amazon EventBridge]]
+[[👀 Amazon EventBridge]]
 
-[[Amazon CloudWatch Insights]]
+[[👀 Amazon CloudWatch Insights]]
 
-[[Amazon CloudTrail]]
+[[👀 Amazon CloudTrail]]
 
-[[AWS Config]]
+[[👀 AWS Config]]
 
-[[AWS Organizations]]
+[[👤 AWS Organizations]]
 
-[[IAM - Advanced Policies]]
+[[👤 IAM - Advanced Policies]]
 
-[[IAM - Policy Evaluation Logic]]
+[[👤 IAM - Policy Evaluation Logic]]
 
-[[IAM Identity Center]]
+[[👤 IAM Identity Center]]
 
-[[AWS Directory Services]]
+[[👤 AWS Directory Services]]
 
-[[Control Tower]]
+[[👤 Control Tower]]
 
-[[KMS (Key Management Service)]]
+[[🛡️ KMS (Key Management Service)]]
 
-[[KMS Multi-Region keys]]
+[[🛡️ KMS Multi-Region keys]]
 
-[[S3 Replication Encryption]]
+[[🛡️ S3 Replication Encryption]]
 
-[[Encrypted AMI Sharing Process]]
+[[🛡️ Encrypted AMI Sharing Process]]
 
-[[SSM Parameter Store]]
+[[🛡️ SSM Parameter Store]]
 
-[[AWS Secrets Manager]]
+[[🛡️ AWS Secrets Manager]]
 
 [[🛡️ AWS Certificate Manager (ACM)]]
