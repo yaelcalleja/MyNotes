@@ -8,6 +8,8 @@
 	- [ ] **Almacén de mensajes -** Funciona como un almacén para poder recibir mensajes, los “producer” lo dejan en SQS y los “consumer” necesitan hacer un pull (jalar) para recibirlos.
 	- [ ] **The biggest small -** Puedes enviar cuantos mensajes que quieras a la queue, pero con un límite de 1024 kb de tamaño cada uno.
 	- [ ] **ASG friendly -** Nos permite escalar horizontalmente la cantidad de consumers (por ejemplo instancias EC2) para procesar todos los mensajes.
+	- [ ] **DLQ** - Dead Letter Queue es una cola secundaria de SQS que funciona como un espacio para los mensajes que no pudieron ser procesados (usualmente usado con lambda) .
+	- [ ] **MRC -** maxReceiveCount es una función de SQS que te permite hacer un límite máximo de intentos, en caso de exceder el máximo de intentos, los mensajes se mandan a una DLQ para evitar una **Poison Pill**.
 
 ☠️ La Trampa (Exam Hint):
 
