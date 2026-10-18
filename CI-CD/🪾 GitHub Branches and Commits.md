@@ -15,3 +15,5 @@ Los commits son los punteros que miran hacia atrás (ancestros) y las branch una
 - El concepto de branches lo definimos como una etiqueta nombrada (puntero) ex; 'main', que apunta a el commit más reciente de su linea de commits. 
 - Por eso, cuando creamos una branch nueva, lo que hacemos es tomar esa linea de commits, crear una nueva etiqueta ex; 'feature', y comenzar a crear nuestros commits sobre esa etiqueta. 
 - En cada repositorio existe una branch que es la predeterminada (suele ser 'main') de la que parten el resto de ramas.
+
+Entonces
