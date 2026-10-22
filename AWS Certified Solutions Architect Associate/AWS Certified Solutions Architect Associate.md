@@ -908,3 +908,129 @@ Notas de estudio:
 [[🛡️ AWS Secrets Manager]]
 
 [[🛡️ AWS Certificate Manager (ACM)]]
+
+[[🔩 Amazon Pinpoint]]
+
+[[🔩 AWS Instance Scheduler]]
+
+[[🔩 AWS AppFlow (El puente hacia los SaaS)]]
+
+[[🔑 S3 Object Encryption]]
+
+[[🔑 S3 Object Lambda]]
+
+[[🔑 S3 Object Lock]]
+
+[[🔑 S3 Pre-signed URL’s]]
+
+[[🛡️ S3 Replication Encryption]]
+
+[[🪣 S3 Storage Classes]]
+
+[[🛡️ Amazon GuardDuty]]
+
+[[🚨 Migraciones de Datos a Gran Escala]]
+
+[[🚨 AWS Backup]]
+
+[[🚨 VMware Cloud on AWS]]
+
+[[🚨 Migrando a Amazon Aurora]]
+
+[[🚨 Disaster Recovery (DR) en AWS]]
+
+[[🚨 AWS Elastic Disaster Recovery (DRS)]]
+
+[[🌩️ VPC Peering]]
+
+[[🌩️ NAT Gateway]]
+
+[[🌩️ VPC Flow Logs]]
+
+[[🌩️ VPC & CIDR Blocks]]
+
+[[🌩️Default VPC y Subnets]]
+
+[[🌩️ Subnets, AZs y Ruteo]]
+
+[[🌩️ VPC Traffic Mirroring]]
+
+[[🌩️ Internet Gateway (IGW)]]
+
+[[🌩️ AWS Direct Connect (DX)]]
+
+[[🌩️ AWS Transit Gateway (TGW)]]
+
+[[🌩️ NAT Instance (La reliquia)]]
+
+[[🌩️ AWS Network Firewall & WAF]]
+
+[[🌩️ Site-to-Site VPN & CloudHub]]
+
+[[🌩️ Regional NAT Gateway (RNAT)]]
+
+[[🌩️ VPC Endpoints (AWS PrivateLink)]]
+
+[[🌩️ Bastion Hosts & Security Groups]]
+
+[[🌩️ VPC FinOps & Data Transfer Costs]]
+
+[[🌩️ IPv6 y Egress-Only Internet Gateway]]
+
+[[🌩️ NACLs vs Security Groups & Ephemeral Ports]]
+
+[[🔩 AWS Batch]]
+
+[[📢 Fan Out Pattern]]
+
+[[🚫 Blocking IP address]]
+
+[[📩 Message Process]]
+
+[[🔩 AWS Outposts]]
+
+[[Caching Patterns (Estrategias)]]
+
+[[💾 Caching Strategies]]
+
+[[🛡️ AWS WAF (Web Application Firewall)]]
+
+[[⚡ High Performance Computing]]
+
+[[🛡️ AWS Macie]]
+
+[[🔩 AWS Systems Manager (SSM) - Session Manager]]
+
+[[🔩 AWS Systems Manager (SSM) - Gestión de Flotas]]
+
+[[🛡️ Amazon Inspector]]
+
+[[🔩 AWS Cost Explorer (El dashboard para FinOps)]]
+
+[[🛡️ AWS Firewall Manager]]
+
+[[🛡️ AWS CloudHSM (Hardware Security Module)]]
+
+[[🛢️ S3 Storage Mechanism]]
+
+[[🪝 Intercept API Calls]]
+
+[[🚨 Servicios Híbridos y Migración (On-Premise a AWS)]]
+
+[[🚨 AWS Database Migration Service (DMS)]]
+
+[[🔩 AWS Cost Anomaly Detection]]
+
+[[🛡️ Arquitectura Anti-DDoS en AWS]]
+
+[[🔩 IAM PassRole con CloudFormation]]
+
+[[🔩 Amazon SES (Simple Email Service)]]
+
+[[🔔 S3 Event Notification (SQS, SNS, λ)]]
+
+[[🛡️ AWS Shield (Protección DDoS)]]
+
+[[🚀 Arquitectura para High Performance Computing (HPC)]]
+
+[[]]
