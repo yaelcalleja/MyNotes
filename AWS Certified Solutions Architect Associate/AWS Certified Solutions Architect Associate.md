@@ -1033,4 +1033,5 @@ Notas de estudio:
 
 [[🚀 Arquitectura para High Performance Computing (HPC)]]
 
-[[]]
+[[🔩 AWS CloudFormation (El "Terraform" de AWS)]]
+

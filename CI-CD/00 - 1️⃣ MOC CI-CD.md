@@ -1,0 +1,25 @@
+---
+tags:
+  - ci-cd
+  - github
+  - ansible
+  - workflow
+  - moc
+aliases:
+  - Índice CI/CD
+---
+#  🪾 MOC: CI-CD
+
+Mapa completo de como funciona el *CI/CD* y sus aplicaciones.
+
+## Sección: Github
+
+-  [[01 - 🪾 GitHub Branches and Commits]]
+-  [[02 - 🫱🏼‍🫲🏿 Merge y pull request]]
+
+## Sección: Idempotencia
+
+- [[03 - ☑️ Estado deseado y --check]]
+- [[05 - 🔁 Workflow]]
+## Sección: Seguridad
+-  [[04 - 🔐 Candado y llave (Public keys and Private keys)]]

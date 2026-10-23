@@ -1,5 +1,5 @@
 ###### 💡 **Idea inicial:** 
-En el pipeline que diseñaremos, en la fase de CI buscaremos que nuestro script de IaC sea evaluado para despliegue y después, en el [[🫱🏼‍🫲🏿 Merge y pull request#🔄 Merge|merge]], se realice la ejecución de dicho script directamente hacia nuestra infraestructura (CD) por medio de [[🔐 Candado y llave (Public keys and Private keys)|ssh]].
+En el pipeline que diseñaremos, en la fase de CI buscaremos que nuestro script de IaC sea evaluado para despliegue y después, en el [[02 - 🫱🏼‍🫲🏿 Merge y pull request#🔄 Merge|merge]], se realice la ejecución de dicho script directamente hacia nuestra infraestructura (CD) por medio de [[04 - 🔐 Candado y llave (Public keys and Private keys)|ssh]].
 
 
 >[!NOTE]
