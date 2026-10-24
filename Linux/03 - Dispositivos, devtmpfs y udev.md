@@ -67,3 +67,18 @@ Antiguamente, los nodos en `/dev` eran estáticos (creados a mano con `mknod`), 
    ──► udevd recibe el uevent y lee metadatos en /sys
    ──► udevd aplica permisos y crea symlinks persistentes en /dev/disk/...
    ──► El usuario o entorno gráfico ya puede usar el dispositivo
+```
+### 2. Detección de un SSD durante el arranque (_Boot_)
+
+Plaintext
+
+```
+[Kernel arranca] 
+   ──► Se monta devtmpfs en /dev
+   ──► Kernel detecta el disco SATA/NVMe
+   ──► devtmpfs crea el nodo en crudo (/dev/sda)
+   ──► Kernel encola/envía uevents
+   ──► Inicia el User Space y arranca el demonio udevd
+   ──► udevd procesa los uevents leyendo la topología en /sys
+   ──► udevd aplica reglas y crea los symlinks en /dev
+```
