@@ -16,7 +16,7 @@ Mapa central de notas basado en el libro *How Linux Works*.
 - [[01 - The Big Picture (Kernel, CPU, Memoria y Procesos)]]
 
 ## Capítulo 2: Jerarquía de Directorios
-- [[02 - Jerarquía de Directorios en Linux (FHS)]]
+- [[Linux/02 - Jerarquía de Directorios en Linux (FHS)]]
 
 ## Capítulo 3: Dispositivos (Devices)
 - [[03 - Dispositivos, devtmpfs y udev]]

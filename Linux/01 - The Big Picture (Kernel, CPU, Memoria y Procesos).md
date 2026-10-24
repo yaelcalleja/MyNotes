@@ -11,7 +11,7 @@ aliases:
 
 # 01 - The Big Picture (Kernel, CPU, Memoria y Procesos)
 
-← Parte de [[00 - MOC How Linux Works]] | Siguiente: [[02 - Jerarquía de Directorios en Linux (FHS)]] →
+← Parte de [[00 - MOC How Linux Works]] | Siguiente: [[Linux/02 - Jerarquía de Directorios en Linux (FHS)]] →
 
 ## Las 3 capas de abstracción en Linux
 
