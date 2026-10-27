@@ -152,6 +152,7 @@ Apuntes académicos (`SEM4/` con 4 materias). **Excluido de Git** vía `.gitigno
 | `templates/` | Plantillas: `Plantilla - Nota`, `Plantilla - MOC`, `Plantilla - Tarea` |
 | `.claude/skills/` | Skills de agentes: `<nombre>/SKILL.md` (índice en su `README.md`) |
 | `.claude/skills/vault-check/` | Validador estructural: enlaces, MOC, huérfanas, nombres y tags |
+| `docs/REPORTE-*.md` | Reportes técnicos de agentes: solo locales, ignorados por Git |
 | `.claude/settings.json` | Permisos: allow `ls`/`find`/`grep`/`git status\|log\|diff`/vault-check; deny `Read`/`Edit` en `Universidad de Guadalajara/` y `.smart-env/` |
 
 **Reglas operativas para agentes:**
