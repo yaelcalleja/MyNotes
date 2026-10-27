@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls *)",
+      "Bash(find *)",
+      "Bash(grep *)",
+      "Bash(git status *)",
+      "Bash(git log *)",
+      "Bash(git diff *)",
+      "Bash(python3 -I .claude/skills/vault-check/scripts/check-vault.py *)"
+    ],
+    "deny": [
+      "Read(**/Universidad de Guadalajara/**)",
+      "Edit(**/Universidad de Guadalajara/**)",
+      "Read(**/.smart-env/**)",
+      "Edit(**/.smart-env/**)"
+    ]
+  }
+}
