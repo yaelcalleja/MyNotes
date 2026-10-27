@@ -108,7 +108,7 @@ Apuntes académicos (`SEM4/` con 4 materias). **Excluido de Git** vía `.gitigno
 - Emojis en nombres de carpeta y archivo complican rutas en terminal/scripts (incluye secuencias ZWJ como `⛓️‍💥`).
 - Imágenes concentradas en una sola subcarpeta; no hay carpeta global de adjuntos.
 - Excepción a la regla del emoji: en `🏗️ Solution Architectures (Esquema)` cada patrón lleva su propio emoji.
-- Estado actual de la validación: ver `TASK-009`.
+- Estado de la validación: `vault-check` en 0 errores y 0 avisos desde TASK-009 (2026-10-27).
 
 ---
 
@@ -152,6 +152,7 @@ Apuntes académicos (`SEM4/` con 4 materias). **Excluido de Git** vía `.gitigno
 | `templates/` | Plantillas: `Plantilla - Nota`, `Plantilla - MOC`, `Plantilla - Tarea` |
 | `.claude/skills/` | Skills de agentes: `<nombre>/SKILL.md` (índice en su `README.md`) |
 | `.claude/skills/vault-check/` | Validador estructural: enlaces, MOC, huérfanas, nombres y tags |
+| `.claude/settings.json` | Permisos: allow `ls`/`find`/`grep`/`git status\|log\|diff`/vault-check; deny `Read`/`Edit` en `Universidad de Guadalajara/` y `.smart-env/` |
 
 **Reglas operativas para agentes:**
 1. No leer notas completas salvo que la tarea lo exija; usar `find`/`ls` para estructura.

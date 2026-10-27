@@ -6,7 +6,7 @@ tags:
 
 ###### 💡 **Idea inicial:** 
 Para que nuestro script [[03 - ☑️ Estado deseado y --check#💡 **Idea inicial **|realice los cambios dentro de producción (servidor)]] 
-necesitamos que el runner, que es la máquina que ejecutará el script [[|Ansible]], pueda conectarse por ssh. Pero para logearte con ssh necesitarías escribir credenciales en tu script y ahí un problema de seguridad.
+necesitamos que el runner, que es la máquina que ejecutará el script Ansible, pueda conectarse por ssh. Pero para logearte con ssh necesitarías escribir credenciales en tu script y ahí un problema de seguridad.
 
 ## 🔑 Llave y cerradura
 

@@ -8,7 +8,7 @@ aliases:
 ---
 # YAML (The DevOps Serialization language).
 
-Funcionando como un lenguaje de serialización, hablaremos de YAML y su utilidad en [[00 - MOC CI-CD|CI/CD]], [[|Docker]], entre otros.
+Funcionando como un lenguaje de serialización, hablaremos de YAML y su utilidad en [[00 - MOC CI-CD|CI/CD]], Docker, entre otros.
 
 ## Serialization language
 

@@ -106,7 +106,6 @@ Finalmente, esta claro que pueden haber casos especiales (y los habran) donde un
 
 La estructura del archivo JSON que usaremos a la hora de crear nuestras policies es la siguiente:
 
-![[image.png]]
 
 Sus contenidos son:
 
@@ -255,7 +254,6 @@ Estos son algunos detalles a considerar:
 - Todo el “inbound traffic” esta bloqueado por default.
 - Todo el “outbound traffic” esta permitido por default.
 
-![[image 1.png]]
 
 ### SSH Connection
 
@@ -278,7 +276,6 @@ EC2 tiene distintos tipos de instancias para poder adaptarse a las necesidades d
 
   
 
-![[image 2.png]]
 
   
 
@@ -309,7 +306,6 @@ Veamos una a una, sus funciones;
 
 Estas ultimas pueden parecerse bastante, pero aquí hay algunas diferencias:
 
-![[image 3.png]]
 
 - **Capacity Reservation:** Reservas instancias **On-Demand** en un especifico AZ (amazon zone) por la duración que desees, siempre tienes acceso a la capacidad de la instancia EC2 cuando lo necesites, no tienes un acuerdo de longevidad (puedes cancelar cuando quieras).
     
@@ -320,7 +316,6 @@ Estas ultimas pueden parecerse bastante, pero aquí hay algunas diferencias:
 
 Como elijo la mejor opcion?
 
-![[image 4.png]]
 
 ### Placement Groups
 
@@ -401,7 +396,6 @@ Es el backup de tu EBS volume en ciertos momentos en el tiempo.
 
 ## EBS Volume types
 
-![[image 5.png]]
 
 - **gp (2/3)** - General Porpuse, Boot volumes, 1gb - 16tb.
 - **io (1/2)** - High performance, Boot volumes, 4gb - 65 tb. Soporta EBS Multiattach.
@@ -582,7 +576,6 @@ Esto es para hacer muy eficiente y anti-fallos al sistema, ya que tenemos solo g
 
 > Por probabilidad, es imposible que accedamos a la que no esta actualizada. Y como el peer to peer (actualización de las copias viejas) es ejecutado en segundo plano no se retrasa en actualizar las copias.
 
-![[image 6.png]]
 
 ## Elastic Cache
 
@@ -635,19 +628,14 @@ Mantienes el caché siempre fresco.
 
 Es el super DNS de la nube,
 
-![[image 7.png]]
 
 ## S3
 
-![[image 8.png]]
 
-![[image 9.png]]
 
-![[image 10.png]]
 
 ## Lambda
 
-![[image 11.png]]
 
 ## Extras
 
@@ -687,7 +675,6 @@ Nuestro servicio de IAM se encargara de crear un usuario en cualquier instancia 
 
 ### EC2 Instances prices compassion
 
-![[image 12.png]]
 
   
 
@@ -719,7 +706,7 @@ Notas de estudio:
 
 [[🖧 EFS Performance & Modes]]
 
-[[ELB & ASG (High Availability)]]
+[[⚖️ ELB & ASG (High Availability)]]
 
 [[🗃️ Amazon RDS (Relational Database Service)]]
 
@@ -729,9 +716,9 @@ Notas de estudio:
 
 [[Caching Patterns (Estrategias)]]
 
-[[Amazon Route 53]]
+[[🧭 Amazon Route 53]]
 
-[[Amazon Elastic Beanstalk]]
+[[🧭 Amazon Elastic Beanstalk]]
 
 [[🪣 Amazon S3 buckets]]
 
@@ -949,7 +936,7 @@ Notas de estudio:
 
 [[🌩️ VPC & CIDR Blocks]]
 
-[[🌩️Default VPC y Subnets]]
+[[🌩️ Default VPC y Subnets]]
 
 [[🌩️ Subnets, AZs y Ruteo]]
 
@@ -1033,5 +1020,7 @@ Notas de estudio:
 
 [[🚀 Arquitectura para High Performance Computing (HPC)]]
 
-[[🔩 AWS CloudFormation (El "Terraform" de AWS)]]
+[[🔩 AWS CloudFormation (El Terraform de AWS)]]
+
+[[EC2 Instance High Availability]]
 

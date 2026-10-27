@@ -32,4 +32,5 @@ tipo: estructura | convención | harness | contenido
 | [[TASK-006 - Crear carpeta agents skills]] | Crear `.agents/skills/` | hecha |
 | [[TASK-007 - Renombrar agents a claude]] | Renombrar `.agents/` → `.claude/` | hecha |
 | [[TASK-008 - Skill vault-check]] | Validador estructural como skill | hecha |
-| [[TASK-009 - Corregir hallazgos de vault-check]] | Corregir enlaces rotos y nombres | pendiente |
+| [[TASK-009 - Corregir hallazgos de vault-check]] | Corregir enlaces rotos y nombres | hecha |
+| [[TASK-010 - Permisos de Claude Code]] | Permisos en `.claude/settings.json` | hecha |

@@ -12,6 +12,5 @@
 - **Only user, not group:** En el caso de IAM boundaries, esas limitaciones se realizan por usuario y no por grupo.
 - Lógica visual.
 
-![[image 13.png]]
 
 - **How to -** Un documento para poder visualizar como usar la lógica IAM: https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html

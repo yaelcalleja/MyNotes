@@ -24,6 +24,7 @@ Repositorio de notas personales de DevSecOps (AWS, CI/CD, Linux) gestionado como
 
 ### Privacidad
 - `Universidad de Guadalajara/` es privado y está ignorado por Git: **no lo leas ni lo modifiques** sin indicación explícita.
+- `.claude/settings.json` bloquea `Read`/`Edit` sobre esa carpeta y `.smart-env/`, pero **no cubre Bash**: exclúyela siempre en `grep -r` (`--exclude-dir`) y `find` (`-prune`).
 
 ### Renombrar y mover
 - Fuera de Obsidian, `alwaysUpdateLinks` no actúa. Antes de renombrar, busca con `grep` los `[[wikilinks]]` y `![[embeds]]` afectados y actualízalos.
@@ -49,3 +50,4 @@ Repositorio de notas personales de DevSecOps (AWS, CI/CD, Linux) gestionado como
 | `task/` | Control de cambios (una nota por tarea) |
 | `templates/` | Plantillas de Obsidian (nota, MOC, tarea) |
 | `.claude/skills/` | Skills reutilizables para agentes (`<nombre>/SKILL.md`) |
+| `.claude/settings.json` | Permisos de Claude Code: lectura libre de estructura, bloqueo de carpetas privadas |
