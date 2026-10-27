@@ -1,0 +1,59 @@
+filters:
+  and:
+    - file.inFolder("task")
+    - file.hasProperty("id")
+properties:
+  file.name:
+    displayName: Tarea
+  note.id:
+    displayName: ID
+  note.estado:
+    displayName: Estado
+  note.tipo:
+    displayName: Tipo
+  note.creada:
+    displayName: Creada
+  note.cerrada:
+    displayName: Cerrada
+views:
+  - type: table
+    name: Abiertas
+    filters:
+      and:
+        - estado != "hecha"
+        - estado != "descartada"
+    order:
+      - id
+      - file.name
+      - estado
+      - tipo
+      - creada
+    sort:
+      - property: id
+        direction: ASC
+  - type: table
+    name: Por estado
+    groupBy:
+      property: estado
+      direction: ASC
+    order:
+      - id
+      - file.name
+      - tipo
+      - creada
+      - cerrada
+    sort:
+      - property: id
+        direction: ASC
+  - type: table
+    name: Todas
+    order:
+      - id
+      - file.name
+      - estado
+      - tipo
+      - creada
+      - cerrada
+    sort:
+      - property: id
+        direction: DESC

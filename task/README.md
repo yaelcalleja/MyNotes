@@ -20,7 +20,13 @@ tipo: estructura | convención | harness | contenido
 ## Verificación
 ```
 
+## Vista dinámica
+
+![[Tareas.base]]
+
 ## Índice
+
+Respaldo manual para leer el repo fuera de Obsidian. Mantenlo al día al crear o cerrar una tarea.
 
 | ID | Título | Estado |
 |---|---|---|
@@ -34,3 +40,4 @@ tipo: estructura | convención | harness | contenido
 | [[TASK-008 - Skill vault-check]] | Validador estructural como skill | hecha |
 | [[TASK-009 - Corregir hallazgos de vault-check]] | Corregir enlaces rotos y nombres | hecha |
 | [[TASK-010 - Permisos de Claude Code]] | Permisos en `.claude/settings.json` | hecha |
+| [[TASK-011 - Vista de tareas con Bases]] | Vista `task/Tareas.base` | hecha |

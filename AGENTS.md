@@ -47,7 +47,7 @@ Repositorio de notas personales de DevSecOps (AWS, CI/CD, Linux) gestionado como
 |---|---|
 | `AGENTS.md` | Este reglamento |
 | `docs/ARCHITECTURE.md` | Mapa estructural del vault |
-| `task/` | Control de cambios (una nota por tarea) |
+| `task/` | Control de cambios (una nota por tarea; vista dinámica en `Tareas.base`) |
 | `templates/` | Plantillas de Obsidian (nota, MOC, tarea) |
 | `.claude/skills/` | Skills reutilizables para agentes (`<nombre>/SKILL.md`) |
 | `.claude/settings.json` | Permisos de Claude Code: lectura libre de estructura, bloqueo de carpetas privadas |

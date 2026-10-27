@@ -148,7 +148,7 @@ Apuntes académicos (`SEM4/` con 4 materias). **Excluido de Git** vía `.gitigno
 |---|---|
 | `AGENTS.md` | Reglas de trabajo para agentes de IA |
 | `docs/ARCHITECTURE.md` | Este mapa estructural |
-| `task/` | Control de cambios: `README.md` (formato + índice) y `TASK-NNN - <título>.md` |
+| `task/` | Control de cambios: `README.md` (formato + índice), `TASK-NNN - <título>.md` y `Tareas.base` (vista dinámica) |
 | `templates/` | Plantillas: `Plantilla - Nota`, `Plantilla - MOC`, `Plantilla - Tarea` |
 | `.claude/skills/` | Skills de agentes: `<nombre>/SKILL.md` (índice en su `README.md`) |
 | `.claude/skills/vault-check/` | Validador estructural: enlaces, MOC, huérfanas, nombres y tags |
