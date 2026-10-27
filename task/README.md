@@ -1,0 +1,29 @@
+# task/
+
+Registro de cambios estructurales del vault. Una nota por tarea.
+
+## Formato
+
+Nombre: `TASK-NNN - <título corto>.md`
+
+```markdown
+---
+id: TASK-NNN
+estado: pendiente | en-curso | hecha | descartada
+creada: AAAA-MM-DD
+cerrada: AAAA-MM-DD
+tipo: estructura | convención | harness | contenido
+---
+
+## Objetivo
+## Cambios
+## Verificación
+```
+
+## Índice
+
+| ID | Título | Estado |
+|---|---|---|
+| [[TASK-001 - Corregir errata Escheema]] | Corregir errata `Escheema` → `Esquema` | hecha |
+| [[TASK-002 - Unificar MOC]] | Unificar MOC a `00 - MOC <Dominio>.md` | hecha |
+| [[TASK-003 - Crear carpeta task]] | Crear `task/` para control de cambios | hecha |
