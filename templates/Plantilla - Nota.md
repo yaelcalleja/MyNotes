@@ -2,6 +2,8 @@
 tags:
   - dominio
 aliases: []
+tipo: nota
+estado: borrador
 creada: {{date:YYYY-MM-DD}}
 ---
 

@@ -41,3 +41,5 @@ Respaldo manual para leer el repo fuera de Obsidian. Mantenlo al día al crear o
 | [[TASK-009 - Corregir hallazgos de vault-check]] | Corregir enlaces rotos y nombres | hecha |
 | [[TASK-010 - Permisos de Claude Code]] | Permisos en `.claude/settings.json` | hecha |
 | [[TASK-011 - Vista de tareas con Bases]] | Vista `task/Tareas.base` | hecha |
+| [[TASK-012 - Formato base de frontmatter y skill]] | Formato base + skill `frontmatter-nota` | hecha |
+| [[TASK-013 - Frontmatter de CI-CD]] | Aplicar el formato base a CI-CD | pendiente |

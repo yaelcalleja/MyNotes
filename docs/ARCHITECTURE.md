@@ -104,6 +104,20 @@ Apuntes académicos (`SEM4/` con 4 materias). **Excluido de Git** vía `.gitigno
 | Alias entre paréntesis | Todos | `AWS CloudFormation (El Terraform de AWS)` |
 | Tags en lista, minúsculas y kebab-case, con el dominio primero | Frontmatter | `tags: [linux, systemd]`; los MOC añaden `moc` |
 
+### Formato base del frontmatter
+
+Todas las notas de los dominios y de la raíz siguen este encabezado. Lo aplica la skill `frontmatter-nota`; las plantillas ya lo traen.
+
+| Propiedad | Valores | Regla |
+|---|---|---|
+| `tags` | lista | 1.º dominio (`aws`, `ci-cd`, `linux`), luego 1-4 de tema; minúsculas kebab-case; los MOC añaden `moc` |
+| `aliases` | lista | Puede ir vacía (`[]`) |
+| `tipo` | `moc` · `leccion` · `referencia` · `nota` | Según el nombre o la ubicación de la nota |
+| `estado` | `borrador` · `en-revision` · `completa` | `completa` solo la marca el usuario |
+| `creada` | `AAAA-MM-DD` | Fecha del primer commit en Git |
+
+Otras propiedades (`notion-id`…) se conservan al final. Las notas de Excalidraw quedan fuera.
+
 **Inconsistencias detectadas** (candidatas a normalizar):
 - Emojis en nombres de carpeta y archivo complican rutas en terminal/scripts (incluye secuencias ZWJ como `⛓️‍💥`).
 - Imágenes concentradas en una sola subcarpeta; no hay carpeta global de adjuntos.
@@ -152,6 +166,7 @@ Apuntes académicos (`SEM4/` con 4 materias). **Excluido de Git** vía `.gitigno
 | `templates/` | Plantillas: `Plantilla - Nota`, `Plantilla - MOC`, `Plantilla - Tarea` |
 | `.claude/skills/` | Skills de agentes: `<nombre>/SKILL.md` (índice en su `README.md`) |
 | `.claude/skills/vault-check/` | Validador estructural: enlaces, MOC, huérfanas, nombres y tags |
+| `.claude/skills/frontmatter-nota/` | Normaliza el frontmatter al formato base (diff → aprobación → `--apply`) |
 | `docs/REPORTE-*.md` | Reportes técnicos de agentes: solo locales, ignorados por Git |
 | `.claude/settings.json` | Permisos: allow `ls`/`find`/`grep`/`git status\|log\|diff`/vault-check; deny `Read`/`Edit` en `Universidad de Guadalajara/` y `.smart-env/` |
 

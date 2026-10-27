@@ -3,6 +3,8 @@ tags:
   - dominio
   - moc
 aliases: []
+tipo: moc
+estado: borrador
 creada: {{date:YYYY-MM-DD}}
 ---
 

@@ -19,7 +19,7 @@ Repositorio de notas personales de DevSecOps (AWS, CI/CD, Linux) gestionado como
 ## Reglas
 
 ### Ahorro de tokens
-- **No leas notas completas** salvo que la tarea lo exija. Para la estructura, usa `ls` y `find`; para ver referencias, usa `grep` sobre líneas concretas.
+- **No leas notas completas** salvo que la tarea lo exija (p. ej. `frontmatter-nota` lee la nota en curso, de una en una). Para la estructura, usa `ls` y `find`; para ver referencias, usa `grep` sobre líneas concretas.
 - Excluye siempre de las búsquedas `.git/`, `.smart-env/` y `.obsidian/plugins/`.
 
 ### Privacidad
@@ -36,6 +36,7 @@ Repositorio de notas personales de DevSecOps (AWS, CI/CD, Linux) gestionado como
 - Cursos secuenciales: prefijo `NN -` y sub-lecciones `NN.N -`.
 - Dominios temáticos (AWS): el emoji de la carpeta se repite en el nombre de sus notas.
 - Idioma: español, con términos técnicos en inglés.
+- Frontmatter: formato base de `docs/ARCHITECTURE.md` §3, aplicado con la skill `frontmatter-nota` (nunca a mano, nunca sin aprobación del diff).
 - Notas nuevas: parte de `templates/` (`Plantilla - Nota`, `Plantilla - MOC`, `Plantilla - Tarea`). Tags en minúsculas y kebab-case, con el dominio como primer tag.
 
 ### Commits

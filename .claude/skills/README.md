@@ -30,3 +30,4 @@ Pasos concretos, referenciando `AGENTS.md` y `docs/ARCHITECTURE.md` cuando apliq
 | Skill | Descripción |
 |---|---|
 | [vault-check](vault-check/SKILL.md) | Valida enlaces, MOC, notas huérfanas, nombres y tags del vault |
+| [frontmatter-nota](frontmatter-nota/SKILL.md) | Normaliza el frontmatter de cada nota al formato base, con diff y aprobación |
