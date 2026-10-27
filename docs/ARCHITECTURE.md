@@ -22,6 +22,8 @@ Dev-Sec-Ops/                         (raíz del vault)
 ├── AGENTS.md                        instrucciones para agentes de IA
 ├── docs/                            documentación del harness (este archivo)
 ├── task/                            control de cambios (una nota por tarea)
+├── templates/                       plantillas de Obsidian (nota, MOC, tarea)
+├── .agents/skills/                  skills para agentes
 ├── 💻 AWS CLI Troubleshooting.md    ┐
 ├── 🐍 Python Troubleshooting.md     ├ notas sueltas en raíz (referencia rápida)
 ├── 🏗️ YAML.md                       ┘
@@ -100,6 +102,7 @@ Apuntes académicos (`SEM4/` con 4 materias). **Excluido de Git** vía `.gitigno
 | `00 - MOC <Dominio>.md` como índice | AWS, CI-CD, Linux | `00 - MOC How Linux Works.md` |
 | Nota homónima a la carpeta | UdeG (privado) | `Seguridad de aplicaciones web y móviles.md` |
 | Alias entre paréntesis | Todos | `AWS CloudFormation (El Terraform de AWS)` |
+| Tags en lista, minúsculas y kebab-case, con el dominio primero | Frontmatter | `tags: [linux, systemd]`; los MOC añaden `moc` |
 
 **Inconsistencias detectadas** (candidatas a normalizar):
 - Emojis en nombres de carpeta y archivo complican rutas en terminal/scripts (incluye secuencias ZWJ como `⛓️‍💥`).
@@ -121,7 +124,9 @@ Apuntes académicos (`SEM4/` con 4 materias). **Excluido de Git** vía `.gitigno
 | `obsidian-importer` | Importación desde otras apps |
 | `obsidian-style-settings` | Ajustes del tema |
 
-**Tema:** Kanagawa Palette. **Ajuste clave:** `alwaysUpdateLinks: true` (renombrar notas actualiza enlaces automáticamente).
+**Tema:** Kanagawa Palette. **Ajustes clave:** `alwaysUpdateLinks: true` (renombrar notas actualiza enlaces automáticamente) y `userIgnoreFilters: [templates/]`.
+
+**Templates:** carpeta `templates/`, formato de fecha `YYYY-MM-DD` (`.obsidian/templates.json`).
 
 **`.smart-env/`:** índice de embeddings de *Smart Connections* (búsqueda semántica). El plugin ya no aparece en `community-plugins.json`, así que es probablemente un residuo. Ignorado por Git.
 
@@ -142,6 +147,8 @@ Apuntes académicos (`SEM4/` con 4 materias). **Excluido de Git** vía `.gitigno
 | `AGENTS.md` | Reglas de trabajo para agentes de IA |
 | `docs/ARCHITECTURE.md` | Este mapa estructural |
 | `task/` | Control de cambios: `README.md` (formato + índice) y `TASK-NNN - <título>.md` |
+| `templates/` | Plantillas: `Plantilla - Nota`, `Plantilla - MOC`, `Plantilla - Tarea` |
+| `.agents/skills/` | Skills de agentes: `<nombre>/SKILL.md` (índice en su `README.md`) |
 
 **Reglas operativas para agentes:**
 1. No leer notas completas salvo que la tarea lo exija; usar `find`/`ls` para estructura.

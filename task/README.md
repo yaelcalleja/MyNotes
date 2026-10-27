@@ -4,7 +4,7 @@ Registro de cambios estructurales del vault. Una nota por tarea.
 
 ## Formato
 
-Nombre: `TASK-NNN - <título corto>.md`
+Nombre: `TASK-NNN - <título corto>.md`. Plantilla: `templates/Plantilla - Tarea.md`.
 
 ```markdown
 ---
@@ -28,3 +28,5 @@ tipo: estructura | convención | harness | contenido
 | [[TASK-002 - Unificar MOC]] | Unificar MOC a `00 - MOC <Dominio>.md` | hecha |
 | [[TASK-003 - Crear carpeta task]] | Crear `task/` para control de cambios | hecha |
 | [[TASK-004 - Reescribir AGENTS.md]] | Reescribir `AGENTS.md` como reglamento permanente | hecha |
+| [[TASK-005 - Plantillas de nota MOC y tarea]] | Plantillas de nota, MOC y tarea | hecha |
+| [[TASK-006 - Crear carpeta agents skills]] | Crear `.agents/skills/` | hecha |

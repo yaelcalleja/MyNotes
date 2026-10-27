@@ -35,6 +35,7 @@ Repositorio de notas personales de DevSecOps (AWS, CI/CD, Linux) gestionado como
 - Cursos secuenciales: prefijo `NN -` y sub-lecciones `NN.N -`.
 - Dominios temáticos (AWS): el emoji de la carpeta se repite en el nombre de sus notas.
 - Idioma: español, con términos técnicos en inglés.
+- Notas nuevas: parte de `templates/` (`Plantilla - Nota`, `Plantilla - MOC`, `Plantilla - Tarea`). Tags en minúsculas y kebab-case, con el dominio como primer tag.
 
 ### Commits
 - Mensaje en español con el formato `Harness: <resumen>` para cambios del harness, y referencia a las tareas (`TASK-NNN`) en el cuerpo.
@@ -46,3 +47,5 @@ Repositorio de notas personales de DevSecOps (AWS, CI/CD, Linux) gestionado como
 | `AGENTS.md` | Este reglamento |
 | `docs/ARCHITECTURE.md` | Mapa estructural del vault |
 | `task/` | Control de cambios (una nota por tarea) |
+| `templates/` | Plantillas de Obsidian (nota, MOC, tarea) |
+| `.agents/skills/` | Skills reutilizables para agentes (`<nombre>/SKILL.md`) |
