@@ -27,3 +27,4 @@ tipo: estructura | convención | harness | contenido
 | [[TASK-001 - Corregir errata Escheema]] | Corregir errata `Escheema` → `Esquema` | hecha |
 | [[TASK-002 - Unificar MOC]] | Unificar MOC a `00 - MOC <Dominio>.md` | hecha |
 | [[TASK-003 - Crear carpeta task]] | Crear `task/` para control de cambios | hecha |
+| [[TASK-004 - Reescribir AGENTS.md]] | Reescribir `AGENTS.md` como reglamento permanente | hecha |
