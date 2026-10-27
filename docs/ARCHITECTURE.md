@@ -23,7 +23,7 @@ Dev-Sec-Ops/                         (raíz del vault)
 ├── docs/                            documentación del harness (este archivo)
 ├── task/                            control de cambios (una nota por tarea)
 ├── templates/                       plantillas de Obsidian (nota, MOC, tarea)
-├── .agents/skills/                  skills para agentes
+├── .claude/skills/                  skills para agentes (Claude Code las carga solo)
 ├── 💻 AWS CLI Troubleshooting.md    ┐
 ├── 🐍 Python Troubleshooting.md     ├ notas sueltas en raíz (referencia rápida)
 ├── 🏗️ YAML.md                       ┘
@@ -107,6 +107,8 @@ Apuntes académicos (`SEM4/` con 4 materias). **Excluido de Git** vía `.gitigno
 **Inconsistencias detectadas** (candidatas a normalizar):
 - Emojis en nombres de carpeta y archivo complican rutas en terminal/scripts (incluye secuencias ZWJ como `⛓️‍💥`).
 - Imágenes concentradas en una sola subcarpeta; no hay carpeta global de adjuntos.
+- Excepción a la regla del emoji: en `🏗️ Solution Architectures (Esquema)` cada patrón lleva su propio emoji.
+- Estado actual de la validación: ver `TASK-009`.
 
 ---
 
@@ -148,7 +150,8 @@ Apuntes académicos (`SEM4/` con 4 materias). **Excluido de Git** vía `.gitigno
 | `docs/ARCHITECTURE.md` | Este mapa estructural |
 | `task/` | Control de cambios: `README.md` (formato + índice) y `TASK-NNN - <título>.md` |
 | `templates/` | Plantillas: `Plantilla - Nota`, `Plantilla - MOC`, `Plantilla - Tarea` |
-| `.agents/skills/` | Skills de agentes: `<nombre>/SKILL.md` (índice en su `README.md`) |
+| `.claude/skills/` | Skills de agentes: `<nombre>/SKILL.md` (índice en su `README.md`) |
+| `.claude/skills/vault-check/` | Validador estructural: enlaces, MOC, huérfanas, nombres y tags |
 
 **Reglas operativas para agentes:**
 1. No leer notas completas salvo que la tarea lo exija; usar `find`/`ls` para estructura.

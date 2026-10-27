@@ -1,4 +1,4 @@
-# AGENTS.md
+|1# AGENTS.md
 
 Repositorio de notas personales de DevSecOps (AWS, CI/CD, Linux) gestionado como **vault de Obsidian** y versionado con Git. El objetivo del trabajo con agentes es optimizar su estructura y navegación en Obsidian, no reescribir el contenido.
 
@@ -11,7 +11,7 @@ Repositorio de notas personales de DevSecOps (AWS, CI/CD, Linux) gestionado como
 
 1. **Define la tarea** en `task/TASK-NNN - <título>.md` (siguiente número libre) con `estado: en-curso`, y añádela al índice de `task/README.md`.
 2. **Ejecuta** el cambio.
-3. **Verifica** (enlaces, nombres, `git status`) y anótalo en la sección *Verificación* de la tarea.
+3. **Verifica** con la skill `vault-check` (`python3 -I .claude/skills/vault-check/scripts/check-vault.py`), ejecutándola antes y después del cambio: no debe aparecer ningún error nuevo. Revisa también `git status` y anota el resultado en la sección *Verificación* de la tarea.
 4. **Cierra** la tarea (`estado: hecha`, `cerrada: <fecha>`) y actualiza el índice.
 5. Si el cambio altera la estructura o las convenciones, **actualiza `docs/ARCHITECTURE.md`**.
 6. Haz commit solo cuando el usuario lo pida. Haz push solo con indicación explícita.
@@ -48,4 +48,4 @@ Repositorio de notas personales de DevSecOps (AWS, CI/CD, Linux) gestionado como
 | `docs/ARCHITECTURE.md` | Mapa estructural del vault |
 | `task/` | Control de cambios (una nota por tarea) |
 | `templates/` | Plantillas de Obsidian (nota, MOC, tarea) |
-| `.agents/skills/` | Skills reutilizables para agentes (`<nombre>/SKILL.md`) |
+| `.claude/skills/` | Skills reutilizables para agentes (`<nombre>/SKILL.md`) |

@@ -1,4 +1,4 @@
-# .agents/skills
+# .claude/skills
 
 Skills del harness: procedimientos reutilizables que un agente carga cuando la tarea coincide con su descripción.
 
@@ -7,7 +7,7 @@ Skills del harness: procedimientos reutilizables que un agente carga cuando la t
 Una carpeta por skill, con un `SKILL.md` dentro:
 
 ```
-.agents/skills/
+.claude/skills/
 └── <nombre-skill>/
     ├── SKILL.md        obligatorio
     └── scripts/ …      opcional (scripts de apoyo)
@@ -29,4 +29,4 @@ Pasos concretos, referenciando `AGENTS.md` y `docs/ARCHITECTURE.md` cuando apliq
 
 | Skill | Descripción |
 |---|---|
-| — | (vacío) |
+| [vault-check](vault-check/SKILL.md) | Valida enlaces, MOC, notas huérfanas, nombres y tags del vault |
