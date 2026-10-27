@@ -1,3 +1,8 @@
+---
+tags:
+  - keys
+  - security
+---
 
 ###### 💡 **Idea inicial:** 
 Para que nuestro script [[03 - ☑️ Estado deseado y --check#💡 **Idea inicial **|realice los cambios dentro de producción (servidor)]] 
