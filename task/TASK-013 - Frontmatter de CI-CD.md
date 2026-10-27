@@ -1,6 +1,6 @@
 ---
 id: TASK-013
-estado: pendiente
+estado: en-curso
 creada: 2026-10-27
 cerrada:
 tipo: contenido
