@@ -22,7 +22,7 @@ Ahora necesitas decirle que debe hacer cuando existan cambios en el repo, para e
 >[!TIP] Hablar con sistemas deterministas
 >Para indicarle a un sistema qué debe de hacer frente a que cosa, necesitas responder a las preguntas:
 > - **¿Cuándo?** --> Que lo va a disparar.
-> - **¿Dónde?** --> Su lugar de arranque:[[06 - 🏰 Runner self-hosted|Runner]].
+> - **¿Dónde?** --> Su lugar de arranque([[06 - 🏰 Runner self-hosted|Runner]].)
 > - **¿Qué?** --> Que debe ejecutar.
 > - **¿Orden?** --> En que orden van los bloques de trabajo
 
@@ -53,3 +53,15 @@ jobs:                            # bloques de trabajo
     steps:
       - run: echo "validar ha pasado"
 ```
+
+#### Aquí podemos representar los **elementos claves** del **workflow**
+
+|**Pieza**|**Clave YAML**|**Función dentro de la arquitectura**|
+|---|---|---|
+|**Eventos (Triggers)**|`on`|Define qué suceso dispara el flujo: un `push`, un `pull_request`, un horario programado (`schedule` con cron), ejecución manual (`workflow_dispatch`) o webhooks externos.|
+|**Jobs (Trabajos)**|`jobs`|Unidades de ejecución independientes. Por defecto corren **en paralelo**, a menos que los encadenes explícitamente con `needs`.|
+|**Runners**|`runs-on`|La máquina virtual efímera (Ubuntu, Windows, macOS o un servidor propio _self-hosted_) donde se ejecuta un job. Cada job arranca en una máquina limpia desde cero.|
+|**Steps (Pasos)**|`steps`|Tareas que corren **secuencialmente** dentro de un mismo job. Al compartir el mismo runner, comparten archivos en disco y variables de entorno.|
+|**Actions vs. Comandos**|`uses` / `run`|Cada step hace una de dos cosas: ejecuta comandos de terminal directamente (`run`) o invoca una Action reutilizable empaquetada (`uses`, como `actions/checkout@v4`).|
+|**Contexto y Control**|`env`, `permissions`, `concurrency`, `strategy`, `environment`|Piezas opcionales para inyectar variables/secretos, restringir permisos del token, cancelar flujos repetidos, crear matrices paralelas o exigir aprobaciones humanas.|
+- Tabla rescatada de Gemini el 27/Oct/2026
