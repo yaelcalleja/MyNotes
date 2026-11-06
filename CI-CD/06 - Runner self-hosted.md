@@ -8,7 +8,7 @@ aliases:
 creada: 2026-10-27
 ---
 ##### 💡Idea inicial
-Estamos respondiendo a la pregunta [[05 - 🔁 Workflow#Las 4 grandes preguntas|¿Dónde?]]. Para que nuestra [[01 - 🪾 GitHub Branches and Commits#**Branches **|Branch]] `feature` se mueva hacia nuestro `main`, realizamos un [[02 - 🫱🏼‍🫲🏿 Merge y pull request#📨 Pull Request|pull request]], ahí entra nuestro [[05 - 🔁 Workflow|Github workflows]], intenta ejecutar las pruebas, pero... ¿en dónde va a ejecutarlas?
+Estamos respondiendo a la pregunta [[05 - Workflow#Las 4 grandes preguntas|¿Dónde?]]. Para que nuestra [[01 - GitHub Branches and Commits#**Branches **|Branch]] `feature` se mueva hacia nuestro `main`, realizamos un [[02 - Merge y pull request#📨 Pull Request|pull request]], ahí entra nuestro [[05 - Workflow|Github workflows]], intenta ejecutar las pruebas, pero... ¿en dónde va a ejecutarlas?
 
 ## El espacio (**Runner**)
 
@@ -60,5 +60,5 @@ Es justo ahí, que esta opción toma peso, al ser una máquina personal la que c
 
 
 - Si corregimos esta vulnerabilidad tenemos la ventaja de poder usar los recursos dentro de la máquina que hace de runner.
-- Por ejemplo podemos usar las [[04 - 🔐 Candado y llave (Public keys and Private keys)|keys de ssh]] para conectarte a una máquina LAN sin internet directo.
+- Por ejemplo podemos usar las [[04 - Candado y llave (Public keys and Private keys)|keys de ssh]] para conectarte a una máquina LAN sin internet directo.
 - Así podemos usar CI/CD sin necesidad de darle internet a nuestro servidor directamente.

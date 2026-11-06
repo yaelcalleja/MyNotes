@@ -9,7 +9,7 @@ creada: 2026-10-27
 ---
 
 ###### 💡 **Idea inicial:** 
-Como se mencionaba anteriormente, cuando haces un [[02 - 🫱🏼‍🫲🏿 Merge y pull request#📨 Pull Request|pull request]] mueves [[01 - 🪾 GitHub Branches and Commits#**Branches **|branch/puntero]]  `main` al [[01 - 🪾 GitHub Branches and Commits#**Commits **|commit]] más actual de nuestra branch `feature`. Pero ahora falta describir que debe pasar cuando se haga este movimiento.
+Como se mencionaba anteriormente, cuando haces un [[02 - Merge y pull request#📨 Pull Request|pull request]] mueves [[01 - GitHub Branches and Commits#**Branches **|branch/puntero]]  `main` al [[01 - GitHub Branches and Commits#**Commits **|commit]] más actual de nuestra branch `feature`. Pero ahora falta describir que debe pasar cuando se haga este movimiento.
 
 ## ⬇️ El instructivo (Workflows)
 
@@ -22,7 +22,7 @@ Ahora necesitas decirle que debe hacer cuando existan cambios en el repo, para e
 >[!TIP] Hablar con sistemas deterministas
 >Para indicarle a un sistema qué debe de hacer frente a que cosa, necesitas responder a las preguntas:
 > - **¿Cuándo?** --> Que lo va a disparar.
-> - **¿Dónde?** --> Su lugar de arranque([[06 - 🏰 Runner self-hosted|Runner]].)
+> - **¿Dónde?** --> Su lugar de arranque([[06 - Runner self-hosted|Runner]].)
 > - **¿Qué?** --> Que debe ejecutar.
 > - **¿Orden?** --> En que orden van los bloques de trabajo
 
