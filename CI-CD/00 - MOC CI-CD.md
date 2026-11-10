@@ -2,7 +2,6 @@
 tags:
   - ci-cd
   - github
-  - ansible
   - workflow
   - moc
 aliases:
@@ -25,6 +24,7 @@ Mapa completo de como funciona el *CI/CD* y sus aplicaciones.
 
 ## Sección: Seguridad
 -  [[04 - Candado y llave (Public keys and Private keys)]]
+- [[09 - Secretos y permisos]]
 
 ## Sección: Continuos Integration (CI)
 - [[07 - Continuous Integration (CI)]]

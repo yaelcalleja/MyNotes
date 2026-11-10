@@ -33,4 +33,5 @@ Mapa central de notas basado en el libro *How Linux Works*.
 ## Capítulo 6: Cómo inicia el User Space
 - [[06.1 - Inicio del User Space y Arquitectura de systemd]]
 - [[06.2 - Dependencias y Orden de Arranque en systemd]]
-- [[06.3 - Estructura de Unit Files y Habilitación de Servicios]]
+- [[06.3 - Estructura de Unit Files, Variables y Templates]]
+- [[06.4 - Control Groups (cgroups), Tipos de Servicio y Socket Activation]]
