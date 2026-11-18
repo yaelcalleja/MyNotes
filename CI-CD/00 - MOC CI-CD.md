@@ -33,4 +33,4 @@ Mapa completo de como funciona el *CI/CD* y sus aplicaciones.
 - [[08 - Continuous deployment (CD)]]
 
 ## Sección: Adicionales
-- [[🏗️ YAML|YAML Language]]
+- [[YAML|YAML Language]]

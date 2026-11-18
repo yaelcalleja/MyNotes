@@ -15,7 +15,7 @@ Estamos respondiendo a la pregunta [[05 - Workflow#Las 4 grandes preguntas|¿Dó
 Para poder descargar las herramientas y ejecutar las pruebas, necesitamos un espacio donde puedan vivir. Eso es un **runner**
 
 >[!TIP] Runner
->Es una VM que realiza tus indicaciones dentro del [[🏗️ YAML|YAML Language]], descarga las herramientas y las ejecuta.
+>Es una VM que realiza tus indicaciones dentro del [[YAML|YAML Language]], descarga las herramientas y las ejecuta.
 
 >[!WARNING] Github runner
 >Cuando usamos los runners que están especificados para correrse desde github, estamos usando una VM de su propia infraestructura, por lo que nos atenemos a que usen una cantidad limitada de recursos antes de cobrarte por uso.
@@ -31,7 +31,7 @@ El concepto es usar un proceso que está corriendo dentro de [[06.1 - Inicio del
 
 #### Las etiquetas (**tags**)
 
-- Aquí conviene hacer énfasis en el cómo github identifica que es una instancia self-hosted dentro del [[🏗️ YAML|YAML Language]].
+- Aquí conviene hacer énfasis en el cómo github identifica que es una instancia self-hosted dentro del [[YAML|YAML Language]].
  
  1. Al registrar el runner recibe unas etiquetas `self-hosted`, `linux` y `64`
 	1.1 Puedes añadir tus propias etiquetas, por ejemplo: `lan`

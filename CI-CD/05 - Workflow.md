@@ -17,7 +17,7 @@ Github ya está preparado para recibir tus instrucciones, para poder comenzar a 
 
 #### Las 4 grandes preguntas:
 
-Ahora necesitas decirle que debe hacer cuando existan cambios en el repo, para ello tenemos nuestro formato [[🏗️ YAML|YAML Language]] para indicar en una serie de clave -> valor, qué deseas que haga.
+Ahora necesitas decirle que debe hacer cuando existan cambios en el repo, para ello tenemos nuestro formato [[YAML|YAML Language]] para indicar en una serie de clave -> valor, qué deseas que haga.
 
 >[!TIP] Hablar con sistemas deterministas
 >Para indicarle a un sistema qué debe de hacer frente a que cosa, necesitas responder a las preguntas:
