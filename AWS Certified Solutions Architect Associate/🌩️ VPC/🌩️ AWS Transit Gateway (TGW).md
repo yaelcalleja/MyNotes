@@ -10,7 +10,7 @@
     
     - **ECMP (Equal-Cost Multi-Path):** Es la capacidad de agregar el ancho de banda de múltiples túneles Site-to-Site VPN. Si tienes cuatro túneles de 1.25 Gbps, el TGW los suma para darte 5 Gbps efectivos.
         
-    - **Cross-Account:** Puedes compartir tu Transit Gateway con otras cuentas de AWS de tu misma Organización usando **AWS RAM (Resource Access Manager)**.
+    - **Cross-Account:** Puedes compartir tu Transit Gateway con otras cuentas de AWS (de tu Organización o de fuera) usando **AWS RAM (Resource Access Manager)**.
         
     - **Global Peering:** Puedes interconectar un Transit Gateway de una región con otro en otra región.
         
@@ -18,4 +18,11 @@
         
 - **Integración con On-Premises:**
     
-    - Puedes conectar tus Site-to-Site VPN o tu Direct Connect directamente al Transit Gateway, dándole a tu oficina física acceso instantáneo a todas las VPCs conectadas sin tener que crear reglas individuales.
+    - Puedes conectar tus Site-to-Site VPN directamente al Transit Gateway, y tu Direct Connect a través de un **Direct Connect Gateway** (con un Transit VIF), dándole a tu oficina física acceso instantáneo a todas las VPCs conectadas sin tener que crear reglas individuales.
+
+---
+🔗 **Fuentes**
+- [How AWS Transit Gateway works](https://docs.aws.amazon.com/vpc/latest/tgw/how-transit-gateways-work.html)
+- [Transit gateways in AWS Transit Gateway](https://docs.aws.amazon.com/vpc/latest/tgw/tgw-transit-gateways.html)
+- [AWS Site-to-Site VPN quotas](https://docs.aws.amazon.com/vpn/latest/s2svpn/vpn-limits.html)
+- [Shareable AWS resources (AWS RAM)](https://docs.aws.amazon.com/ram/latest/userguide/shareable.html)

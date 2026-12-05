@@ -2,7 +2,7 @@
     
     - Una función que copia el tráfico de red entrante y saliente de una interfaz (ENI) en tiempo real (clonado de paquetes).
         
-    - Opera fuera de banda (out-of-band), lo que significa que **no añade latencia** ni afecta el rendimiento de tu aplicación original.
+    - Opera fuera de banda (out-of-band), lo que significa que **no añade latencia** a tu aplicación original. Ojo: la copia **sí consume ancho de banda** de la instancia (si hay congestión, AWS tira primero el tráfico espejo para priorizar el de producción).
         
     - Diseñado para inspección profunda de paquetes (Deep Packet Inspection), detección de amenazas y troubleshooting de red complejo.
         
@@ -23,3 +23,10 @@
         2. **Network Load Balancer (NLB):** Para entornos de producción grandes. El NLB recibe el tráfico clonado y lo balancea entre una flota entera de instancias de seguridad (Altamente Disponible y Escalable).
             
         3. **Gateway Load Balancer (GWLB) Endpoint:** Usado cuando tienes appliances de seguridad de terceros (ej. firewalls de Palo Alto o Cisco).
+
+---
+🔗 **Fuentes**
+- [What is Traffic Mirroring? - Amazon VPC Traffic Mirroring Guide](https://docs.aws.amazon.com/vpc/latest/mirroring/what-is-traffic-mirroring.html)
+- [Understand traffic mirror target concepts - Amazon VPC Traffic Mirroring Guide](https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-considerations.html)
+- [Traffic Mirroring limitations - Amazon VPC Traffic Mirroring Guide](https://docs.aws.amazon.com/vpc/latest/mirroring/traffic-mirroring-network-limitations.html)
+- [Logging IP traffic using VPC Flow Logs - Amazon VPC User Guide](https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html)

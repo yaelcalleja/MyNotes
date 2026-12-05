@@ -2,15 +2,15 @@
     
     - Es un servicio completamente administrado por AWS (Fully Managed) que reemplaza a las viejas NAT Instances.
         
-    - **Uso exclusivo:** Darle salida a internet a los servidores en **Subnets Privadas** sin exponerlos.
+    - **Uso principal (NAT Gateway Public, el default):** Darle salida a internet a los servidores en **Subnets Privadas** sin exponerlos. (Existe también el **Private NAT Gateway**: sin EIP, para salir a otras VPCs u on-premises vía TGW/VGW, no a internet).
         
     - Funciona de maravilla (out of the box) y **NO requiere deshabilitar el Source/Destination Check** (eso era solo para las instancias).
         
 - **Características Técnicas (¡De examen!):**
     
-    - Requiere obligatoriamente que le asignes una **Elastic IP (EIP)** fija.
+    - El público requiere obligatoriamente que le asignes una **Elastic IP (EIP)** fija.
         
-    - Obligatorio que viva dentro de una **Public Subnet** (y esa subnet debe tener ruta hacia un IGW).
+    - Obligatorio que viva dentro de una **Public Subnet** (y esa subnet debe tener ruta hacia un IGW). Esto aplica al NAT Gateway **zonal**; el **Regional NAT Gateway** ya no necesita public subnet.
         
     - Escala el ancho de banda automáticamente desde **5 Gbps hasta 100 Gbps**.
         
@@ -31,3 +31,11 @@
     - **Subnet Privada:** Ruta `0.0.0.0/0` -> apunta al **NAT Gateway ID** (`nat-xxx`).
         
     - **Subnet Pública (donde vive el NAT):** Ruta `0.0.0.0/0` -> apunta al **Internet Gateway ID** (`igw-xxx`).
+
+---
+🔗 **Fuentes**
+- [NAT gateways](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html)
+- [NAT gateway basics](https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-basics.html)
+- [Compare NAT gateways and NAT instances](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-comparison.html)
+- [Regional NAT gateways for automatic multi-AZ expansion](https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateways-regional.html)
+- [Pricing for NAT gateways](https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-pricing.html)

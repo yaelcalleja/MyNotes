@@ -10,7 +10,7 @@
         
     - **Distinta AZ + IP Privada (Inter-AZ):** Cuesta **$0.02/GB** en total ($0.01 por salir de AZ-A y $0.01 por entrar a AZ-B). Requerido para Alta Disponibilidad (HA).
         
-    - **Misma o Distinta AZ + IP Pública:** ¡Trampa de examen! El tráfico sale a internet y regresa. Te cobran la tarifa máxima de salida a internet ($0.09/GB). **Siempre usa IPs privadas para comunicación interna.**
+    - **Misma o Distinta AZ + IP Pública:** ¡Trampa de examen! No te cobran como internet ($0.09/GB), pero sí **$0.01/GB en cada dirección** aunque estén en la **misma AZ** (lo que con IP privada era gratis). **Siempre usa IPs privadas para comunicación interna.**
         
 - **El Hack de Amazon S3 + CloudFront:**
     
@@ -29,3 +29,12 @@
     - **VPC Endpoints (Gateway):** Para S3 y DynamoDB son **100% GRATIS**. Nunca uses un NAT Gateway para que tus instancias privadas hablen con S3.
         
     - **VPC Endpoints (Interface):** Cobran una tarifa por hora menor y aprox. $0.01/GB procesado. Sigue siendo más barato que el NAT Gateway.
+
+---
+🔗 **Fuentes**
+- [Amazon EC2 On-Demand Pricing (Data Transfer) - AWS](https://aws.amazon.com/ec2/pricing/on-demand/)
+- [Understanding data transfer charges - AWS Data Exports User Guide](https://docs.aws.amazon.com/cur/latest/userguide/cur-data-transfers-charges.html)
+- [Amazon S3 Pricing (Data Transfer) - AWS](https://aws.amazon.com/s3/pricing/)
+- [Amazon VPC Pricing (NAT Gateway) - AWS](https://aws.amazon.com/vpc/pricing/)
+- [AWS PrivateLink Pricing - AWS](https://aws.amazon.com/privatelink/pricing/)
+- [Gateway endpoints - AWS PrivateLink Guide](https://docs.aws.amazon.com/vpc/latest/privatelink/gateway-endpoints.html)

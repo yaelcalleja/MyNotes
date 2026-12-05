@@ -13,3 +13,7 @@
     - **Security Group de la Instancia Privada:** Permite tráfico SSH, pero en el Origen (_Source_) **NO pones IPs**. Pones el **ID del Security Group del Bastion**.
         
     - **¿Por qué?** Porque si el Bastion cambia de IP, no tienes que actualizar reglas a mano. Es dinámico y es la mejor práctica del examen.
+
+---
+🔗 **Fuentes**
+- [Security group rules (Security group referencing)](https://docs.aws.amazon.com/vpc/latest/userguide/security-group-rules.html)

@@ -13,3 +13,8 @@
     - **NO es Transitivo:** A -> B y B -> C **NO** significa A -> C. Si quieres que A hable con C, tienes que crear un peering directo entre ellos.
         
     - **La conexión no es mágica:** Después de aceptar el Peering (el estado cambia a _Active_), **TIENES** que ir a las **Route Tables** de ambas VPCs y agregar la ruta apuntando al Peering Connection (empieza con `pcx-...`). Si no actualizas las rutas, no hay comunicación.
+
+---
+🔗 **Fuentes**
+- [What is VPC peering? - Amazon VPC Peering Guide](https://docs.aws.amazon.com/vpc/latest/peering/what-is-vpc-peering.html)
+- [How VPC peering connections work (limitaciones) - Amazon VPC Peering Guide](https://docs.aws.amazon.com/vpc/latest/peering/vpc-peering-basics.html)

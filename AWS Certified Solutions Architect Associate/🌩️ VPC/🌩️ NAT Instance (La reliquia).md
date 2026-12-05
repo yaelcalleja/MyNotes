@@ -1,8 +1,8 @@
 - **¿Qué es y para qué servía?**
     
-    - Es una simple máquina virtual (EC2) pre-configurada por AWS (con una AMI especial) para hacer NAT.
+    - Es una simple máquina virtual (EC2) configurada para hacer NAT. Antes AWS daba una AMI especial (NAT AMI), pero está basada en Amazon Linux AMI 2018.03 (sin soporte desde dic 2023); hoy si la quieres te armas tu propia NAT AMI (AL2023 + iptables).
         
-    - Vive obligatoriamente en la **Public Subnet** y necesita una **Elastic IP**.
+    - Vive obligatoriamente en la **Public Subnet** y necesita una **Elastic IP** (o una IP pública).
         
     - **Propósito:** Darle salida a internet a los servidores que están en las subnets privadas (para descargar parches, actualizaciones, etc.).
          
@@ -17,3 +17,9 @@
     - **No tiene Alta Disponibilidad (HA) nativa:** Si se muere la AZ, se muere tu internet. Para hacerla tolerante a fallos, tienes que armar un desmadre con scripts para actualizar la **Route Table** manualmente.
         
     - Tú administras el sistema operativo (OS patches, seguridad, etc).
+
+---
+🔗 **Fuentes**
+- [NAT instances](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_NAT_Instance.html)
+- [Enable private resources to communicate outside the VPC (NAT instance setup)](https://docs.aws.amazon.com/vpc/latest/userguide/work-with-nat-instances.html)
+- [Compare NAT gateways and NAT instances](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-comparison.html)

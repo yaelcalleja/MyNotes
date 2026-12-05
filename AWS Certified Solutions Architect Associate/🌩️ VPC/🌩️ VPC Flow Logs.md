@@ -24,7 +24,7 @@
     
     - **Amazon S3:** Ideal para almacenamiento a largo plazo y para usar **Amazon Athena** (para consultarlo con queries SQL).
         
-    - **CloudWatch Logs:** Ideal para crear alarmas y métricas en tiempo real.
+    - **CloudWatch Logs:** Ideal para crear alarmas y métricas casi en tiempo real (los Flow Logs llegan con unos minutos de retraso, no son real-time).
         
     - **Kinesis Data Firehose:** Para mandarlo a herramientas de terceros (ej. Splunk, Datadog).
         
@@ -40,3 +40,9 @@
         
     - Tráfico DHCP.
         
+
+---
+🔗 **Fuentes**
+- [Logging IP traffic using VPC Flow Logs - Amazon VPC User Guide](https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html)
+- [Flow logs basics - Amazon VPC User Guide](https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-basics.html)
+- [Flow log limitations - Amazon VPC User Guide](https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-limitations.html)

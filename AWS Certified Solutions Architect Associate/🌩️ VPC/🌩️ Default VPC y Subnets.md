@@ -22,4 +22,12 @@
         
 - **¿Qué pasa si borras la Default VPC por error?**
     
-    - No pasa nada grave, pero para recuperarla no la creas a mano. AWS tiene un botón mágico en la consola llamado _"Create Default VPC"_ que te la vuelve a armar exactamente como venía de fábrica.
+    - No pasa nada grave, pero para recuperarla no la creas a mano. AWS tiene un botón mágico en la consola llamado _"Create Default VPC"_ que te arma una Default VPC **nueva** con la config de fábrica (la vieja no se puede restaurar).
+
+---
+🔗 **Fuentes**
+- [Default VPCs](https://docs.aws.amazon.com/vpc/latest/userguide/default-vpc.html)
+- [Default VPC components](https://docs.aws.amazon.com/vpc/latest/userguide/default-vpc-components.html)
+- [Default subnets](https://docs.aws.amazon.com/vpc/latest/userguide/default-subnet.html)
+- [Work with your default VPC and default subnets](https://docs.aws.amazon.com/vpc/latest/userguide/work-with-default-vpc.html)
+- [Subnets for your VPC](https://docs.aws.amazon.com/vpc/latest/userguide/configure-subnets.html)

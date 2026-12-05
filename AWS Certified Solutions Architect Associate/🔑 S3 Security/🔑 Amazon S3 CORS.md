@@ -17,3 +17,8 @@ Si un cliente hace una cross-origin request a nuestro S3 bucket, tenemos que hab
 - O se puede habilitar para todos los orígenes (*).
 
 Si una pregunta menciona que la página web carga bien el texto, pero no cargan las imágenes, los videos o las fuentes tipográficas, y el desarrollador ve un error en la consola del navegador... la respuesta correcta es el 99% de las veces **Habilitar CORS en el bucket de destino**.
+
+---
+🔗 **Fuentes**
+- [Using cross-origin resource sharing (CORS)](https://docs.aws.amazon.com/AmazonS3/latest/userguide/cors.html)
+- [Elements of a CORS configuration](https://docs.aws.amazon.com/AmazonS3/latest/userguide/ManageCorsUsing.html)

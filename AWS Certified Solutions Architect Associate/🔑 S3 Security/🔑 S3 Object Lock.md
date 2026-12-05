@@ -1,4 +1,4 @@
-> 💡 Concepto: Similar a los Vault Lock de Glacier pero con un par de diferencias, en este se aplica para los objetos de cualquier tipo de bucket dentro de S3 a excepción de glacier.
+> 💡 Concepto: Similar a los Vault Lock de Glacier pero con un par de diferencias, en este se aplica para los objetos de los buckets (general purpose) de S3 en cualquier storage class, Glacier incluido (el lock se mantiene aunque Lifecycle mueva el objeto de clase).
 
 - 🌍 **Alcance (Scope)**
 	- [x] 🌐 Global (Regional)
@@ -17,5 +17,11 @@
 
 ☠️ La Trampa (Exam Hint):
 
-- Para poder usar S3 Object Lock, es necesario haber habilitado el versionado.
+- Para poder usar S3 Object Lock, es necesario haber habilitado el versionado. Una vez que activas Object Lock en un bucket ya no lo puedes desactivar ni suspender el versionado.
 - Para usar tanto Compliance como Governance, necesitamos establecer un periodo en el que el objeto sera protegido (Dicho periodo se puede extender).
+
+---
+🔗 **Fuentes**
+- [Locking objects with Object Lock](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html)
+- [Object Lock considerations](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock-managing.html)
+- [Configuring S3 Object Lock](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock-configure.html)

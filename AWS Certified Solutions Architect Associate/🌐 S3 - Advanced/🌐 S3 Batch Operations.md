@@ -11,3 +11,8 @@
 ☠️ La Trampa (Exam Hint):
 
 Por medio de batch operations podemos encriptar de golpe todos los objetos dentro de un bucket
+
+---
+🔗 **Fuentes**
+- [Performing object operations in bulk with Batch Operations](https://docs.aws.amazon.com/AmazonS3/latest/userguide/batch-ops.html)
+- [Amazon S3 Batch Operations](https://aws.amazon.com/s3/features/batch-operations/)

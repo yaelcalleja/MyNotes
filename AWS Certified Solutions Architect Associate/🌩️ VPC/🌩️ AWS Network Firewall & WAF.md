@@ -15,3 +15,8 @@
 |**NACLs**|Subnet|Bloqueo (DENY) de IPs específicas a nivel subred. Stateless.|
 |**AWS WAF**|Capa 7 (Web)|Proteger aplicaciones web de SQLi, XSS, bots. Se atacha a ALB, CloudFront o API Gateway.|
 |**Network Firewall**|Toda la VPC|Inspección de tráfico saliente/entrante, IPS/IDS, listas blancas de dominios (ej. "solo salir a github.com").|
+
+---
+🔗 **Fuentes**
+- [AWS Network Firewall FAQs](https://aws.amazon.com/network-firewall/faqs/)
+- [AWS WAF (Developer Guide)](https://docs.aws.amazon.com/waf/latest/developerguide/waf-chapter.html)

@@ -6,7 +6,7 @@
         
 - **Reglas de ORO del examen:**
     
-    - **Relación 1:1:** Solo puedes atachar **UN (1)** Internet Gateway por cada VPC. Ni más, ni menos.
+    - **Relación 1:1:** Solo puedes atachar **UN (1)** Internet Gateway por cada VPC. Ni más (eso sí, una VPC puede no tener ninguno, como las privadas).
         
     - **Escalamiento automático:** Es un servicio administrado (Fully Managed). Es **Altamente Disponible (HA)** por naturaleza. No se clona, no se escala manualmente, no se le sube la RAM. AWS se encarga de que soporte cualquier tsunami de tráfico.
         
@@ -17,3 +17,8 @@
     2. Que la **Route Table** de su Subnet tenga la ruta `0.0.0.0/0` apuntando a ese IGW.
         
     3. Que la instancia EC2 tenga una **IP Pública** (o Elastic IP) asignada.
+
+---
+🔗 **Fuentes**
+- [Enable internet access for a VPC using an internet gateway](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Internet_Gateway.html)
+- [Amazon VPC quotas](https://docs.aws.amazon.com/vpc/latest/userguide/amazon-vpc-limits.html)

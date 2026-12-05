@@ -22,4 +22,9 @@
         
     - **Subnet Pública:** Su Route Table tiene una ruta que manda el tráfico de internet (`0.0.0.0/0`) hacia un **Internet Gateway (IGW)**. Aquí pones tus Web Servers o Load Balancers.
         
-    - **Subnet Privada:** Su Route Table **NO** tiene ruta al IGW. Está aislada del exterior. Aquí escondes tu base de datos (RDS) o servidores backend.
+    - **Subnet Privada:** Su Route Table **NO** tiene ruta directa al IGW. Nadie de internet le puede iniciar conexión; si necesita salir (parches, APIs), usa un **NAT** (si no tiene ninguna ruta fuera de la VPC, AWS la llama **Isolated subnet**). Aquí escondes tu base de datos (RDS) o servidores backend.
+
+---
+🔗 **Fuentes**
+- [Subnets for your VPC](https://docs.aws.amazon.com/vpc/latest/userguide/configure-subnets.html)
+- [Subnet CIDR blocks (IPs reservadas)](https://docs.aws.amazon.com/vpc/latest/userguide/subnet-sizing.html)

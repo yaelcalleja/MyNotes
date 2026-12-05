@@ -6,6 +6,8 @@
         
     - Solo soportan reglas de **ALLOW** (permitir). Todo lo demás está denegado por defecto.
         
+    - Evalúan **TODAS** las reglas antes de decidir (no tienen número ni orden, a diferencia del NACL).
+        
 - **NACLs - Network Access Control Lists (El guardia de la frontera - Stateless):**
     
     - Actúan a nivel de **Subnet**.
@@ -31,3 +33,11 @@
     - Son puertos altos (generalmente **1024 - 65535**) que el sistema operativo abre temporalmente del lado del cliente para recibir la respuesta de un servidor.
         
     - Como el NACL es **Stateless**, siempre debes abrir este rango de puertos altos en la dirección de retorno para que tus aplicaciones puedan comunicarse.
+
+---
+🔗 **Fuentes**
+- [Compare security groups and network ACLs](https://docs.aws.amazon.com/vpc/latest/userguide/infrastructure-security.html)
+- [Control subnet traffic with network access control lists](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html)
+- [Default network ACL for a VPC](https://docs.aws.amazon.com/vpc/latest/userguide/default-network-acl.html)
+- [Custom network ACLs for your VPC (Ephemeral ports)](https://docs.aws.amazon.com/vpc/latest/userguide/custom-network-acl.html)
+- [Control traffic to your AWS resources using security groups](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html)
