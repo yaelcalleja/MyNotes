@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: ec2-spot-subasta
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  La nota deja de describir Spot como subasta, conserva lo correcto, cita fuentes oficiales y reporta cada cambio.

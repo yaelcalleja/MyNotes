@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: ebs-alcance-y-tipos
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  La nota corrige el alcance (EBS atado a una AZ) y la afirmación de que solo hay 4 tipos, con cambios mínimos, fuentes oficiales y un reporte de cambios.

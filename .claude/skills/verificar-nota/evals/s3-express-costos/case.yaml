@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: s3-express-costos
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  La nota corrige la afirmación de costo (almacenamiento más caro que Standard, peticiones más baratas), conserva el estilo, cita fuentes oficiales y reporta cada cambio.
