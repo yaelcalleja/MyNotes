@@ -8,6 +8,8 @@
 	- [ ] **Multi-AZ:** Sobrevive si se cae una zona completa (ojo: **EFS One Zone** vive en 1 sola AZ, más barato pero no sobrevive).
 	- [ ] **NFSv4:** Protocolo que usa (Network File System).
 	- [ ] **Storage Tiers (IA):** Mueve archivos viejos a "Infrequent Access" para ahorrar dinero (Lifecycle policies).
+	- [ ] **Storage Classes:** 3 sabores: **Standard** (lo que usas seguido), **Infrequent Access (IA)** (casi no lo tocas) y **Archive** (unas pocas veces al año, el más barato; requiere Elastic throughput). Lifecycle mueve los archivos entre ellas.
+	- [ ] **File System Types:** **Regional** (Multi-AZ, el default) vs **One Zone** (1 AZ, más barato, para dev/test o data que puedes recrear).
 
 ☠️ La Trampa (Exam Hint):
 

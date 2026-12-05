@@ -44,7 +44,9 @@ Clasifica cada afirmación verificada:
 - Cambia **solo el fragmento incorrecto** y conserva todo lo demás: emojis, estructura (Concepto / Alcance / Keywords / Trampa), tablas, negritas, casillas `- [ ]` de estudio (no las marques), errores de ortografía o acentos, spanglish. La informalidad es intencional.
 - Escribe la corrección **en la misma voz** que la nota: corta, directa, informal. Nada de párrafos de documentación.
 - Después de cada cambio, relee la nota completa: si otra parte (sobre todo la Trampa o el Concepto) dice lo mismo que corregiste o ahora lo contradice, corrígela también. Una nota que se contradice confunde más que una con un error.
-- Si falta algo y esa ausencia hace que la nota sea falsa (p. ej. "hay 4 tipos" cuando hay más), arréglalo con lo mínimo para que deje de ser falsa. Completar la nota con temas nuevos **no** es tarea de esta skill.
+- Si falta algo y esa ausencia hace que la nota sea falsa (p. ej. "hay 4 tipos" cuando hay más), arréglalo con lo mínimo para que deje de ser falsa.
+- **Huecos dentro del mismo tema:** si la nota ya trata algo pero le falta un dato que es parte directa de eso (el % de descuento de una opción que da para las demás, las variantes o clases de un servicio que solo menciona de pasada), añádelo en una línea con el mismo estilo, **siempre que ninguna otra nota del vault lo cubra** (búscalo con `grep -ril` en la carpeta del dominio antes de añadir). Si otra nota ya lo cubre, no lo dupliques: menciónalo en el reporte. Un dato a medias se estudia mal y el examen pregunta justo esas comparaciones.
+- Temas nuevos que la nota no toca (otro servicio, otra opción que nunca menciona) **no** son tarea de esta skill: déjalos en "Ojo para el examen".
 - No toques el frontmatter (eso es de `frontmatter-nota`) ni notas de `Universidad de Guadalajara/`.
 - Los cambios se aplican directo, sin pedir aprobación: el vault está en Git y el reporte del paso 5 dice exactamente qué cambió, así que el usuario puede revertir lo que no le guste.
 

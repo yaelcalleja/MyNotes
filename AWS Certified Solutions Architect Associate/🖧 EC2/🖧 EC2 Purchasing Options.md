@@ -6,7 +6,7 @@
 - 🔑 **Keywords (Gatillos)**
 	- [ ] **On-Demand:** Paga por segundo/hora. Sin compromiso. Caro. Para cargas cortas o impredecibles .
 	- [ ] **Reserved (Standard):** Contrato 1-3 años. ~72% descuento. Para bases de datos o cargas estables.
-	- [ ] **Convertible Reserved:** Puedes cambiar el tipo de instancia (ej. de T3 a M5) si tus necesidades cambian.
+	- [ ] **Convertible Reserved:** Contrato 1-3 años. ~66% descuento (menos que el Standard por la flexibilidad). Puedes cambiar el tipo de instancia (ej. de T3 a M5) si tus necesidades cambian.
 	- [ ] **Spot:** Capacidad sobrante (ya NO es subasta: AWS pone el precio según oferta/demanda). Para procesos que pueden fallar/interrumpirse .
 
 ☠️ La Trampa (Exam Hint):
