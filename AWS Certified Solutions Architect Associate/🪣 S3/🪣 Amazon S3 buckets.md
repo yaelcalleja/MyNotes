@@ -9,13 +9,20 @@
 	- [ ] **Asynchronous replicas** - Se puede copiar un contenido de un contenedor a otro de forma a-sincrónica, de manera que el otro contenedor recibirá los objetos del primero.
 	- [ ] **Versioning -** Se tiene que activar al nivel del bucket y nos permite actualizar archivos dentro del bucket y al mismo tiempo mantener la version anterior de ese mismo archivo.
 	- [ ] **Unique names** - Cada bucket debe tener un nombre único a lo largo de todo el mundo.
-	- [ ] **Buckets capacity** - Infinita. Tamaño máximo por objeto : **5 TB.**
+	- [ ] **Buckets capacity** - Infinita. Tamaño máximo por objeto : **50 TB** (antes 5 TB, cambió en dic 2025).
 
 ☠️ La Trampa (Exam Hint):
 
 - **Extras de las Asynchronous Replicas:**
     
-	Para usarlos debe activarse en versionado en ambos buckets y no esta permitido el chained replicas, solo se puede copiar de de bucket 1 a bucket 2, bucket 2 no puede copiar a un 3er bucket.
+	Para usarlos debe activarse en versionado en ambos buckets y no esta permitido el chained replicas, si copias de de bucket 1 a bucket 2 y bucket 2 tiene regla a un 3er bucket, las réplicas que llegaron del bucket 1 NO pasan al 3ro (solo con Batch Replication).
     
 	- **CRR**: Cross Region Replicas
 	- **SRR**: Same Region Replicas
+
+---
+🔗 **Fuentes**
+- [Amazon S3 increases the maximum object size to 50 TB](https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-s3-maximum-object-size-50-tb)
+- [General purpose bucket naming rules](https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucketnamingrules.html)
+- [Requirements and considerations for replication](https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication-requirements.html)
+- [What does Amazon S3 replicate?](https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication-what-is-isnot-replicated.html)

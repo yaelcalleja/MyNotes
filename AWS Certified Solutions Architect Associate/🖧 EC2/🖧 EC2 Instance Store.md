@@ -14,3 +14,9 @@
 
 > La data es EFÍMERA (Ephemeral).  
 > Sobrevive a un Reboot (reinicio), pero MUERE irremediablemente si haces Stop o Terminate. Si el disco físico falla, pierdes todo.
+
+---
+🔗 **Fuentes**
+- [Instance store temporary block storage for EC2 instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/InstanceStorage.html)
+- [Data persistence for Amazon EC2 instance store volumes](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-store-lifetime.html)
+- [Storage optimized Amazon EC2 instance types](https://aws.amazon.com/ec2/instance-types/storage-optimize/)

@@ -58,7 +58,7 @@ Al final de la nota, añade (o amplía, si ya existe) una sección con los artí
 - [Título del artículo](URL)
 ```
 
-Sin duplicados, sin comentarios extra y sin fecha. Si la nota ya tiene enlaces propios en otra parte, no los muevas.
+Deja siempre una línea en blanco antes del `---`: si queda pegado a la última línea de texto, Markdown convierte esa línea en un título. Sin duplicados, sin comentarios extra y sin fecha. Si la nota ya tiene enlaces propios en otra parte, no los muevas.
 
 ### 6. Informar
 Termina con este reporte en el chat:

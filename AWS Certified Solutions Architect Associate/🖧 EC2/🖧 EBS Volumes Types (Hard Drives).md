@@ -2,7 +2,7 @@
 
 - 🌍 **Alcance (Scope)**
 	- [ ] 🌐 Global (Regional)
-	- [ ] 🔒 AZ Locked (Atrapado en la Zona)
+	- [x] 🔒 AZ Locked (Atrapado en la Zona)
 - 🔑 **Keywords (Gatillos)**
 
 |   |   |   |   |
@@ -17,3 +17,10 @@
 
 Solo los **SSD** (gp2/3 y io1/2) pueden ser **Boot Volumes** (donde instalas el OS).  
 Los **HDD** (st1 y sc1) son **SOLO para DATA**. Nunca puedes arrancar Windows/Linux desde un HDD en AWS
+
+---
+🔗 **Fuentes**
+- [Amazon EBS volume types](https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volume-types.html)
+- [Amazon EBS volumes](https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volumes.html)
+- [Amazon EBS General Purpose SSD volumes](https://docs.aws.amazon.com/ebs/latest/userguide/general-purpose.html)
+- [Attach an EBS volume to multiple EC2 instances using Multi-Attach](https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volumes-multi.html)
