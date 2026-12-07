@@ -17,6 +17,8 @@
     - **No tiene Alta Disponibilidad (HA) nativa:** Si se muere la AZ, se muere tu internet. Para hacerla tolerante a fallos, tienes que armar un desmadre con scripts para actualizar la **Route Table** manualmente.
         
     - Tú administras el sistema operativo (OS patches, seguridad, etc).
+        
+    - **Lo que sí tiene y el NAT Gateway no:** Le puedes poner **Security Groups**, puede servir de **bastion** y soporta **port forwarding**. Al NAT Gateway no se le asocia Security Group (su tráfico se controla con el NACL de su subnet).
 
 ---
 🔗 **Fuentes**

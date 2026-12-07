@@ -20,6 +20,7 @@
 
 - **Multi-Part Upload:** Se recomienda para archivos arriba de 100 MB y se debe usar para archivos arriba de 5 GB.
 - **S3 Transfer Acceleration:** Admite subir archivos con “Multi-Part Upload”
+- **Más prefijos = más velocidad:** El límite es **por prefijo**, así que repartir las peticiones en muchos prefijos deja que S3 las atienda en paralelo (ojo: solo acomodar carpetas no sube el límite por sí solo, lo que cuenta es repartir las peticiones).
 
 ---
 🔗 **Fuentes**

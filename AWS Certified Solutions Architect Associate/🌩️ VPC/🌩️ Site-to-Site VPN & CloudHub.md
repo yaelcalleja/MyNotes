@@ -31,6 +31,12 @@
     - El tráfico va de una sucursal física a otra rebotando en el VGW de AWS (usa un modelo hub-and-spoke).
         
     - Requiere VPNs con ruteo **dinámico (BGP)** y un **ASN distinto** por cada CGW; las sucursales no deben tener IPs que se traslapen.
+        
+- **Primos de la VPN (De examen):**
+    
+    - **Accelerated Site-to-Site VPN:** Usa **Global Accelerator** para meter tu tráfico a la red de AWS en el edge location más cercano. Solo funciona con **Transit Gateway** (el VGW no lo soporta).
+        
+    - **AWS Client VPN:** VPN administrada para **usuarios individuales** (laptop con cliente OpenVPN) que se conectan desde cualquier lugar. Site-to-Site = la oficina completa; Client VPN = personas.
 
 ---
 🔗 **Fuentes**
@@ -40,3 +46,5 @@
 - [Redundant Site-to-Site VPN connections for failover](https://docs.aws.amazon.com/vpn/latest/s2svpn/vpn-redundant-connection.html)
 - [Site-to-Site VPN routing options](https://docs.aws.amazon.com/vpn/latest/s2svpn/VPNRoutingTypes.html)
 - [Secure communication between Site-to-Site VPN connections using VPN CloudHub](https://docs.aws.amazon.com/vpn/latest/s2svpn/VPN_CloudHub.html)
+- [Accelerated AWS Site-to-Site VPN connections](https://docs.aws.amazon.com/vpn/latest/s2svpn/accelerated-vpn.html)
+- [What is AWS Client VPN?](https://docs.aws.amazon.com/vpn/latest/clientvpn-admin/what-is.html)

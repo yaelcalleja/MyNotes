@@ -11,6 +11,7 @@
 	- [ ] **Deployment options -** Existen dos tipos de deploy disponibles (en **FSx for Lustre**):
 		- Scratch File System: Es de almacenamiento temporal, es decir que la data no se replica, si el sistema falla adios información, sin embargo es rapidísimo, tiene burst de hasta 6 veces su baseline (200MBps por TiB).
 		- Persistent File System: Para largo plazo: la data se replica dentro de la misma AZ y si falla un server se reemplaza en minutos.
+	- [ ] **Single-AZ vs Multi-AZ (FSx for Windows) -** Multi-AZ tiene un file server en standby en otra AZ con **failover automático** (normalmente <30 s). Single-AZ, en una falla, tarda ~30 min en recuperarse.
 
 ☠️ La Trampa (Exam Hint):
 
@@ -25,3 +26,4 @@
 - [Deployment and storage class options for FSx for Lustre file systems](https://docs.aws.amazon.com/fsx/latest/LustreGuide/using-fsx-lustre.html)
 - [Amazon FSx for NetApp ONTAP features](https://aws.amazon.com/fsx/netapp-ontap/features/)
 - [Amazon FSx for OpenZFS features](https://aws.amazon.com/fsx/openzfs/features/)
+- [Availability and durability: Single-AZ and Multi-AZ file systems](https://docs.aws.amazon.com/fsx/latest/WindowsGuide/high-availability-multiAZ.html)

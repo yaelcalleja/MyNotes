@@ -33,6 +33,8 @@
     - **Pro-Tip de Examen (VPC Peering):** Como todas las Default VPCs usan el mismo bloque `172.31.x.x`, **NO puedes conectarlas por VPC Peering**.
         
     - Regla de oro: Cero **Overlapping CIDRs** (IPs superpuestas) si quieres rutear tráfico entre VPCs.
+        
+    - **¿Qué rangos uso?** AWS recomienda los privados del **RFC 1918**: `10.0.0.0/8`, `172.16.0.0/12` y `192.168.0.0/16` (puedes usar un rango público, pero no es lo recomendado).
 
 ---
 🔗 **Fuentes**

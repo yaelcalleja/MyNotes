@@ -27,6 +27,16 @@
     - Para cifrado de grado militar (IPsec) y cumplimiento normativo, debes configurar una **Site-to-Site VPN sobre la conexión Direct Connect**.
         
     - Alternativa en capa 2: **MACsec**, solo en Dedicated Connections (no Hosted) y cifra solo el tramo de tu router a la ubicación DX.
+        
+- **Resiliencia y Extras (De examen):**
+    
+    - **Direct Connect Gateway:** Recurso global; con una sola conexión DX llegas a VPCs de **varias regiones** (y de otras cuentas).
+        
+    - **LAG (Link Aggregation Group):** Junta varias conexiones (LACP) como si fueran una sola. Todas con el **mismo ancho de banda** y en la **misma ubicación DX** (máx. 4, o 2 si son de 100/400 Gbps).
+        
+    - **Resiliencia:** _High_ = conexiones en 2 ubicaciones DX distintas (SLA 99.9%). _Maximum_ = conexiones separadas en **dispositivos separados en más de una ubicación** (SLA 99.99%), aguanta hasta que se caiga una ubicación completa.
+        
+    - **Backup barato:** Una **Site-to-Site VPN** como respaldo del DX. Ojo: cada túnel da máx. **1.25 Gbps** y AWS no la recomienda como backup de un DX de más de 1 Gbps (salvo terminándola en un **Transit Gateway** con ECMP).
 
 ---
 🔗 **Fuentes**
@@ -35,3 +45,7 @@
 - [Direct Connect virtual interfaces and hosted virtual interfaces](https://docs.aws.amazon.com/directconnect/latest/UserGuide/WorkingWithVirtualInterfaces.html)
 - [Encryption in AWS Direct Connect](https://docs.aws.amazon.com/directconnect/latest/UserGuide/encryption-in-transit.html)
 - [MAC Security in Direct Connect](https://docs.aws.amazon.com/directconnect/latest/UserGuide/MACsec.html)
+- [Direct Connect gateways](https://docs.aws.amazon.com/directconnect/latest/UserGuide/direct-connect-gateways-intro.html)
+- [Direct Connect link aggregation groups (LAGs)](https://docs.aws.amazon.com/directconnect/latest/UserGuide/lags.html)
+- [AWS Direct Connect Resiliency Toolkit](https://docs.aws.amazon.com/directconnect/latest/UserGuide/resiliency_toolkit.html)
+- [AWS Direct Connect Resiliency Recommendations](https://aws.amazon.com/directconnect/resiliency-recommendation/)
