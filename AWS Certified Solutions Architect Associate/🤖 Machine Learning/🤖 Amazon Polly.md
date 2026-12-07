@@ -9,4 +9,9 @@
 
 ☠️ La Trampa (Exam Hint):
 
-- Si queremos customizar cosas como whispers o algo parecido usamos SSML, si solo queremos realizar ciertos énfasis usamos Lexicon.
+- Si queremos customizar cosas como whispers, énfasis o respiraciones usamos SSML; si solo queremos cambiar cómo se pronuncia una palabra o acrónimo (ej. AWS, W3C) usamos Lexicon.
+
+---
+🔗 **Fuentes**
+- [Managing lexicons (Polly)](https://docs.aws.amazon.com/polly/latest/dg/managing-lexicons.html)
+- [Supported SSML tags (Polly)](https://docs.aws.amazon.com/polly/latest/dg/supportedtags.html)

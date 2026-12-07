@@ -3,3 +3,7 @@
 - 🌍 **Alcance (Scope)**
 	- [x] 🌐 Global (Regional)
 	- [ ] 🔒 AZ Locked (Atrapado en la Zona)
+
+☠️ La Trampa (Exam Hint):
+
+- [colocar exam hint con skill de complementacion]

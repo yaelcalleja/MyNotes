@@ -6,8 +6,12 @@
 - 🔑 **Keywords (Gatillos)**
 	- [ ] **Fun uses -** Hay amplios usos para este servicio, análisis facial, búsquedas faciales, crear bases de datos de caras familiares o comparación con celebridades, tu imaginación es el límite.
 	- [ ] **Content Moderation -** Existe un feature nativa para detectar contenido que es inapropiado, que no queremos o que puede ser ofensivo.
-	- [ ] **Use cases -** Labeling, Content Moderation, Text Detection, Face Detection and Analysis, Face Search and Verification, Celebrity Recognition, Pathing, etc.
+	- [ ] **Use cases -** Labeling, Content Moderation, Text Detection, Face Detection and Analysis, Face Search and Verification, Celebrity Recognition, Pathing (descontinuado desde el 31 oct 2025), etc.
 
 ☠️ La Trampa (Exam Hint):
 
-- S
+- [colocar exam hint con skill de complementacion]
+
+---
+🔗 **Fuentes**
+- [People pathing (Rekognition)](https://docs.aws.amazon.com/rekognition/latest/dg/persons.html)

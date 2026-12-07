@@ -10,6 +10,10 @@
         
     - **Automatización y Repetitividad:** Despliegas lo mismo en `dev`, `qa` y `prod` sin errores de "dedo".
         
-- **CloudFormation Designer:** Una herramienta visual en la consola de AWS. Te permite dibujar tu arquitectura y que te escupa el código, o meterle el código y que te dibuje el diagrama. Excelente para ver qué estás haciendo.
+- **CloudFormation Designer:** (Ya reemplazado por **Infrastructure Composer**, que hoy es la herramienta recomendada). Una herramienta visual en la consola de AWS. Te permite dibujar tu arquitectura y que te escupa el código, o meterle el código y que te dibuje el diagrama. Excelente para ver qué estás haciendo.
     
 - **🔥 Clave de Examen - Drift Detection:** Es la función que usas para saber si algún _cowboy_ se metió a la consola a cambiar configuraciones a mano, haciendo que la realidad ya no coincida con tu plantilla de CloudFormation.
+
+---
+🔗 **Fuentes**
+- [What is AWS Infrastructure Composer?](https://docs.aws.amazon.com/infrastructure-composer/latest/dg/what-is-composer.html)

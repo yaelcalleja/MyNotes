@@ -6,4 +6,9 @@
     
 - **🔥 Clave de Examen - Reputación y Bounces:** AWS cuida la reputación de sus IPs con su vida. Si tu app manda correos a direcciones falsas y generas muchos **Bounces** (rebotes) o **Complaints** (quejas de spam), AWS te congela la cuenta.
     
-- **Automatización del chisme:** Para proteger tu reputación, integras SES obligatoriamente con **Amazon SNS**. Así, cada vez que un correo rebota, SES le avisa a SNS, y SNS dispara el chisme al resto de tu arquitectura (Sqs, Lambda, etc.) para que dejes de enviarle correos a ese usuario.
+- **Automatización del chisme:** Para proteger tu reputación, tienes que activar algún aviso de bounces/complaints; lo clásico es integrar SES con **Amazon SNS** (también hay email de feedback o event publishing a EventBridge, Firehose o CloudWatch). Así, cada vez que un correo rebota, SES le avisa a SNS, y SNS dispara el chisme al resto de tu arquitectura (Sqs, Lambda, etc.) para que dejes de enviarle correos a ese usuario.
+
+---
+🔗 **Fuentes**
+- [Setting up event notifications for Amazon SES](https://docs.aws.amazon.com/ses/latest/dg/monitor-sending-activity-using-notifications.html)
+- [Monitoring using Amazon SES event publishing](https://docs.aws.amazon.com/ses/latest/dg/monitor-using-event-publishing.html)
