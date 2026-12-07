@@ -13,8 +13,7 @@
 
 ☠️ La Trampa (Exam Hint):
 
-- Si necesitamos analizar data en S3 de forma serverless usando queries SQL serverless, athena tiene que ser nuestro principal pensamiento.
-- **Performance improvement -** Amazon nos cobrará 5 USD por TB de data escaneada, por lo que necesitaremos implementar medidas para reducir el costo por lote de data, para ello; Usaremos un data type llamado **columnar data** que suele usarse Apache Parquet o ORC y podemos usar Glue para convertir nuestra data en ese formato, comprimir la data para conseguir consultas más pequeñas, particionar tus datasets por medio de slashes en la ruta al objeto en S3 para facilitar tus queries y finalmente tener archivos grandes en lugar de muchos pequeños
+- [colocar exam hint con skill de complementacion]
 
 ---
 🔗 **Fuentes**

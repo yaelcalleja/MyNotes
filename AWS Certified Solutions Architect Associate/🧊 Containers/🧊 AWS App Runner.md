@@ -10,7 +10,7 @@
 
 ☠️ La Trampa (Exam Hint):
 
-NO usar el bucket de los logs que quieres guardar, para guardar el archivo de los logs, eso es un loop infinito porque cada cambio dentro del bucket dispara un record, ese record se guarda en el archivo y después invoca al log de regreso porque se volvió a cambiar el mismo bucket, entonces se vuelve infinito y llenara el espacio dentro de tu bucket.
+- [colocar exam hint con skill de complementacion]
 
 ---
 🔗 **Fuentes**
