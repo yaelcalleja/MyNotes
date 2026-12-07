@@ -32,3 +32,4 @@ Pasos concretos, referenciando `AGENTS.md` y `docs/ARCHITECTURE.md` cuando apliq
 | [vault-check](vault-check/SKILL.md) | Valida enlaces, MOC, notas huérfanas, nombres y tags del vault |
 | [frontmatter-nota](frontmatter-nota/SKILL.md) | Normaliza el frontmatter de cada nota al formato base, con diff y aprobación |
 | [verificar-nota](verificar-nota/SKILL.md) | Contrasta una nota con fuentes oficiales, corrige lo mínimo y reporta cada cambio con su fuente |
+| [complementar-nota](complementar-nota/SKILL.md) | Añade lo que el examen pregunta y la nota no dice: rellena marcadores de Exam Hint, temas faltantes (máx. 5 por nota) y notas vacías o nuevas, con fuentes oficiales |

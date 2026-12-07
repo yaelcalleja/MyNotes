@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: route53-temas-faltantes
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Se añaden (máximo 5) los temas de Route 53 que el examen pregunta y la nota no tiene, como las routing policies que faltan y health checks, en el mismo estilo, sin borrar nada, con fuentes y reporte.

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: cloudtrail-exam-hint
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  El marcador se reemplaza por Trampas reales sobre CloudTrail en la voz de la nota, con fuente oficial y reporte, sin tocar lo demás.

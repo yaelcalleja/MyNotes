@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: s3-replication-encryption-vacia
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  La nota vacía se escribe con la plantilla de las hermanas (Concepto, Alcance, Keywords, Trampa), explica cómo se replican objetos cifrados (SSE-KMS requiere habilitarlo y una key en destino), con fuentes oficiales y reporte.
