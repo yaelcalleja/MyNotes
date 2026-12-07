@@ -8,4 +8,9 @@
 
 ☠️ La Trampa (Exam Hint):
 
-- [colocar exam hint con skill de complementacion]
+- **Modelo propio vs servicio listo -** Si necesitas **construir, entrenar y desplegar tu propio modelo** de ML → **SageMaker AI**. Si el problema ya lo resuelve un servicio de IA administrado (Rekognition, Comprehend, Personalize...), esa es la respuesta: menos trabajo.
+
+---
+🔗 **Fuentes**
+- [What is Amazon SageMaker AI?](https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html)
+- [What is Amazon Personalize?](https://docs.aws.amazon.com/personalize/latest/dg/what-is-personalize.html)

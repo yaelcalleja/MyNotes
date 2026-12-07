@@ -9,8 +9,10 @@
 
 ☠️ La Trampa (Exam Hint):
 
-- [colocar exam hint con skill de complementacion]
+- **Chatbot vs Call center -** Interfaz conversacional (chatbot por **voz o texto**) → **Lex**. Centro de contacto (recibir llamadas, chats) → **Connect**. Juntos: el cliente llama a Connect y Lex entiende lo que dice.
+- **Ojo con el nombre:** Amazon Connect ahora se llama **Connect Customer** en la documentación.
 
 ---
 🔗 **Fuentes**
 - [What is Amazon Lex V2?](https://docs.aws.amazon.com/lexv2/latest/dg/what-is.html)
+- [What is Connect Customer?](https://docs.aws.amazon.com/connect/latest/adminguide/what-is-amazon-connect.html)

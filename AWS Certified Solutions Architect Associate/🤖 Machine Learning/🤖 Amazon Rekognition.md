@@ -10,8 +10,11 @@
 
 ☠️ La Trampa (Exam Hint):
 
-- [colocar exam hint con skill de complementacion]
+- **Imágenes y video -** Caras, objetos, **moderación de contenido** (detectar contenido inapropiado) o texto dentro de una foto → **Rekognition**.
+- **No lo confundas con Textract -** Si es un **documento** (formularios, tablas, facturas escaneadas) → **Textract**, no Rekognition.
 
 ---
 🔗 **Fuentes**
 - [People pathing (Rekognition)](https://docs.aws.amazon.com/rekognition/latest/dg/persons.html)
+- [What is Amazon Rekognition?](https://docs.aws.amazon.com/rekognition/latest/dg/what-is.html)
+- [What is Amazon Textract?](https://docs.aws.amazon.com/textract/latest/dg/what-is.html)

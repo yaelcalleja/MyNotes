@@ -10,4 +10,10 @@
 
 ☠️ La Trampa (Exam Hint):
 
-- [colocar exam hint con skill de complementacion]
+- **Audio → texto -** Subtítulos, transcribir llamadas o reuniones → **Transcribe**. Lo contrario (texto → voz) es **Polly**.
+- **Analizar lo que se dijo -** Transcribe solo convierte; para sacar sentimiento o entidades le pasas el texto a **Comprehend**.
+
+---
+🔗 **Fuentes**
+- [What is Amazon Transcribe?](https://docs.aws.amazon.com/transcribe/latest/dg/what-is.html)
+- [What is Amazon Comprehend?](https://docs.aws.amazon.com/comprehend/latest/dg/what-is.html)

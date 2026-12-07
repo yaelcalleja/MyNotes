@@ -10,4 +10,9 @@
 
 ☠️ La Trampa (Exam Hint):
 
-- [colocar exam hint con skill de complementacion]
+- **Recomendaciones -** "Recomendar productos/películas a cada usuario según su historial" → **Personalize** (servicio administrado), no armar tu propio modelo en SageMaker.
+
+---
+🔗 **Fuentes**
+- [What is Amazon Personalize?](https://docs.aws.amazon.com/personalize/latest/dg/what-is-personalize.html)
+- [What is Amazon SageMaker AI?](https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html)

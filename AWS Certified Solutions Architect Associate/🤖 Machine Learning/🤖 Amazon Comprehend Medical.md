@@ -10,4 +10,11 @@
 
 ☠️ La Trampa (Exam Hint):
 
-- [colocar exam hint con skill de complementacion]
+- **Comprehend vs Comprehend Medical -** Si el texto es **clínico** (notas del doctor, recetas) o piden detectar **PHI** → Comprehend **Medical**. Texto normal (emails, reseñas) → Comprehend a secas.
+- **Si viene en audio -** Primero **Transcribe** (voz → texto) y luego Comprehend Medical. Comprehend no escucha audio.
+
+---
+🔗 **Fuentes**
+- [What is Amazon Comprehend Medical?](https://docs.aws.amazon.com/comprehend-medical/latest/dev/comprehendmedical-welcome.html)
+- [What is Amazon Comprehend?](https://docs.aws.amazon.com/comprehend/latest/dg/what-is.html)
+- [What is Amazon Transcribe?](https://docs.aws.amazon.com/transcribe/latest/dg/what-is.html)

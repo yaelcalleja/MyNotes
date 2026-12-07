@@ -9,4 +9,9 @@
 
 ☠️ La Trampa (Exam Hint):
 
-- [colocar exam hint con skill de complementacion]
+- **Buscar en documentos con preguntas -** "Los empleados quieren hacer preguntas en lenguaje natural sobre los manuales/PDFs/wikis de la empresa" → **Kendra** (búsqueda inteligente), no OpenSearch (búsqueda de texto/logs).
+- **Ojo:** Kendra **ya no acepta clientes nuevos**; AWS recomienda **Amazon Bedrock Knowledge Bases**. En preguntas viejas del examen puede seguir saliendo.
+
+---
+🔗 **Fuentes**
+- [What is Amazon Kendra?](https://docs.aws.amazon.com/kendra/latest/dg/what-is-kendra.html)

@@ -9,4 +9,11 @@
 
 ☠️ La Trampa (Exam Hint):
 
-- [colocar exam hint con skill de complementacion]
+- **El análisis de TEXTO -** Sentimiento (positivo/negativo), entidades, frases clave, idioma o **PII** en texto → **Comprehend**.
+- **No lo confundas -** Sacar texto de un documento escaneado → **Textract**; de una imagen/video → **Rekognition**; de un audio → **Transcribe**. Comprehend solo **analiza** el texto que ya tienes.
+
+---
+🔗 **Fuentes**
+- [What is Amazon Comprehend?](https://docs.aws.amazon.com/comprehend/latest/dg/what-is.html)
+- [What is Amazon Textract?](https://docs.aws.amazon.com/textract/latest/dg/what-is.html)
+- [What is Amazon Transcribe?](https://docs.aws.amazon.com/transcribe/latest/dg/what-is.html)

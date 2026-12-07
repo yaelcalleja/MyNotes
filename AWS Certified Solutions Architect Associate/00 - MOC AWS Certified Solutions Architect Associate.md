@@ -1006,6 +1006,8 @@ Notas de estudio:
 
 [[🔩 AWS Cost Anomaly Detection]]
 
+[[🔩 AWS Budgets]]
+
 [[🛡️ Arquitectura Anti-DDoS en AWS]]
 
 [[🔩 IAM PassRole con CloudFormation]]
