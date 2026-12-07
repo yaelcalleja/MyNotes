@@ -11,6 +11,7 @@
 
 - **Only user, not group:** En el caso de IAM boundaries, esas limitaciones se realizan por usuario y no por grupo.
 - Lógica visual.
+- **El Deny explícito siempre gana:** Un `Deny` explícito en una identity-based policy, en una resource-based policy o en una SCP **le gana a cualquier Allow**. Y si nada dice Allow, el default es Deny.
 
 
 - **How to -** Un documento para poder visualizar como usar la lógica IAM: https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html

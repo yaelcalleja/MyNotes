@@ -14,6 +14,7 @@
 - **Usuarios Internos (Data Plane):** Para generar, rotar o usar las llaves, necesitas un usuario interno del HSM (_Crypto Officer_ o _Crypto User_).
     
 - **Integración:** Las aplicaciones se comunican con el HSM usando APIs estándar de la industria como **PKCS#11, Java JCE o Microsoft CNG**, _no_ con la API tradicional de AWS.
+- **KMS + CloudHSM (Custom Key Store):** Si quieres la integración de KMS con todos los servicios **pero** que las llaves vivan en tu clúster de CloudHSM, creas un **CloudHSM key store** en KMS. Ojo: solo llaves simétricas AES, sin rotación automática ni Multi-Region keys.
     
 
 ### 🌍 Arquitectura y Disponibilidad
@@ -28,3 +29,4 @@
 - [Compliance validation for AWS CloudHSM](https://docs.aws.amazon.com/cloudhsm/latest/userguide/fips-validation.html)
 - [AWS CloudHSM FAQs](https://aws.amazon.com/cloudhsm/faqs/)
 - [AWS Key Management Service (overview)](https://docs.aws.amazon.com/kms/latest/developerguide/overview.html)
+- [AWS CloudHSM key stores](https://docs.aws.amazon.com/kms/latest/developerguide/keystore-cloudhsm.html)

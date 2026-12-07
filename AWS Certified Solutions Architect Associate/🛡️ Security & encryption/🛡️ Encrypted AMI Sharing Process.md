@@ -12,6 +12,7 @@
 ☠️ La Trampa (Exam Hint):
 
 - Este proceso vendrá en el examen.
+- **"No puedo compartir mi AMI cifrada" →** Si sus snapshots están cifrados con la key default `aws/ebs` **no se puede compartir**. Tiene que estar cifrada con una **customer managed key** y compartir esa key con la otra cuenta.
 
 ---
 🔗 **Fuentes**

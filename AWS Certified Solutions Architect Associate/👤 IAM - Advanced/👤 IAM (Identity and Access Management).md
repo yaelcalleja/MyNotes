@@ -13,3 +13,11 @@
 ☠️ La Trampa (Exam Hint):
 
 Nunca uses la cuenta **Root** para tareas diarias (solo para setup inicial) . Las Policies son documentos **JSON**
+- **Acceso entre cuentas →** Un **Role** en la cuenta destino con trust policy hacia la otra cuenta; el usuario hace `sts:AssumeRole` y recibe **credenciales temporales**. Nunca compartas access keys.
+- **Auditar usuarios →** **Credential Report** (lista de usuarios y estado de passwords, access keys y MFA) y **Last Accessed** (qué servicios usó cada quien, para quitar permisos de sobra = least privilege).
+
+---
+🔗 **Fuentes**
+- [Access for an IAM user in another AWS account that you own](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_common-scenarios_aws-accounts.html)
+- [Generate credential reports for your AWS account](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_getting-report.html)
+- [Refine permissions in AWS using last accessed information](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_last-accessed.html)

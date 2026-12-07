@@ -10,7 +10,11 @@
 ☠️ La Trampa (Exam Hint):
 
 - **Compliance tools -** Es muy importante saber diferenciar a CloudTrail de AWS Config, CloudTrail responde a la pregunta **quien lo hizo?** y AWS Config a **Como estaba antes de que lo cambiaran?**
+- **SCPs (Service Control Policies) -** Ponen el **máximo** de permisos de las cuentas miembro, pero **NO dan permisos** (igual necesitas IAM). Y ojo: **no afectan a la management account**.
+- **Consolidated Billing -** Una sola factura para todas las cuentas, y se suma el uso para **descuentos por volumen**, **Reserved Instances** y **Savings Plans** compartidos.
 
 ---
 🔗 **Fuentes**
 - [Tag policies](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_tag-policies.html)
+- [Service control policies (SCPs)](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html)
+- [Consolidating billing for AWS Organizations](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html)

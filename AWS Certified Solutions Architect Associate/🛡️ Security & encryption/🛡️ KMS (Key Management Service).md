@@ -24,6 +24,8 @@
 - Las keys de KMS están atadas a sus regiones por lo que, si quieres trasladar tu objeto encriptado tienes que:
 	- Tomar un snapshot del objeto encriptado (al ser un snapshot de un objeto ya con su KMS, usará la misma llave que tenía)
 	- Una vez trasladado de región el objeto necesitará que lo volvamos a encriptar con una llave nueva
+- **Key Policy -** Toda KMS key tiene su key policy, y sin permiso en la key policy las policies de IAM **no sirven de nada**. Para usar la key desde **otra cuenta** necesitas las dos: permiso en la key policy (cuenta dueña) **y** en la IAM policy (cuenta externa).
+- **El límite de 4 KB -** La API `Encrypt` solo cifra hasta **4,096 bytes**. Para archivos grandes se usa **`GenerateDataKey`**: KMS te da una data key, cifras local con ella y guardas la copia cifrada de la key junto a los datos (envelope encryption).
 
 ---
 🔗 **Fuentes**
@@ -31,3 +33,7 @@
 - [AWS KMS keys](https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html)
 - [Rotate AWS KMS keys](https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html)
 - [AWS KMS pricing](https://aws.amazon.com/kms/pricing/)
+- [Key policies in AWS KMS](https://docs.aws.amazon.com/kms/latest/developerguide/key-policies.html)
+- [Allowing users in other accounts to use a KMS key](https://docs.aws.amazon.com/kms/latest/developerguide/key-policy-modifying-external-accounts.html)
+- [Encrypt (AWS KMS API Reference)](https://docs.aws.amazon.com/kms/latest/APIReference/API_Encrypt.html)
+- [GenerateDataKey (AWS KMS API Reference)](https://docs.aws.amazon.com/kms/latest/APIReference/API_GenerateDataKey.html)

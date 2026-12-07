@@ -38,6 +38,7 @@
     - **Edge-optimized (Global):** Como usa CloudFront por detrás, tu certificado **TIENE QUE ESTAR SÍ O SÍ en `us-east-1`** (N. Virginia), sin importar en qué región de AWS viva tu API.
         
     - **Regional:** Aquí sí, el certificado debe vivir exactamente en la **misma región** que tu API Gateway.
+- **CloudFront:** Igual que el Edge-optimized, el certificado de ACM para tu distribución **tiene que estar en `us-east-1`**. (Para el tramo CloudFront → ALB, el cert del ALB vive en la región del ALB).
 
 ---
 🔗 **Fuentes**
@@ -48,3 +49,4 @@
 - [AWS Certificate Manager Pricing](https://aws.amazon.com/certificate-manager/pricing/)
 - [Set up an edge-optimized custom domain name in API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/how-to-edge-optimized-custom-domain-name.html)
 - [Set up a Regional custom domain name in API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-regional-api-custom-domain-create.html)
+- [Requirements for using SSL/TLS certificates with CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cnames-and-https-requirements.html)
