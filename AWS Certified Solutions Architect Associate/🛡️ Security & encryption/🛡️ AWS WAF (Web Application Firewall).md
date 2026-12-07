@@ -25,7 +25,7 @@
     
     - **Application Load Balancer (ALB)** (WAF Regional).
         
-    - **API Gateway** (WAF Regional o Global según el endpoint).
+    - **API Gateway** (solo REST APIs; el WAF siempre es Regional, en la misma región que la API).
         
     - **CloudFront** (WAF Global - _Best Practice para bloquear tráfico en el Edge y ahorrar costos_).
         
@@ -36,3 +36,9 @@
     - **Network Load Balancer (NLB)**: Porque el NLB es Capa 4 (TCP/UDP) y el WAF opera en Capa 7.
         
     - _Hack de arquitectura:_ Si tienes un NLB y necesitas WAF, pones el NLB apuntando a un ALB, y le asocias el WAF al ALB.
+
+---
+🔗 **Fuentes**
+- [AWS WAF](https://docs.aws.amazon.com/waf/latest/developerguide/waf-chapter.html)
+- [Use AWS WAF to protect your REST APIs in API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-control-access-aws-waf.html)
+- [Associating or disassociating protection with an AWS resource](https://docs.aws.amazon.com/waf/latest/developerguide/web-acl-associating-aws-resource.html)

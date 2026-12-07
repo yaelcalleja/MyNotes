@@ -10,3 +10,8 @@
 ☠️ La Trampa (Exam Hint):
 
 Se retira el contenido del cache y despues CloudFront vuelve a hacer la peticion del contenido a tu origen, pero ahora con el contenido actualizado.
+
+---
+🔗 **Fuentes**
+- [Invalidate files to remove content](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Invalidation.html)
+- [Pay for file invalidation](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/PayingForInvalidation.html)

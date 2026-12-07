@@ -13,3 +13,7 @@
 ☠️ La Trampa (Exam Hint):
 
 - Tienes una corporación grande que usa AD, este es tu servicio.
+
+---
+🔗 **Fuentes**
+- [What is IAM Identity Center?](https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html)

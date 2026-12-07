@@ -12,3 +12,8 @@
 
 - **Freemium vs Premium -** En el apartado anterior encontramos uno de los servicios que nos ayudan a hacer lo mismo que este servicio pero con unas consideraciones, el anterior es relativamente gratis, en cambio Secrets Manager es de paga (Cobro mensual por secreto y por llamada.
 - **RDS helper -** Cuando en el examen pregunte por una herramienta para almacenar secrets keys con integración a RDS, pensamos regularmente en esta herramienta
+
+---
+🔗 **Fuentes**
+- [Replicate AWS Secrets Manager secrets across Regions](https://docs.aws.amazon.com/secretsmanager/latest/userguide/create-manage-multi-region-secrets.html)
+- [AWS Secrets Manager pricing](https://aws.amazon.com/secrets-manager/pricing/)

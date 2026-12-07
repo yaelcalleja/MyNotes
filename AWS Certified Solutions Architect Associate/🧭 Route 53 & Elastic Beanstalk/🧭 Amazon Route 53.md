@@ -14,3 +14,9 @@
 
 - **CNAME:** Solo apunta un nombre a otro nombre (`www.google.com` a `google.com`). **NO** funciona en la raíz del dominio (el "Zone Apex", o sea `tudominio.com` sin el www).
 - **ALIAS (El ganador):** Es exclusivo de AWS. Apunta un dominio directamente a un recurso de AWS (como un Load Balancer, CloudFront o S3). **SÍ** funciona en la raíz del dominio, es más rápido y AWS no te cobra por esas consultas. ¡Siempre elige Alias si apuntas a recursos de Amazon!
+
+---
+🔗 **Fuentes**
+- [Amazon Route 53 Service Level Agreement](https://aws.amazon.com/route53/sla/)
+- [Choosing between alias and non-alias records](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resource-record-sets-choosing-alias-non-alias.html)
+- [Choosing a routing policy](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy.html)

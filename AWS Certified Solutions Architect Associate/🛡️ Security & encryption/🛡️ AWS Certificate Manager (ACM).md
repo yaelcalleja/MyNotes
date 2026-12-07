@@ -13,9 +13,9 @@
     
     - **DNS (Best Practice):** Cero fricción. Agregas un registro CNAME y te olvidas. Permite la **renovación automática**.
         
-    - **Email:** Un pobre diablo tiene que darle clic a un correo de validación cada año (nada recomendado para automatizar).
+    - **Email:** Un pobre diablo tiene que darle clic a un correo de validación en cada renovación (nada recomendado para automatizar; además AWS lo va a deprecar a lo largo de 2027).
         
-- **Tiempos de Renovación:** Los certificados de ACM duran **13 meses**. El servicio intenta renovarlos automáticamente **60 días antes** de que caduquen.
+- **Tiempos de Renovación:** Los certificados públicos de ACM ahora duran **198 días** (antes 13 meses / 395 días). El servicio intenta renovarlos automáticamente **45 días antes** de que caduquen (los viejos de 395 días, 60 días antes).
     
 
 ### 📥 Certificados Importados
@@ -38,3 +38,13 @@
     - **Edge-optimized (Global):** Como usa CloudFront por detrás, tu certificado **TIENE QUE ESTAR SÍ O SÍ en `us-east-1`** (N. Virginia), sin importar en qué región de AWS viva tu API.
         
     - **Regional:** Aquí sí, el certificado debe vivir exactamente en la **misma región** que tu API Gateway.
+
+---
+🔗 **Fuentes**
+- [AWS Certificate Manager public certificate characteristics and limitations](https://docs.aws.amazon.com/acm/latest/userguide/acm-certificate.html)
+- [Renewal for domains validated by DNS](https://docs.aws.amazon.com/acm/latest/userguide/dns-renewal-validation.html)
+- [AWS Certificate Manager email validation](https://docs.aws.amazon.com/acm/latest/userguide/email-validation.html)
+- [Amazon EventBridge support for ACM](https://docs.aws.amazon.com/acm/latest/userguide/supported-events.html)
+- [AWS Certificate Manager Pricing](https://aws.amazon.com/certificate-manager/pricing/)
+- [Set up an edge-optimized custom domain name in API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/how-to-edge-optimized-custom-domain-name.html)
+- [Set up a Regional custom domain name in API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-regional-api-custom-domain-create.html)

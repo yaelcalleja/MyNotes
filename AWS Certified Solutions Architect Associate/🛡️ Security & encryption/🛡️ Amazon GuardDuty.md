@@ -14,7 +14,7 @@
         
     - **S3 Data Events:** Comportamientos raros en tus buckets.
         
-    - **EKS Audit Logs & RDS Login Activity:** Protección para Kubernetes y bases de datos Aurora.
+    - **EKS Audit Logs & RDS Login Activity:** Protección para Kubernetes y bases de datos Aurora y RDS (PostgreSQL, MySQL, MariaDB).
         
 
 ### ⚡ Automatización y Respuesta (El flujo EDR)
@@ -24,3 +24,9 @@
 - **El flujo clásico:** GuardDuty detecta algo ➡️ manda un evento a **Amazon EventBridge** ➡️ EventBridge dispara un correo por **SNS** (para avisarte) o ejecuta una función **Lambda** (para auto-remediar).
     
 - _Ejemplo de remediación:_ La Lambda toma el evento y modifica una **NACL** para meterle un `DENY` a la IP maliciosa.
+
+---
+🔗 **Fuentes**
+- [GuardDuty foundational data sources](https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_data-sources.html)
+- [GuardDuty RDS Protection](https://docs.aws.amazon.com/guardduty/latest/ug/rds-protection.html)
+- [Amazon GuardDuty FAQs](https://aws.amazon.com/guardduty/faqs/)

@@ -23,3 +23,7 @@
     - El flujo es: **Macie ➡️ Amazon EventBridge ➡️ Lambda / SNS**.
         
     - _Ejemplo:_ La Lambda recibe la alerta y le quita los permisos públicos a ese archivo de S3 en milisegundos para evitar una fuga de datos.
+
+---
+🔗 **Fuentes**
+- [What is Amazon Macie?](https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html)

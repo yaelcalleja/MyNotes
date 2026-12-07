@@ -14,3 +14,8 @@
 
 - Las diferencias de CloudFront es que Accelerator buscara acercar tu trafico a las edge locations, pero sin buscar almacenar dicha data en la cache, se usa sobre todo para trafico TCP/UDP y que es optimo para casos donde necesites una direccion IP fija.
 - **Disaster Recovery** - Realiza health checks constantes. Si una región falla, redirige el tráfico a otra región sana en segundos, sin depender de los tiempos de actualización del caché DNS.
+
+---
+🔗 **Fuentes**
+- [How AWS Global Accelerator works](https://docs.aws.amazon.com/global-accelerator/latest/dg/introduction-how-it-works.html)
+- [Endpoints for standard accelerators in AWS Global Accelerator](https://docs.aws.amazon.com/global-accelerator/latest/dg/about-endpoints.html)

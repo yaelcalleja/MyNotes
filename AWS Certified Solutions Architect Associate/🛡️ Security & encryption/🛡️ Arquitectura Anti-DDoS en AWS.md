@@ -17,3 +17,8 @@
     - **Auto Scaling Groups (ASG):** Tu plan de emergencia. Si el tráfico sobrepasa los escudos, el ASG levanta más instancias **EC2** para absorber el golpe y mantener la app viva.
         
     - **Application Load Balancer (ALB):** Reparte ese tráfico entre tus instancias para que ninguna colapse sola.
+
+---
+🔗 **Fuentes**
+- [AWS WAF (recursos que puede proteger)](https://docs.aws.amazon.com/waf/latest/developerguide/waf-chapter.html)
+- [List of AWS resources that AWS Shield Advanced protects](https://docs.aws.amazon.com/waf/latest/developerguide/ddos-advanced-summary-protected-resources.html)

@@ -10,3 +10,7 @@
 ☠️ La Trampa (Exam Hint):
 
 Actualmente lo más usado es VPC Origins, porque en el caso de internet público, si alguien cambia los security groups de tu instancia, ALB o NLB, estará más expuesto que solo el tráfico de tu CloudFront.
+
+---
+🔗 **Fuentes**
+- [Restrict access with VPC origins](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-vpc-origins.html)

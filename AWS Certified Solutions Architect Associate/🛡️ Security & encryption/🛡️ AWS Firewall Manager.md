@@ -1,6 +1,6 @@
 - **¿Qué es?** Es un panel de control centralizado para administrar políticas de seguridad en **múltiples cuentas**.
     
-- **Regla de Oro (Examen):** Depende **100% de AWS Organizations**. Si tus cuentas no están en una Organización, Firewall Manager no sirve.
+- **Regla de Oro (Examen):** Depende **100% de AWS Organizations**. Si tus cuentas no están en una Organización, Firewall Manager no sirve. (Y además necesita **AWS Config** habilitado en las cuentas).
     
 - **Servicios que centraliza:**
     
@@ -19,3 +19,8 @@
     - Si un desarrollador crea un recurso nuevo (ej. un nuevo ALB), Firewall Manager le aplica las reglas de seguridad automáticamente.
         
     - Si alguien rompe una política (ej. abre un puerto prohibido), puede simplemente **alertar** o **auto-remediar** (borrar la regla insegura automáticamente).
+
+---
+🔗 **Fuentes**
+- [AWS Firewall Manager](https://docs.aws.amazon.com/waf/latest/developerguide/fms-chapter.html)
+- [AWS Firewall Manager prerequisites](https://docs.aws.amazon.com/waf/latest/developerguide/fms-prereq.html)

@@ -24,3 +24,7 @@ Elastic Beanstalk es
 . Solo pagas por los recursos que crea por debajo (las EC2, el Load Balancer, la base de datos).
 
 El servicio de "armado" no tiene costo extra.
+
+---
+🔗 **Fuentes**
+- [AWS Elastic Beanstalk Pricing](https://aws.amazon.com/elasticbeanstalk/pricing/)

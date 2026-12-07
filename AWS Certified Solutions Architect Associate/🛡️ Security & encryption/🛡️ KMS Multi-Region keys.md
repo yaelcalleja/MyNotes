@@ -12,3 +12,7 @@
 
 - A grandes rasgos no es ideal usar este servicio a menos que hablemos de unos casos de uso muy específicos: global client-side encryption, encryption on Global DynamoDB, Global aurora.
 - Si tenemos una DB global y queremos insertar información que no sea accesible (ni por los administradores de la cuenta) más que por las personas que tienen la llave usamos esta funcionalidad, así la encriptación se hace client side y si el cliente se mueve de locación la llave puede replicarse en esa región.
+
+---
+🔗 **Fuentes**
+- [Multi-Region keys in AWS KMS](https://docs.aws.amazon.com/kms/latest/developerguide/multi-region-keys-overview.html)
