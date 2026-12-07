@@ -22,6 +22,10 @@
     
     - Usa el modelo **WORM (Write Once, Read Many)**.
         
-    - Una vez bloqueado, **NADIE (ni el usuario root, ni un administrador)** puede borrar el respaldo o alterar su tiempo de retención.
+    - Una vez bloqueado en modo **Compliance** (y pasado el grace time), **NADIE (ni el usuario root, ni un administrador, ni AWS)** puede borrar el respaldo o alterar su tiempo de retención. En modo **Governance**, quien tenga los permisos IAM adecuados sí puede quitar el lock.
         
     - Tu mejor defensa contra ataques de **Ransomware** o errores humanos catastróficos.
+
+---
+🔗 **Fuentes**
+- [AWS Backup Vault Lock](https://docs.aws.amazon.com/aws-backup/latest/devguide/vault-lock.html)

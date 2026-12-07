@@ -32,3 +32,7 @@ Suenan igual, funcionan casi igual por debajo, pero el caso de uso es distinto:
 - **AWS MGN (Mudanza):** Es un viaje de **IDA**. Te mudas a AWS definitivamente. Es gratis por 90 días por servidor. No está pensado para regresar.
     
 - **AWS DRS (Seguro de vida):** Es de **IDA Y VUELTA**. Te vas a AWS en la emergencia (Failover) y **regresas a tu On-Premise (Failback)** cuando reparas tu site físico. Lo pagas de forma continua.
+
+---
+🔗 **Fuentes**
+- [AWS Application Migration Service FAQs](https://aws.amazon.com/application-migration-service/faqs/)

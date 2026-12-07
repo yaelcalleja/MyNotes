@@ -6,7 +6,7 @@ Migrar 200 TB no es enchilar gordinhas. Tienes 3 rutas:
     
 - **AWS Direct Connect (DX):** Más rápido y privado, pero tarda **alrededor de 1 mes** en que el proveedor instale la fibra óptica física, más un par de semanas en pasar la data.
     
-- **Familia AWS Snow (Snowball):** La ruta "Offline". Pides el dispositivo físico, copias los 200 TB en local, y lo regresas por paquetería. Toma **apenas una semana** de inicio a fin.
+- **Familia AWS Snow (Snowball):** La ruta "Offline". Pides el dispositivo físico, copias los 200 TB en local, y lo regresas por paquetería. Toma **apenas una semana** de inicio a fin. (Ojo: desde el 7 nov 2025 Snowball ya no acepta clientes nuevos; AWS recomienda DataSync o Data Transfer Terminal).
     
 
 ### Herramientas de Replicación Online (Los que usan la red)
@@ -29,3 +29,7 @@ Migrar 200 TB no es enchilar gordinhas. Tienes 3 rutas:
 3. Prendes **AWS DMS** y activas el **CDC (Change Data Capture)**.
     
 4. DMS viaja ligero por tu VPN/DX copiando _solo_ los registros nuevos que se escribieron mientras el Snowball estaba en el camión de FedEx.
+
+---
+🔗 **Fuentes**
+- [AWS Snowball Edge availability change](https://docs.aws.amazon.com/snowball/latest/developer-guide/snowball-edge-availability-change.html)

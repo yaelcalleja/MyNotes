@@ -26,3 +26,7 @@
 - **CDC (Change Data Capture):** La magia de DMS. Lee los _logs_ de transacciones en tiempo real. Permite hacer la migración con **Cero Downtime** porque replica los datos nuevos al vuelo.
     
 - **Multi-AZ en DMS:** Sirve estrictamente para **High Availability (HA)**, NO para rendimiento ni balanceo. Si tu instancia de migración crashea en medio de un copiado de 3 días, la réplica en la otra AZ entra al quite y salva el progreso.
+
+---
+🔗 **Fuentes**
+- [Working with an AWS DMS replication instance](https://docs.aws.amazon.com/dms/latest/userguide/CHAP_ReplicationInstance.html)

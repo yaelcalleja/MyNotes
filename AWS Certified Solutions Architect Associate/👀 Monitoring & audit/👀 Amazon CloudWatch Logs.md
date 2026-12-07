@@ -11,3 +11,7 @@
 ☠️ La Trampa (Exam Hint):
 
 - Como lo vimos en el apartado de la excepción, se pueden crear algunas métricas custom, sin embargo, es importante recalcar que AWS solo te brindará los básicos; uso de CPU, tráfico de red, lectura y escritura de discos, revisión de estado, etc. Pero por privacidad no te dará métricas que sean de datos delicados por ejemplo; Uso de memoria RAM, espacio libre en el disco duro, cantidad de usuarios logueados en tu app, etc. Esto es válido y se puede medir pero solo incluyéndolo con CloudWatch Agent, esa es la trampa, si te preguntan por métricas personalizadas, CloudWatch metrics no es suficiente.
+
+---
+🔗 **Fuentes**
+- [Encrypt log data in CloudWatch Logs using AWS KMS](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/encrypt-log-data-kms.html)

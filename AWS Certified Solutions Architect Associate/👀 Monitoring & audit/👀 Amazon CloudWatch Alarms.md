@@ -11,3 +11,8 @@
 ☠️ La Trampa (Exam Hint):
 
 - **Composite Alarms -** Una de los usos comunes de las alarmas es crear alarmas sobre alarmas, es decir una alarma sobre otras alarmas ya existente que con OR y AND te ayuden a recibir las alarmas solo en situaciones específicas (ej; Si una alarma me dice alto consumo de CPU y alto consumo de red, no notificar, pero si me dice alto consumo de CPU y bajo consumo de red, notificar). Esto vendrá en el exámen.
+
+---
+🔗 **Fuentes**
+- [Metrics concepts (periodos de alarmas de alta resolución)](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html)
+- [Using Amazon CloudWatch alarms](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html)

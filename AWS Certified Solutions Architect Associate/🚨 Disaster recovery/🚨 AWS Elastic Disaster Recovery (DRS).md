@@ -9,7 +9,7 @@
 
 ### RPO y RTO (Claves de Examen)
 
-- **RPO (Pérdida de datos):** De **segundos** (sub-second). Como replica en tiempo real, casi no pierdes nada.
+- **RPO (Pérdida de datos):** De **segundos**. Como replica en tiempo real, casi no pierdes nada.
     
 - **RTO (Downtime):** De **minutos**. Es lo que tarda AWS en agarrar esos discos y bootear las EC2 grandotas.
     
@@ -30,3 +30,8 @@
 - **Otra nube a AWS:** Azure/GCP se cae -> levantas en AWS.
     
 - **Failback:** Cuando tu data center físico revive, DRS te permite regresar los datos parcheados de vuelta a tus fierros (On-Premise).
+
+---
+🔗 **Fuentes**
+- [What is Elastic Disaster Recovery?](https://docs.aws.amazon.com/drs/latest/userguide/what-is-drs.html)
+- [AWS Elastic Disaster Recovery FAQs](https://aws.amazon.com/disaster-recovery/faqs/)

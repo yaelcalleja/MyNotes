@@ -32,8 +32,13 @@ Tienes dos caminos para migrar una base de datos que _ya vive_ en AWS:
 
 ### De On-Premise (PostgreSQL) hacia Aurora
 
-- Ojo: **NO existe** la integración directa nativa con S3 como en MySQL.
+- Ojo: **NO existe** el restore de un backup físico desde S3 como en MySQL (Percona), pero sí puedes subir los datos a S3 e importarlos con la extensión **`aws_s3`** de Aurora PostgreSQL.
     
 - **Opción 1:** Usar herramientas nativas como **`pg_dump`** (para extraer) y **`pg_restore`** (para importar).
     
 - **Opción 2:** Usar **AWS DMS** (lo mejor para bases de datos gordas y productivas).
+
+---
+🔗 **Fuentes**
+- [Physical migration from MySQL by using Percona XtraBackup and Amazon S3](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.Migrating.ExtMySQL.S3.html)
+- [Importing data from Amazon S3 into an Aurora PostgreSQL DB cluster](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/USER_PostgreSQL.S3Import.html)
