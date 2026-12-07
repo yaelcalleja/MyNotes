@@ -11,4 +11,10 @@
 
 ☠️ La Trampa (Exam Hint):
 
-- [colocar exam hint con skill de complementacion]
+- **¿Quién es el que más...? -** "Encontrar las URLs que generan más errores" o "las IPs que más tráfico mandan" (top-N) → **Contributor Insights**.
+- **Contenedores -** Métricas y logs de clústeres **EKS / Kubernetes** (también en **Fargate**) → **Container Insights**. Funciones Lambda → **Lambda Insights**. No los confundas con **CloudWatch Logs Insights**, que es para hacer queries a los logs.
+
+---
+🔗 **Fuentes**
+- [Use Contributor Insights to analyze high-cardinality data](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/ContributorInsights.html)
+- [Container Insights for Amazon EKS](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/ContainerInsights.html)

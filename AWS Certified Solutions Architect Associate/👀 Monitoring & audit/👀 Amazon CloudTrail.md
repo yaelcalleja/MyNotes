@@ -10,9 +10,13 @@
 
 ☠️ La Trampa (Exam Hint):
 
-- [colocar exam hint con skill de complementacion]
+- **Más de 90 días -** Si te piden guardar la auditoría por años o analizarla después, el Event history no basta (solo 90 días): crea un **Trail** que mande los logs a un **S3 bucket** y los consultas con **Athena** (o los mandas a CloudWatch Logs para alarmas). El Event history no se alarga: la respuesta siempre es el Trail.
+- **Todas las regiones / todas las cuentas -** "Auditar todo en todas las regiones y todas las cuentas de la Organization en un solo lugar" → **Organization trail** (multi-Region) creado desde la management account (o la delegated admin), todo cae en un solo bucket de S3. No es crear un trail a mano en cada cuenta y región.
+- **Logs sin manipular -** "¿Cómo pruebo que nadie modificó o borró los logs de CloudTrail?" → activa **Log file integrity validation** (digest files con SHA-256 firmados) y lo validas con la CLI. Para blindar más el bucket: MFA Delete. Si la pregunta es "quién lo hizo vs cómo estaba antes", eso está en [[👀 AWS Config]].
 
 ---
 🔗 **Fuentes**
 - [Working with CloudTrail event history](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/view-cloudtrail-events.html)
 - [Logging data events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html)
+- [Creating a trail for your AWS account](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-and-update-a-trail.html)
+- [Validating CloudTrail log file integrity](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-log-file-validation-intro.html)

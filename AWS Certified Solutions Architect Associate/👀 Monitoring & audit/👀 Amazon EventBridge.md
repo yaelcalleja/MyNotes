@@ -10,4 +10,12 @@
 
 ☠️ La Trampa (Exam Hint):
 
-- [colocar exam hint con skill de complementacion]
+- **Reaccionar a una API call -** "Avísame cuando alguien borre un Security Group / haga login como root" → regla de **EventBridge** sobre los eventos "AWS API Call via CloudTrail" (necesitas un trail activo) → SNS o Lambda.
+- **Eventos entre cuentas -** Mandas eventos al **event bus de otra cuenta**, y esa cuenta lo permite con una **resource-based policy** en su bus.
+- **Archive & Replay -** Guardas eventos en un archive y los puedes **volver a reproducir** (solo hacia el bus de origen), útil para reprocesar después de arreglar un bug.
+
+---
+🔗 **Fuentes**
+- [AWS service events delivered via AWS CloudTrail](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-service-event-cloudtrail.html)
+- [Sending and receiving events between AWS accounts in Amazon EventBridge](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-cross-account.html)
+- [Archiving and replaying events in Amazon EventBridge](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-archive.html)

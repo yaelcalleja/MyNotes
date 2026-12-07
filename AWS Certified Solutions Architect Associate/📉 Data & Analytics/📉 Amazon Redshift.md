@@ -13,9 +13,10 @@
 
 ☠️ La Trampa (Exam Hint):
 
-- [colocar exam hint con skill de complementacion]
+- **Cargar mucha data -** "Meter millones de registros desde S3 a Redshift de la forma más eficiente" → comando **COPY** (carga en paralelo desde S3, EMR, DynamoDB), **no** INSERTs uno por uno.
 
 ---
 🔗 **Fuentes**
 - [Unsupported PostgreSQL features (Redshift)](https://docs.aws.amazon.com/redshift/latest/dg/c_unsupported-postgresql-features.html)
 - [Amazon Redshift and PostgreSQL](https://docs.aws.amazon.com/redshift/latest/dg/c_redshift-and-postgres-sql.html)
+- [Use a COPY command to load data](https://docs.aws.amazon.com/redshift/latest/dg/c_best-practices-use-copy.html)

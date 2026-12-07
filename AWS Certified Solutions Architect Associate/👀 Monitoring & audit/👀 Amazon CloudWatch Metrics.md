@@ -8,6 +8,7 @@
 	- [ ] **Dimensions -** Una dimensión es un atributo de una métrica (ej; instance id, enviroment, etc.) y tenemos arriba de 30 dimensiones por métrica.
 	- [ ] **The exception -** AWS te permite crear métricas custom, lo que significa que puedes crear métricas que quieras, pero que AWS no te brindará (como el consumo de RAM por ejemplo).
 	- [ ] **Usual integrations -** Podemos crear un dashboard de nuestras métricas y podemos usar **CloudWatch metric** stream para enviar nuestras métricas directamente a Kinesis Data Firehose (o tambien software de terceros) para interactuar con nuestra data en casi tiempo real y con baja latencia.
+	- [ ] **Resolución -** EC2 manda sus métricas cada **5 min** por default; con **Detailed Monitoring** (de paga) cada **1 min**. Las custom metrics pueden ser **high-resolution** (cada **1 segundo**).
 
 ☠️ La Trampa (Exam Hint):
 
@@ -16,3 +17,5 @@
 ---
 🔗 **Fuentes**
 - [Metrics concepts](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html)
+- [Manage detailed monitoring for your EC2 instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/manage-detailed-monitoring.html)
+- [Publish custom metrics](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/publishingMetrics.html)
