@@ -1022,3 +1022,8 @@ Notas de estudio:
 
 [[EC2 Instance High Availability]]
 
+
+
+[[🗞️ AWS Well-Architected Framework]]
+
+[[🗞️ Trusted Advisor]]
