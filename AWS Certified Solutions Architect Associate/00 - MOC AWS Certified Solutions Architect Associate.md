@@ -910,8 +910,6 @@ Notas de estudio:
 
 [[🔑 S3 Pre-signed URL’s]]
 
-[[🛡️ S3 Replication Encryption]]
-
 [[🪣 S3 Storage Classes]]
 
 [[🛡️ Amazon GuardDuty]]

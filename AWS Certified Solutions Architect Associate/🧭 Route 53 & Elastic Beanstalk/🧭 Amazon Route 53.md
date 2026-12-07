@@ -1,7 +1,7 @@
-> 💡 Concepto: El "Cadenero VIP" de tu arquitectura o la Torre de Control Global. Es un servicio de DNS (Domain Name System) y registro de dominios altamente disponible. Traduce nombres legibles (https://www.google.com/search?q=yael-cybersec.com) a direcciones IP. Es el **ÚNICO** servicio de todo AWS que tiene un SLA (Acuerdo de Nivel de Servicio) del **100% de disponibilidad**.
+> 💡 Concepto: El "Cadenero VIP" de tu arquitectura o la Torre de Control Global. Es un servicio de DNS (Domain Name System) y registro de dominios altamente disponible. Traduce nombres legibles (`yael-cybersec.com`) a direcciones IP. Es el **ÚNICO** servicio de todo AWS que tiene un SLA (Acuerdo de Nivel de Servicio) del **100% de disponibilidad**.
 
 - 🌍 **Alcance (Scope)**
-	- [x] 🌐 Global (Regional)
+	- [x] 🌐 Global
 	- [ ] 🔒 AZ Locked (Atrapado en la Zona)
 - 🔑 **Keywords (Gatillos)**
 	- [ ] **Simple:** "Tómbola a ciegas". Reparte IPs sin revisar si el servidor está vivo. No tiene Health Checks.
@@ -31,3 +31,4 @@
 - [Working with private hosted zones](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/hosted-zones-private.html)
 - [Considerations when working with a private hosted zone](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/hosted-zone-private-considerations.html)
 - [What is Route 53 VPC Resolver?](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver.html)
+- [Global services (AWS Fault Isolation Boundaries)](https://docs.aws.amazon.com/whitepapers/latest/aws-fault-isolation-boundaries/global-services.html)

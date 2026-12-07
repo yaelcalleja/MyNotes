@@ -1,7 +1,7 @@
 > 💡 Concepto: El auditor de tu cuenta de AWS, te da governance, compliance y auditoria para tus servicios, los eventos se registran y duran 90 días en CloudTrail.
 
 - 🌍 **Alcance (Scope)**
-	- [x] 🌐 Global (Regional)
+	- [x] 🌐 Global (Regional) — ojo: es **regional**, el Event history guarda los eventos de la región donde pasaron
 	- [ ] 🔒 AZ Locked (Atrapado en la Zona)
 - 🔑 **Keywords (Gatillos)**
 	- [ ] **Log Auditor -** Todos los movimientos (API calls / eventos) que se hacen dentro de AWS realizados por Console, SDK, CLI y servicios de AWS, pueden ser obtenidos por medio de CloudTrail.

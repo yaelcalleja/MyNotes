@@ -22,8 +22,8 @@
 
 - Casi siempre que escuches de encryption en AWS se referirán a KMS
 - Las keys de KMS están atadas a sus regiones por lo que, si quieres trasladar tu objeto encriptado tienes que:
-	- Tomar un snapshot del objeto encriptado (al ser un snapshot de un objeto ya con su KMS, usará la misma llave que tenía)
-	- Una vez trasladado de región el objeto necesitará que lo volvamos a encriptar con una llave nueva
+	- **EBS / RDS:** Copias el snapshot a la otra región y al copiarlo eliges una KMS key **de esa región** para re-cifrarlo (si no eliges ninguna, usa la `aws/ebs` de allá). La llave vieja no viaja.
+	- **S3:** No hay snapshot; se usa replicación con una key en la región destino ([[🛡️ S3 Replication Encryption]]).
 - **Key Policy -** Toda KMS key tiene su key policy, y sin permiso en la key policy las policies de IAM **no sirven de nada**. Para usar la key desde **otra cuenta** necesitas las dos: permiso en la key policy (cuenta dueña) **y** en la IAM policy (cuenta externa).
 - **El límite de 4 KB -** La API `Encrypt` solo cifra hasta **4,096 bytes**. Para archivos grandes se usa **`GenerateDataKey`**: KMS te da una data key, cifras local con ella y guardas la copia cifrada de la key junto a los datos (envelope encryption).
 
@@ -37,3 +37,5 @@
 - [Allowing users in other accounts to use a KMS key](https://docs.aws.amazon.com/kms/latest/developerguide/key-policy-modifying-external-accounts.html)
 - [Encrypt (AWS KMS API Reference)](https://docs.aws.amazon.com/kms/latest/APIReference/API_Encrypt.html)
 - [GenerateDataKey (AWS KMS API Reference)](https://docs.aws.amazon.com/kms/latest/APIReference/API_GenerateDataKey.html)
+- [Copy an Amazon EBS snapshot](https://docs.aws.amazon.com/ebs/latest/userguide/ebs-copy-snapshot.html)
+- [Replicating encrypted objects](https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication-config-for-kms-objects.html)
