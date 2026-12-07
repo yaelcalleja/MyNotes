@@ -1,3 +1,13 @@
+---
+tags:
+  - aws
+  - cost-optimization
+aliases:
+  - Budgets
+tipo: nota
+estado: en-revision
+creada: 2026-12-07
+---
 - **¿Qué es?** Tu alarma de presupuesto. Le pones un límite de gasto (o de uso) y te avisa cuando lo pasas.
     
 - **Tipos de budget:** Cost (dinero), Usage (horas, GB, etc.), y de **Reserved Instances** y **Savings Plans** (utilization y coverage: ¿estás aprovechando lo que compraste?).
