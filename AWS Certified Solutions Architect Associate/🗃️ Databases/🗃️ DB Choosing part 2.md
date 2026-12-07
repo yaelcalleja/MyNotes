@@ -23,3 +23,10 @@
 	- Almacene graphs - 🔱 **Neptune**
 	- Almacene IoT devices info, time series data y tenga compatibilidad con Cassandra DB - 👁️ **Keyspaces**
 	- Pueda tener una IoT app, facilite operational applications y real-time analytics - ⌛ **Timestream**
+
+---
+🔗 **Fuentes**
+- [Uploading objects (tamaño máximo de objeto en S3)](https://docs.aws.amazon.com/AmazonS3/latest/userguide/upload-objects.html)
+- [Using Amazon Aurora Global Database](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database.html)
+- [What Is Amazon Neptune?](https://docs.aws.amazon.com/neptune/latest/userguide/intro.html)
+- [Change data capture for DynamoDB Streams](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Streams.html)

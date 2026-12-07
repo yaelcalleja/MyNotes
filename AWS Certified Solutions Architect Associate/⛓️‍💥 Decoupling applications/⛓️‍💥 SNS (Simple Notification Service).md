@@ -11,3 +11,7 @@
 ☠️ La Trampa (Exam Hint):
 
 - **El chalan -** Se suele usar arquitecturas donde el SNS recibe el mensaje y lo manda a un SQS para que todos lo puedan recibir y que cada quién, cuando lo necesite, le haga pull desde SQS.
+
+---
+🔗 **Fuentes**
+- [Amazon Simple Notification Service endpoints and quotas](https://docs.aws.amazon.com/general/latest/gr/sns.html)

@@ -4,7 +4,7 @@
 	- [x] 🌐 Global (Regional)
 	- [ ] 🔒 AZ Locked (Atrapado en la Zona)
 - 🔑 **Keywords (Gatillos)**
-	- [ ] **Timer needed -** Cuando usemos lambda para ejecutar cualquier código tenemos que considerar que lambda no puede durar más de 15 min ejecutándose.
+	- [ ] **Timer needed -** Cuando usemos lambda para ejecutar cualquier código tenemos que considerar que lambda no puede durar más de 30 min ejecutándose (antes eran 15 min; el examen todavía puede decir 15).
 	- [ ] **On demand feature -** Solo se ejecutará (y pagarás) cuando lambda sea invocado, de otra forma no se mantendrá en ejecución (principal diferencia con una instancia EC2).
 	- [ ] **Benefits -** Integrado a los distintos servicios de AWS, con capacidad de correr muchos lenguajes de programación, fácil de monitorear con CloudWatch, fácil obtención de mayores recursos por función.
 	- [ ] **Reserved Concurrency -** Le dices el límite de funciones lambda a AWS y funcionará como una válvula de presión frente a tus apps, limitando la cantidad de funciones disponibles.
@@ -13,6 +13,12 @@
 
 ☠️ La Trampa (Exam Hint):
 
-- Si tu app requiere más de 15 min de ejecución, entonces Lambda **NO** es la solución.
+- Si tu app requiere más de 30 min de ejecución (15 min en preguntas viejas), entonces Lambda **NO** es la solución.
 - Si tu app requiere arriba de 10 GB para su ejecución, entonces Lambda **NO** es la solución.
 - Si tu app necesita de un archivo mayor a 10 GB, entonces Lambda **NO** es la solución.
+
+---
+🔗 **Fuentes**
+- [Lambda quotas](https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html)
+- [Configure Lambda function timeout](https://docs.aws.amazon.com/lambda/latest/dg/configuration-timeout.html)
+- [Improving startup performance with Lambda SnapStart](https://docs.aws.amazon.com/lambda/latest/dg/snapstart.html)

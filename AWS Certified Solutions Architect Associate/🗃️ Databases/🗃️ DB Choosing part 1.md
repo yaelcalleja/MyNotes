@@ -11,10 +11,14 @@
 	- [ ] **Data Warehouse -** Redshift (OLAP), Athena y EMR
 	- [ ] **Search -** OpenSearch (JSON) para texto libre y búsquedas no estructuradas.
 	- [ ] **Graphs -** Amazon Neptune para desplegar relaciones entre la data.
-	- [ ] **Ledger -** Amazon Quantum Ledger Database para una lista de transacciones.
+	- [ ] **Ledger -** Amazon Quantum Ledger Database para una lista de transacciones. (Ojo: QLDB terminó su soporte el 31/07/2025; AWS recomienda migrar a Aurora PostgreSQL).
 	- [ ] **Time Series -** Amazon Timestream
 
 ☠️ La Trampa (Exam Hint):
 
 - Si en el examen necesitas una DB que tenga un schema (Como se ve tu data, cual es su forma, etc) que evolucione rápidamente, entonces debemos pensar en DynamoDB
 - Al hablar de DynamoDB si el examen dice que la carga puede pasar de unas pocas acciones 1000 por ejemplo a 1,000,000 de transacciones en menos de un minuto entonces provisioned mode **NO** es la mejor opción.
+
+---
+🔗 **Fuentes**
+- [¿Qué es Amazon QLDB? (aviso de fin de soporte)](https://docs.aws.amazon.com/es_es/qldb/latest/developerguide/what-is.html)

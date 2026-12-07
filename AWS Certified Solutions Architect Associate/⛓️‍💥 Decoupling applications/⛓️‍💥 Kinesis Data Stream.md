@@ -15,4 +15,10 @@
 ☠️ La Trampa (Exam Hint):
 
 - Este servicio tiene que venir a tu mente en cuanto escuches en el examen “información en tiempo real”.
-- La data se retiene desde que se subió hasta 365 días, tiene la capacidad para “re-procesar” la data por los consumers, no puedes borrar la data de Kinesis hasta que expire, hasta 10 MiB de data, la data se ordena garantizando el mismo “Partition ID”
+- La data se retiene desde que se subió hasta 365 días, tiene la capacidad para “re-procesar” la data por los consumers, no puedes borrar la data de Kinesis hasta que expire, hasta 10 MiB de data, la data se ordena garantizando el mismo “Partition Key” (mismo key → mismo shard → mismo orden)
+
+---
+🔗 **Fuentes**
+- [Quotas and limits (Kinesis Data Streams)](https://docs.aws.amazon.com/streams/latest/dev/service-sizes-and-limits.html)
+- [Amazon Kinesis Data Streams terminology and concepts](https://docs.aws.amazon.com/streams/latest/dev/key-concepts.html)
+- [Choose the right mode to stream in](https://docs.aws.amazon.com/streams/latest/dev/how-do-i-size-a-stream.html)

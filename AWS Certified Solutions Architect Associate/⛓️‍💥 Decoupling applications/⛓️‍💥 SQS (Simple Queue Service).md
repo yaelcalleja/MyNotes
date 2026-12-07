@@ -15,3 +15,7 @@
 
 - Cuando en el examen se habla acerca de una arquitectura frágil, que se satura, que pierde datos cuando hay picos de tráfico, etc. Usualmente estamos hablando de que necesita decouple application e inmediatamente pensamos en SQS.
 - Cada mensaje dentro de SQS tiene un timeout, es decir, que cuando alguien jala el mensaje, por ese tiempo de timeout será invisible para los demás, pero al finalizar ese tiempo se regresará a la queue.
+
+---
+🔗 **Fuentes**
+- [Amazon SQS message quotas](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/quotas-messages.html)

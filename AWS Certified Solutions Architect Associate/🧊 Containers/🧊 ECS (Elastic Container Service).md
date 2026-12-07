@@ -9,4 +9,9 @@
 
 ☠️ La Trampa (Exam Hint):
 
-- Cuando el examen hable de tener dos (o más) contenedores en una misma instancia EC2 pero con permisos diferentes pensamos en configurar la Task Definition para usar el **Network Mode: awsvpc**
+- Cuando el examen hable de tener dos (o más) contenedores en una misma instancia EC2 pero con permisos de red diferentes (cada task con su propia ENI y Security Group) pensamos en configurar la Task Definition para usar el **Network Mode: awsvpc**. Si los permisos son de IAM (uno lee S3 y otro no), eso va en el **ECS Task Role** de cada task.
+
+---
+🔗 **Fuentes**
+- [Allocate a network interface for an Amazon ECS task](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/task-networking-awsvpc.html)
+- [Amazon ECS task IAM role](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/task-iam-roles.html)

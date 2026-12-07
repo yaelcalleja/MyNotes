@@ -20,7 +20,11 @@
 
 ☠️ La Trampa (Exam Hint):
 
-- **NO TIENE SSH:** Como es un servicio gestionado, **nunca** puedes entrar por consola al servidor. Si necesitas SSH, debes usar EC2.
+- **NO TIENE SSH:** Como es un servicio gestionado, **nunca** puedes entrar por consola al servidor. Si necesitas SSH, debes usar EC2. (Única excepción: **RDS Custom**, solo para Oracle y SQL Server, sí te deja entrar al sistema operativo).
 - **Multi-AZ vs Read Replicas:**
 	- **Multi-AZ:** Es **Síncrono** (Sync). Se usa para **Disaster Recovery** (Alta Disponibilidad).
 	- **Read Replicas:** Es **Asíncrono** (Async). Se usa para **Escalabilidad** (Mejorar rendimiento de lectura).
+
+---
+🔗 **Fuentes**
+- [Amazon RDS Custom](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-custom.html)

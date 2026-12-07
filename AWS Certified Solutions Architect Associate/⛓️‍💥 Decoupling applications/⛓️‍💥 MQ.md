@@ -14,3 +14,8 @@ La ÚNICA vez que vas a elegir Amazon MQ como respuesta correcta, es si el probl
 
 1. _"La empresa usa actualmente protocolos estándar de la industria como MQTT o AMQP."_
 2. _"El tiempo de migración es corto y la empresa **no quiere / no puede reescribir el código** de su aplicación existente."_
+
+---
+🔗 **Fuentes**
+- [What is Amazon MQ?](https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/welcome.html)
+- [Using Amazon MQ for ActiveMQ](https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/working-with-activemq.html)

@@ -8,3 +8,7 @@
 	- [ ] **TTL -** Time To Live, es una fecha de expiración para la data en tu DB, tu decides si colocarla y su duración (En el examen se usa mucho con el manejo de web session).
 	- [ ] **Dynamo for Backups -** Con esta herramienta también puedes realizar tus backups. Tienes dos opciones, continuous backup using point-in-time recovery, dónde cada recovery crea una nueva tabla y se usan los últimos 35 días para tu backup o On-demand backups dónde se puede hacer un backup entero y retenerlo hasta que tu lo borres.
 	- [ ] **S3 integration -** Dynamo también tiene la capacidad de exportar tus tablas a S3 o de importar desde S3 cualquier archivo del tipo CSV, DynamoDB JSON o ION
+
+---
+🔗 **Fuentes**
+- [Change data capture for DynamoDB Streams](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Streams.html)
