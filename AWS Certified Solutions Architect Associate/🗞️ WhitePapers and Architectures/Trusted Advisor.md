@@ -19,7 +19,7 @@ creada: 2026-10-30
 - No necesitas instalar agentes ni configurar nada interno; él solito revisa tu cuenta.
     
 
-## Las 5 Categorías que evalúa (¡Ojo: NO son los 6 pilares!)
+## Las 6 Categorías que evalúa (¡Ojo: NO son los 6 pilares!)
 
 - **1. Cost Optimization (Optimización de Costos):**
     
@@ -51,6 +51,8 @@ creada: 2026-10-30
         
     - _Nota:_ Si llegas al límite, puedes pedir un aumento en la consola de **Service Quotas**.
         
+- **6. Operational Excellence:** La categoría más nueva. Revisa buenas prácticas de operación (ej. logging activado, configuración de recursos).
+        
 
 ## El Secreto del Examen: Los Support Plans (Planes de Soporte)
 
@@ -64,7 +66,7 @@ En el examen SIEMPRE te van a preguntar por qué un usuario no puede ver todos l
             
         - Security Groups (puertos específicos sin restricción).
             
-        - IAM Use (mínimo crear un usuario IAM).
+        - AWS STS global endpoint usage (antes aquí estaba _IAM Use_).
             
         - MFA on Root Account.
             
@@ -74,7 +76,7 @@ En el examen SIEMPRE te van a preguntar por qué un usuario no puede ver todos l
             
     - **NO** tienes acceso a la API ni a automatizaciones completas.
         
-- **Business, Enterprise On-Ramp & Enterprise Support Plan (Los Pro):**
+- **Business, Enterprise On-Ramp & Enterprise Support Plan (Los Pro):** (Ojo: desde el 1 ene 2027 Developer, Business y Enterprise On-Ramp se descontinúan y pasan a **Business Support+**).
     
     - Desbloquean **TODOS los checks** completos de las 5 categorías (**Full Checks**).
         
@@ -96,3 +98,9 @@ En el examen SIEMPRE te van a preguntar por qué un usuario no puede ver todos l
     - **Trusted Advisor** detecta el **recurso técnico ocioso** (ej. un EBS desconectado o una EC2 al 2% de CPU) para que lo borres o achiques.
         
     - **Cost Explorer** te muestra gráficas financieras del **dinero gastado** en el tiempo y hace pronósticos (_forecasting_) de tu factura.
+
+---
+🔗 **Fuentes**
+- [AWS Trusted Advisor](https://docs.aws.amazon.com/awssupport/latest/user/trusted-advisor.html)
+- [AWS Trusted Advisor check reference](https://docs.aws.amazon.com/awssupport/latest/user/trusted-advisor-check-reference.html)
+- [Service limits (Trusted Advisor)](https://docs.aws.amazon.com/awssupport/latest/user/service-limits.html)
