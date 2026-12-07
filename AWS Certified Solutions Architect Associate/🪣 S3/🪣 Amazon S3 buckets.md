@@ -10,6 +10,8 @@
 	- [ ] **Versioning -** Se tiene que activar al nivel del bucket y nos permite actualizar archivos dentro del bucket y al mismo tiempo mantener la version anterior de ese mismo archivo.
 	- [ ] **Unique names** - Cada bucket debe tener un nombre único a lo largo de todo el mundo.
 	- [ ] **Buckets capacity** - Infinita. Tamaño máximo por objeto : **50 TB** (antes 5 TB, cambió en dic 2025).
+	- [ ] **Block Public Access -** Viene **activado por default** en los buckets nuevos y **le gana** a cualquier bucket policy o ACL que intente hacer algo público. Se configura a nivel organización, cuenta, bucket o access point. (Si tu sitio web estático no carga → revisa esto).
+	- [ ] **Strong consistency -** Después de un PUT o DELETE, la siguiente lectura ya ve el cambio (**strong read-after-write consistency**), sin costo extra.
 
 ☠️ La Trampa (Exam Hint):
 
@@ -26,3 +28,5 @@
 - [General purpose bucket naming rules](https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucketnamingrules.html)
 - [Requirements and considerations for replication](https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication-requirements.html)
 - [What does Amazon S3 replicate?](https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication-what-is-isnot-replicated.html)
+- [Blocking public access to your Amazon S3 storage](https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html)
+- [What is Amazon S3? (data consistency model)](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html#ConsistencyModel)
