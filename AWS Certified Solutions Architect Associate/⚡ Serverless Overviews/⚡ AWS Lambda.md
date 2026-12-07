@@ -16,9 +16,15 @@
 - Si tu app requiere más de 30 min de ejecución (15 min en preguntas viejas), entonces Lambda **NO** es la solución.
 - Si tu app requiere arriba de 10 GB para su ejecución, entonces Lambda **NO** es la solución.
 - Si tu app necesita de un archivo mayor a 10 GB, entonces Lambda **NO** es la solución.
+- **Concurrencia:** Por default **1,000 ejecuciones simultáneas por región** (compartidas entre todas tus funciones). Si se acaban → **throttling**. Por eso existe la Reserved Concurrency.
+- **Lambda dentro de una VPC:** Para salir a internet necesita una subnet privada con **NAT Gateway**; ponerla en una subnet pública NO le da internet.
+- **Memoria = CPU:** Configuras de **128 MB a 10,240 MB**, y el CPU crece en proporción a la memoria (más RAM = más rápida).
 
 ---
 🔗 **Fuentes**
 - [Lambda quotas](https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html)
 - [Configure Lambda function timeout](https://docs.aws.amazon.com/lambda/latest/dg/configuration-timeout.html)
 - [Improving startup performance with Lambda SnapStart](https://docs.aws.amazon.com/lambda/latest/dg/snapstart.html)
+- [Understanding Lambda function scaling](https://docs.aws.amazon.com/lambda/latest/dg/lambda-concurrency.html)
+- [Enable internet access for VPC-connected Lambda functions](https://docs.aws.amazon.com/lambda/latest/dg/configuration-vpc-internet.html)
+- [Configure Lambda function memory](https://docs.aws.amazon.com/lambda/latest/dg/configuration-memory.html)

@@ -14,8 +14,13 @@
 ☠️ La Trampa (Exam Hint):
 
 - Cuando en el examen se habla acerca de una arquitectura frágil, que se satura, que pierde datos cuando hay picos de tráfico, etc. Usualmente estamos hablando de que necesita decouple application e inmediatamente pensamos en SQS.
-- Cada mensaje dentro de SQS tiene un timeout, es decir, que cuando alguien jala el mensaje, por ese tiempo de timeout será invisible para los demás, pero al finalizar ese tiempo se regresará a la queue.
+- Cada mensaje dentro de SQS tiene un timeout, es decir, que cuando alguien jala el mensaje, por ese tiempo de timeout será invisible para los demás, pero al finalizar ese tiempo se regresará a la queue. (Visibility timeout: default **30 s**, máximo **12 h**; si tu proceso tarda más, súbelo o el mensaje se procesa dos veces).
+- **FIFO Queue:** Orden estricto y **exactly-once**. Límite de **300 mensajes/s** (3,000 con batching) por API; con high throughput mode sube mucho más. Si el examen pide orden + sin duplicados → FIFO.
+- **Long Polling:** El consumer espera hasta **20 s** a que llegue un mensaje en vez de preguntar a lo loco → menos respuestas vacías y menos costo.
+- **Retención:** Default **4 días**, máximo **14 días**.
 
 ---
 🔗 **Fuentes**
 - [Amazon SQS message quotas](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/quotas-messages.html)
+- [Amazon SQS FIFO queues](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-fifo-queues.html)
+- [Amazon SQS short and long polling](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-short-and-long-polling.html)

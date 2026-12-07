@@ -10,7 +10,8 @@
 
 ☠️ La Trampa (Exam Hint):
 
-- [colocar exam hint con skill de complementacion]
+- **El escenario de App Runner:** "Desplegar una web app o API desde una imagen de contenedor o código fuente, **sin saber de infraestructura**, con HTTPS, balanceo y auto scaling incluidos" → App Runner (vs ECS/EKS donde tú armas el clúster).
+- **Ojo:** ya no acepta clientes nuevos; si en la vida real te toca, AWS recomienda **ECS Express Mode**. En preguntas viejas del examen puede seguir saliendo como respuesta.
 
 ---
 🔗 **Fuentes**

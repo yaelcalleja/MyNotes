@@ -24,7 +24,11 @@
 - **Multi-AZ vs Read Replicas:**
 	- **Multi-AZ:** Es **Síncrono** (Sync). Se usa para **Disaster Recovery** (Alta Disponibilidad).
 	- **Read Replicas:** Es **Asíncrono** (Async). Se usa para **Escalabilidad** (Mejorar rendimiento de lectura).
+- **RDS Proxy:** Pool de conexiones compartidas. Si muchas Lambdas (o picos de tráfico) saturan la base con conexiones, o quieres failovers más rápidos → **RDS Proxy**.
+- **Cifrar una DB que ya existe:** No se puede activar después. Sacas un **snapshot**, haces una **copia cifrada** del snapshot y restauras una DB nueva desde ella.
 
 ---
 🔗 **Fuentes**
 - [Amazon RDS Custom](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-custom.html)
+- [Amazon RDS Proxy](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-proxy.html)
+- [Encrypting Amazon RDS resources](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html)
