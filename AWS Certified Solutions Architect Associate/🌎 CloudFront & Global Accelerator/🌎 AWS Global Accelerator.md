@@ -6,7 +6,7 @@
 - 🔑 **Keywords (Gatillos)**
 
 - [ ] **Unicast IP -** La tradicional, un servidor tiene una dirección IP y en caso de haber un segundo, ese también tiene una dirección IP distinta al anterior y para enviar información a ellos, necesitamos conocer sus direcciones IP.
-- [ ] **Anycast IP -** La forma con la que Global Accelerator trabaja**,** todos los servidores comparten la misma dirección IP, pero el cliente es enrutado al servidor mas próximo a su ubicación.
+- [ ] **Anycast IP -** La forma con la que Global Accelerator trabaja, todos los servidores comparten la misma dirección IP, pero el cliente es enrutado al servidor mas próximo a su ubicación.
 - [ ] **2 Static Anycast IPs -** Para tu aplicación se te concederán 2 Anycast IP’s que enrutan a la edge location mas próxima y las edge locations reenvían el trafico por las redes privadas de AWS.
 - [ ] **Targets -** Elastic IP, EC2 instances, ALB, NLB.
 

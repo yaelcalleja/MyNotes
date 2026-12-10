@@ -37,3 +37,6 @@ desktop.ini
 
 # Reportes técnicos generados por agentes (solo locales)
 docs/REPORTE-*.md
+
+/Sondeo SAA-C03.md
+/.obsidian/app.json
