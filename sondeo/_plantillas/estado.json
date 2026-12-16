@@ -1,0 +1,22 @@
+{
+  "tema": "slug-del-tema",
+  "actualizado": "AAAA-MM-DD",
+  "intervalos_dias": { "1": 2, "2": 7, "3": 21, "4": 60 },
+  "objetivos": [
+    {
+      "id": "slug-corto-del-objetivo",
+      "descripcion": "Lo que el alumno debe poder hacer, en una frase con verbo observable",
+      "evidencia": "Qué tendría que producir el alumno en un escenario nuevo para demostrarlo",
+      "depende_de": [],
+      "origen": "sondeo P3",
+      "caja": 0,
+      "ensenado": null,
+      "leccion": null,
+      "proxima_evaluacion": null,
+      "ultima_evaluacion": null,
+      "solo": null,
+      "dominado": false,
+      "historial": []
+    }
+  ]
+}
