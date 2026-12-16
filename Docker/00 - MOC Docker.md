@@ -16,4 +16,6 @@ Indice del tema a profundidad de docker
 
 # Sección: Contenedores
 - [[03 - Contenedores]]
-- 
+
+# Sección: Extras
+- [[11 - Artefactos|artifacts]]

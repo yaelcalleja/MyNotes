@@ -25,12 +25,15 @@ Mapa completo de como funciona el *CI/CD* y sus aplicaciones.
 ## Sección: Seguridad
 -  [[04 - Candado y llave (Public keys and Private keys)]]
 - [[09 - Secretos y permisos]]
+- [[10 - Supply Chain]]
 
 ## Sección: Continuos Integration (CI)
 - [[07 - Continuous Integration (CI)]]
+- [[11 - Artefactos]]
 
 ## Sección: Contiuous Deployment (CD)
 - [[08 - Continuous deployment (CD)]]
+- [[11 - Artefactos]]
 
 ## Sección: Adicionales
 - [[YAML|YAML Language]]
