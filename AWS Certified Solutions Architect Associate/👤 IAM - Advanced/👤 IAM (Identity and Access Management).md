@@ -15,6 +15,7 @@
 Nunca uses la cuenta **Root** para tareas diarias (solo para setup inicial) . Las Policies son documentos **JSON**
 - **Acceso entre cuentas →** Un **Role** en la cuenta destino con trust policy hacia la otra cuenta; el usuario hace `sts:AssumeRole` y recibe **credenciales temporales**. Nunca compartas access keys.
 - **Auditar usuarios →** **Credential Report** (lista de usuarios y estado de passwords, access keys y MFA) y **Last Accessed** (qué servicios usó cada quien, para quitar permisos de sobra = least privilege).
+- Los SDK y la CLI buscan credenciales en un **orden fijo** (la "cadena de proveedores de credenciales"): primero los parámetros del código, luego las variables de entorno, luego el archivo `~/.aws/credentials`, y **casi al final** el rol de la instancia
 
 ---
 🔗 **Fuentes**

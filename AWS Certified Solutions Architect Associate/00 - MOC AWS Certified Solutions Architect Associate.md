@@ -882,6 +882,8 @@ Notas de estudio:
 
 [[👤 Control Tower]]
 
+[[👤 IAM Access Analyzer]]
+
 [[🛡️ KMS (Key Management Service)]]
 
 [[🛡️ KMS Multi-Region keys]]

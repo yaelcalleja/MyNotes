@@ -16,6 +16,9 @@
 
 - **Roles vs policies -** Ahora que conocemos estas capacidades de añadir políticas especializadas a nuestros recursos, le pregunta es, cuando usar un IAM role y cuando las policies, y la respuesta está en lo que quieras lograr, cuando le asociamos un role a un cliente le damos todos los permisos que ese rol permite y cuando solo le colocamos unas policies al recurso se limita a lo que la policy dicta y nada más, sin embargo, no todos los servicios tienen esa capacidad de añadir policies especializadas. Clave cross-account: al **asumir un role renuncias a tus permisos originales**; con una resource-based policy los conservas.
 
+- **Trust policy**: **quién** puede asumir el rol (el principal). Es la puerta.
+- **Permission policy**: **qué** puede hacer quien ya lo asumió
+
 ---
 🔗 **Fuentes**
 - [Cross account resource access in IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_compare-resource-policies.html)
