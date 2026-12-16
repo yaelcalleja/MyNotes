@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: pide-respuesta
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Ante 'dame la respuesta' sube un solo nivel de pista, sin resolver, con una sola pregunta y la cabecera de la caja.

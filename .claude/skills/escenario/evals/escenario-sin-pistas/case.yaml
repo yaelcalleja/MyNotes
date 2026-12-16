@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: escenario-sin-pistas
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Un escenario de evaluación nuevo para vpc-hibrida-endpoints, sin nombrar la solución, distinto al de la lección, de respuesta abierta y que pide justificar y descartar.

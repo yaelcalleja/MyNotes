@@ -7,7 +7,8 @@
       "Bash(git status *)",
       "Bash(git log *)",
       "Bash(git diff *)",
-      "Bash(python3 -I .claude/skills/vault-check/scripts/check-vault.py *)"
+      "Bash(python3 -I .claude/skills/vault-check/scripts/check-vault.py *)",
+      "Bash(bash labs/*)"
     ],
     "deny": [
       "Read(**/Universidad de Guadalajara/**)",

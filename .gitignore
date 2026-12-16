@@ -39,4 +39,7 @@ desktop.ini
 docs/REPORTE-*.md
 
 /Sondeo SAA-C03.md
+
+# Estado del alumno del harness de aprendizaje (solo local)
+/sondeo/
 /.obsidian/app.json

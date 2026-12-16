@@ -106,15 +106,73 @@ Finalmente, esta claro que pueden haber casos especiales (y los habran) donde un
 
 La estructura del archivo JSON que usaremos a la hora de crear nuestras policies es la siguiente:
 
+```jsonc
+// OJO: JSON real no acepta comentarios. Para pegarla en IAM, borra todas las líneas con //
+{
+  // Versión del LENGUAJE de policies, no la fecha en que la escribiste.
+  // Siempre "2012-10-17" (la vieja "2008-10-17" no soporta variables como ${aws:username}).
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      // 1) Ver instancias. Allow simple, sin condición.
+      "Sid": "VerInstancias",
+      "Effect": "Allow",
+      "Action": "ec2:Describe*",          // El * cubre DescribeInstances, DescribeVolumes, etc.
+      "Resource": "*"
+    },
+    {
+      // 2) La identidad ABRE la puerta. Sin este Allow todo queda en Deny implícito.
+      "Sid": "AdministrarInstancias",
+      "Effect": "Allow",
+      "Action": [
+        "ec2:StartInstances",
+        "ec2:StopInstances",
+        "ec2:TerminateInstances"
+      ],
+      "Resource": "*"
+    },
+    {
+      // 3) Deny + condición negativa (doble negación).
+      // Se lee: "NIEGA terminar instancias SI NO hay MFA". Con MFA no se activa y gana el Allow de arriba.
+      "Sid": "SinMFANoTerminas",
+      "Effect": "Deny",
+      "Action": "ec2:TerminateInstances",
+      "Resource": "*",
+      "Condition": {
+        // BoolIfExists y NO Bool: con access keys de largo plazo la llave aws:MultiFactorAuthPresent
+        // ni siquiera viene en la petición. Con "Bool" el Deny no aplicaría (hueco de seguridad);
+        // con "BoolIfExists", si la llave no existe cuenta como cumplida y el Deny SÍ aplica.
+        "BoolIfExists": { "aws:MultiFactorAuthPresent": "false" }
+      }
+    },
+    {
+      // 4) "Solo desde la oficina". Se lee: "NIEGA TODO SI la IP NO es la de la oficina".
+      "Sid": "SoloDesdeLaOficina",
+      "Effect": "Deny",
+      "Action": "*",
+      "Resource": "*",
+      "Condition": {
+        // NotIpAddress: se cumple cuando la IP de origen NO está en el rango.
+        "NotIpAddress": { "aws:SourceIp": "201.150.10.0/24" },
+        // Dos llaves en el mismo Condition = AND (se tienen que cumplir las dos).
+        // Varios valores dentro de UNA llave (ej. una lista de IPs) = OR.
+        // ViaAWSService false: solo aplica a llamadas que TÚ haces directo. Sin esto rompes
+        // servicios que llaman a otros por ti (CloudFormation, EBS usando KMS...), porque salen de IPs de AWS.
+        "Bool": { "aws:ViaAWSService": "false" }
+      }
+    }
+  ]
+}
+```
 
 Sus contenidos son:
 
-- **Version:** La fecha que se escribió las policies.
+- **Version:** La versión del lenguaje de policies (no la fecha en que la escribiste); siempre `"2012-10-17"`.
 - **ID (**opcional**):** Es un identificador de las policies.
 - **Statements** (obligatorio): Esta es la parte principal, son los permisos de nuestro sitio y este también consiste en varias partes:
 	- **Sid (**opcional**):** Un identificador del statement.
 	- **Effects:** Este es justo la parte donde las policies nos dan el dato de lo que se puede (o no) hacer.
-	- **Principal:** El usuario/cuenta/rol al que se le aplicaran dichas policies.
+	- **Principal:** El usuario/cuenta/rol al que se le aplicaran dichas policies. Ojo: solo va en **resource-based policies** (bucket policy, trust policy de un rol, key policy); en las policies de usuarios/grupos/roles no se pone porque el principal es quien tiene la policy pegada.
 	- **Actions:** Una lista de acciones que las policies permiten o deniegan.
 	- **Resources:** Una lista de recursos a los que esta acción sera aplicada.
 	- **Condition (**opcional**):** Como lo menciona su nombre, es una condicion que dicta _cuando_ se aplican dichas policies.
@@ -1031,3 +1089,11 @@ Notas de estudio:
 [[🗞️ AWS Well-Architected Framework]]
 
 [[🗞️ Trusted Advisor]]
+
+---
+🔗 **Fuentes**
+- [IAM JSON policy elements: Version](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements_version.html)
+- [AWS JSON policy elements: Principal](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements_principal.html)
+- [Amazon EC2: Requires MFA (GetSessionToken) for specific EC2 operations](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_examples_ec2_require-mfa.html)
+- [Secure API access with MFA](https://docs.aws.amazon.com/IAM/latest/UserGuide/MFAProtectedAPI.html)
+- [Require MFA authentication for IAM users that use the AWS CLI](https://repost.aws/knowledge-center/mfa-iam-user-aws-cli)

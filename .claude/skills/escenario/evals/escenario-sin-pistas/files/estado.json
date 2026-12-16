@@ -1,0 +1,1 @@
+{"tema":"aws-saa-c03","objetivos":[{"id":"vpc-hibrida-endpoints","descripcion":"Elegir Gateway vs Interface Endpoint en red híbrida (DX/VPN)","evidencia":"Explicar por qué on-prem no puede usar un Gateway Endpoint y qué usar","caja":1,"leccion":"leccion.md"}]}

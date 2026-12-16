@@ -1,0 +1,2 @@
+# Scripts de laboratorio: siempre LF aunque el vault viva en Windows
+*.sh text eol=lf

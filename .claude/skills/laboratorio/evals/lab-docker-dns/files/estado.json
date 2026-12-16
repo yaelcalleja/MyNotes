@@ -1,0 +1,1 @@
+{"tema":"docker","objetivos":[{"id":"docker-redes-dns","descripcion":"Explicar y configurar resolución de nombres entre contenedores","evidencia":"Dos contenedores se resuelven por nombre; explica por qué en la bridge por defecto no","caja":0}]}

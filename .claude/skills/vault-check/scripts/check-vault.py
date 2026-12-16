@@ -25,12 +25,12 @@ from urllib.parse import unquote
 SKIP_DIRS = {".git", ".obsidian", ".smart-env", ".trash", ".claude"}
 # Carpetas cuyo contenido no se lee (privadas): sus nombres sí cuentan como destinos de enlace
 PRIVATE_DIRS = {"Universidad de Guadalajara"}
-# Carpetas con marcadores a propósito: no se validan sus enlaces
-NO_SCAN_DIRS = {"templates"}
+# Carpetas con marcadores a propósito o del harness: no se validan sus enlaces
+NO_SCAN_DIRS = {"templates", "sondeo", "labs"}
 # Subcarpetas exentas de la regla "emoji de carpeta": cada nota usa su propio emoji
 EMOJI_EXEMPT = {"🏗️ Solution Architectures (Esquema)"}
 # Carpetas de primer nivel que no son dominios de conocimiento
-HARNESS_DIRS = {"docs", "task", "templates"} | PRIVATE_DIRS
+HARNESS_DIRS = {"docs", "templates", "sondeo", "labs"} | PRIVATE_DIRS
 
 WIKILINK = re.compile(r"(!?)\[\[([^\]]*?)\]\]")
 MDLINK = re.compile(r"(!?)\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")

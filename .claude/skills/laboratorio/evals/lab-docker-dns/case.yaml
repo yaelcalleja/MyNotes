@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: lab-docker-dns
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Crea un lab romper-y-arreglar de red bridge de Docker con los cuatro archivos, check real y teardown idempotente, sin solución en el README.

@@ -14,7 +14,8 @@
 
 ☠️ La Trampa (Exam Hint):
 
-- **Roles vs policies -** Ahora que conocemos estas capacidades de añadir políticas especializadas a nuestros recursos, le pregunta es, cuando usar un IAM role y cuando las policies, y la respuesta está en lo que quieras lograr, cuando le asociamos un role a un cliente le damos todos los permisos que ese rol permite y cuando solo le colocamos unas policies al recurso se limita a lo que la policy dicta y nada más, sin embargo, no todos los servicios tienen esa capacidad de añadir policies especializadas. Clave cross-account: al **asumir un role renuncias a tus permisos originales**; con una resource-based policy los conservas.
+- **Roles vs policies -** Ahora que conocemos estas capacidades de añadir políticas especializadas a nuestros recursos, le pregunta es, cuando usar un IAM role y cuando las policies, y la respuesta está en lo que quieras lograr, cuando le asociamos un role a un cliente le damos todos los permisos que ese rol permite y cuando solo le colocamos unas policies al recurso se limita a lo que la policy dicta (más los permisos que ya tenía tu cuenta por defecto; tus policies + resourse-based policy = permisos totales) y nada más, sin embargo, no todos los servicios tienen esa capacidad de añadir policies especializadas. Clave cross-account: al **asumir un role renuncias a tus permisos originales**; con una resource-based policy los conservas.
+- Si el escenario necesita **usar recursos de las dos cuentas al mismo tiempo**, la respuesta es una **resource-based policy**. Si solo necesita operar **dentro** de la otra cuenta, sirve asumir un rol.
 
 - **Trust policy**: **quién** puede asumir el rol (el principal). Es la puerta.
 - **Permission policy**: **qué** puede hacer quien ya lo asumió
