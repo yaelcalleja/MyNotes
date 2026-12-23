@@ -18,6 +18,8 @@ Proposito: registro del sondeo de AWS Solutions Architect Associate (SAA-C03) he
 1. Sabe la mecanica de las piezas, pero no siempre conecta la palabra clave del enunciado con el servicio (cifrado, ASG health checks, fan-out).
 2. Cuando duda entre dos opciones desempata buscando la palabra que confirma, no la que elimina. Trabajar tecnica de descarte.
 3. Capas que "recortan" en lugar de "sumar" (SCP, permissions boundary) estan olvidadas.
+4. (evaluador 2026-12-21) Idea equivocada persistente: asocia rol / resource-based policy con "manejar contraseñas". Aparece en re-sondeo P18, simulación P4 y evaluación del 2026-12-21, después de marcarse cerrada en la tutoría del 2026-12-16. Relacionado: confunde "llave" KMS con credencial o archivo local.
+5. (evaluador 2026-12-22) Reconoce en opción múltiple lo que no recupera en respuesta abierta: los 4 objetivos IAM cerrados en simulaciones fallaron en escenario abierto 5-6 días después. Cuando transfiere, copia la forma del ejemplo enseñado (operador BoolIfExists) en lugar del principio.
 
 ## Diagnostico por carpeta
 
@@ -86,7 +88,54 @@ Proposito: registro del sondeo de AWS Solutions Architect Associate (SAA-C03) he
 - Siguiente: Seccion 2 KMS y duenos.
 
 
+### Re-sondeo DR (2026-12-17) - PAUSADO (2026-12-22, se prioriza reenseñar IAM tras evaluación fallida)
+Objetivo: `dr-estrategias-rpo-rto`. El sondeo original solo tocó DR en P17-P19, así que se hace uno corto para calibrar: RPO/RTO base, las 4 estrategias y requisito -> servicio.
+
+| # | Subparte | Resultado | Nota |
+|---|---|---|---|
+| D1 | RPO vs RTO en requisito de negocio | Acierto | Snapshot nocturno incumple RPO 15 min; distingue datos vs tiempo |
+| D2 | Elegir estrategia por costo mínimo + RTO holgado | Acierto con duda | Eligió Pilot Light, pero dice no recordar bien Warm Standby ni Multi-Site |
+| D3 | Warm Standby vs Pilot Light (atender de inmediato) | No cuenta | Respondió B (correcta) copiando la sugerencia del placeholder de Claude Code (ya desactivada); se repregunta en abierto |
+
+Verificación previa (docs AWS, 2026-12-17):
+- El whitepaper de DR no da cifras de RPO/RTO por estrategia; solo dice "near zero" o "greater than zero". Pilot light: los servidores de app están "switched off" y no atiende sin una acción previa. Warm standby: copia "fully functional" a escala reducida que atiende tráfico de inmediato.
+- Aurora Global: replicación "typically under a second", RPO de failover "typically measured in seconds", RTO "in the order of minutes" (whitepaper: promoción < 1 min). Switchover planeado: RPO 0. La regla de examen "RPO 1 s / RTO < 1 min" es una aproximación.
+- DRS (Elastic Disaster Recovery): AWS lo clasifica como pilot light; la doc no publica cifras de RPO/RTO.
+- DynamoDB global tables: multi-activo, last-writer-wins, RPO "low or zero".
+
 ## Bitácora
 ### 2026-12-16 - migración al harness
 - Archivo movido de la raíz del vault a `sondeo/aws-saa-c03/sondeo.md`. Las lagunas del diagnóstico pasaron a objetivos en `estado.json`.
 - Objetivos de la Sección 1 (Capas IAM) y de la tutoría IAM del 2026-12-16 quedan en caja 1 con evaluación el 2026-12-18. El resto en caja 0 (laguna, sin enseñar).
+
+### 2026-12-21 - evaluación `iam-capas-interseccion` (evaluador)
+- Resultado: fallado, SOLO preestructural. Caja 1, próxima evaluación 2026-12-23.
+- Escenario: rol con AdministratorAccess en cuenta miembro; `sqs:SendMessage` cortado por el permissions boundary (no incluye sqs) y `kms:ScheduleKeyDeletion` cortado por un Deny explícito en la SCP de la OU; propuesta de añadir Allow en el rol y en la OU; misma acción KMS desde la management account.
+- Evidencia: atribuyó los dos fallos a "la llave ubicada dentro del repositorio... será la primera que lee AWS" y propuso "retirar esa llave del directorio". No nombró boundary, SCP ni intersección; no distinguió Deny implícito de explícito; no aplicó la excepción de la management account (respondió que también fallaría).
+- Contraste: la Sección 1 (2026-12-11) se marcó CERRADA con la regla "identidad abre, techos cierran, Deny explícito mata todo" y "en qué cuenta estoy". Cinco días después la regla no aparece en un caso con la config a la vista. No hay contrato de lección (`leccion: null`), así que el contraste es contra `sondeo.md`.
+- Posible patrón (pendiente de repetirse para pasarlo a transversales): lee "llave" de KMS como credencial o archivo local que AWS "lee primero"; se parece a la cadena de credenciales del SDK (re-sondeo P3).
+
+### 2026-12-21 - evaluación `iam-rol-vs-resource-based` (evaluador)
+- Resultado: fallado, SOLO uniestructural. Caja 1, próxima evaluación 2026-12-23.
+- Escenario: Lambda en Siniestros (A) mueve fotos a un bucket de Peritaje (B) y borra el original en A; B exige "solo depositar"; propuesta de asumir rol en B.
+- Evidencia a favor: "al usar un role, el usuario pierde sus permisos para asumir los del role" (mecanismo correcto) y elige bucket policy en B.
+- Evidencia en contra: pone "un permissions boundary que delimite a A" en el diseño de B (un boundary se adjunta a una identidad de su propia cuenta; lo que limita a "solo depositar" es la acción que concede la bucket policy). Descarta el rol porque "nos haría manejar contraseñas innecesarias", que es la idea equivocada del sondeo y contradice su propio punto 1. No nombra el ARN del rol de ejecución de la Lambda como principal ni menciona que ese rol también necesita el Allow en su identity policy en A.
+- Contraste: la tutoría del 2026-12-16 dio por cerrado "rol asumido vs resource-based". El mecanismo de perder permisos sí se sostuvo; la creencia de "contraseñas" no desapareció. Sin archivo de lección (`leccion: null`).
+
+### 2026-12-22 - evaluación `iam-deny-condicion-negativa` (evaluador)
+- Resultado: fallado, SOLO multiestructural. Caja 1, próxima evaluación 2026-12-24.
+- Escenario: bucket `nomina-recibos` que solo debe aceptar operaciones por `vpce-0a1b2c`, incluidos admins con AdministratorAccess; revisar un Allow + `StringEquals aws:SourceVpce`, escribir el statement correcto y predecir qué pasa con una petición sin la llave.
+- Evidencia a favor: "no hay un deny explícito... una cuenta que ya tiene ciertos permisos (como la de administrador) puede hacer cualquier movimiento incluso sin pertenecer a la VPC". Justifica bien por qué el Allow no obliga.
+- Evidencia en contra: el statement usa `Deny` con `BoolIfExists` sobre `aws:SourceVpce` con valor `vpce-0a1b2c`: operador booleano sobre una llave de texto y sin negación (no deniega "lo que no es" el endpoint). En el punto 3 cree que, si la llave no viene, la condición "ni siquiera es evaluada" y no aplica; con operador negativo o `...IfExists`, la llave ausente hace que la condición se cumpla y el Deny aplique.
+- Contraste: la tutoría del 2026-12-16 cerró `BoolIfExists` y la simulación corrigió "Deny con SecureTransport false". Se transfirió la mitad (usar Deny) y la forma del operador del caso enseñado, pero no el principio de la condición negativa ni el comportamiento con llave ausente.
+- Posible patrón: copia el operador del ejemplo de la lección a un caso con otro tipo de llave.
+
+### 2026-12-22 - evaluación `iam-control-tower-identity-center` (evaluador)
+- Resultado: fallado, SOLO uniestructural. Caja 1, próxima evaluación 2026-12-24.
+- Escenario: cadena de ópticas, 20 cuentas que nacen con las mismas reglas y registro central; login con el AD de oficinas centrales sin copia del directorio ni contraseñas en la nube; grupo `DBA-Norte` con admin solo en 3 cuentas.
+- Evidencia: "usamos control tower, ahí aplicamos nuestras reglas para que cada cuenta se genere con esa configuracion". No recuerda los nombres (Account Factory; "algo de pool") ni la parte de identidad: no aparecen Identity Center, AD Connector ni permission sets. Pidió darla por fallida.
+- Contraste: la tutoría del 2026-12-16 marcó cerrado Control Tower (landing zone + Account Factory) y la simulación ronda 2 acertó Account Factory e Identity Center + AD Connector en formato de opciones. En respuesta abierta, seis días después, solo queda Control Tower como "estandarizar cuentas". El acierto en opción múltiple fue reconocimiento, no recuerdo.
+
+### 2026-12-22 - cierre de la tanda (evaluador)
+- 4 evaluados, 0 aprobados. Todos los objetivos IAM de caja 1 regresan a caja 1 (próximas: capas y rol el 2026-12-23; deny y Control Tower el 2026-12-24).
+- Señal general: lo que la Fase 3 marcó como CERRADO se apoyaba en simulaciones de opción múltiple. En respuesta abierta no se sostiene. Recomendación al profesor: comprobar cada caja con escenario abierto antes de cerrarla.

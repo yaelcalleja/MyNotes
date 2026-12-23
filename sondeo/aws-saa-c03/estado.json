@@ -1,6 +1,6 @@
 {
   "tema": "aws-saa-c03",
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-22",
   "intervalos_dias": {
     "1": 2,
     "2": 7,
@@ -17,11 +17,18 @@
       "caja": 1,
       "ensenado": "2026-12-16",
       "leccion": null,
-      "proxima_evaluacion": "2026-12-18",
-      "ultima_evaluacion": null,
-      "solo": null,
+      "proxima_evaluacion": "2026-12-23",
+      "ultima_evaluacion": "2026-12-21",
+      "solo": "preestructural",
       "dominado": false,
-      "historial": []
+      "historial": [
+        {
+          "fecha": "2026-12-21",
+          "solo": "preestructural",
+          "resultado": "fallado",
+          "escenario": "Rol etl-nocturno con AdministratorAccess en cuenta miembro: sqs:SendMessage denegado (boundary sin sqs) y kms:ScheduleKeyDeletion denegado (Deny en SCP de la OU); propuesta de Allow en rol y OU; misma accion KMS en management account"
+        }
+      ]
     },
     {
       "id": "iam-rol-vs-resource-based",
@@ -34,11 +41,18 @@
       "caja": 1,
       "ensenado": "2026-12-16",
       "leccion": null,
-      "proxima_evaluacion": "2026-12-18",
-      "ultima_evaluacion": null,
-      "solo": null,
+      "proxima_evaluacion": "2026-12-23",
+      "ultima_evaluacion": "2026-12-21",
+      "solo": "uniestructural",
       "dominado": false,
-      "historial": []
+      "historial": [
+        {
+          "fecha": "2026-12-21",
+          "solo": "uniestructural",
+          "resultado": "fallado",
+          "escenario": "Lambda en Siniestros (A) mueve fotos a bucket de Peritaje (B) y borra el original en A; B exige solo depositar; propuesta de asumir rol en B"
+        }
+      ]
     },
     {
       "id": "iam-deny-condicion-negativa",
@@ -49,11 +63,18 @@
       "caja": 1,
       "ensenado": "2026-12-16",
       "leccion": null,
-      "proxima_evaluacion": "2026-12-18",
-      "ultima_evaluacion": null,
-      "solo": null,
+      "proxima_evaluacion": "2026-12-24",
+      "ultima_evaluacion": "2026-12-22",
+      "solo": "multiestructural",
       "dominado": false,
-      "historial": []
+      "historial": [
+        {
+          "fecha": "2026-12-22",
+          "solo": "multiestructural",
+          "resultado": "fallado",
+          "escenario": "Bucket nomina-recibos: obligar acceso solo por vpce-0a1b2c, incluidos admins; revisar Allow + StringEquals aws:SourceVpce, escribir el statement correcto y predecir peticion sin la llave"
+        }
+      ]
     },
     {
       "id": "iam-control-tower-identity-center",
@@ -64,11 +85,18 @@
       "caja": 1,
       "ensenado": "2026-12-16",
       "leccion": null,
-      "proxima_evaluacion": "2026-12-18",
-      "ultima_evaluacion": null,
-      "solo": null,
+      "proxima_evaluacion": "2026-12-24",
+      "ultima_evaluacion": "2026-12-22",
+      "solo": "uniestructural",
       "dominado": false,
-      "historial": []
+      "historial": [
+        {
+          "fecha": "2026-12-22",
+          "solo": "uniestructural",
+          "resultado": "fallado",
+          "escenario": "Cadena de opticas: 20 cuentas estandarizadas con registro central, login con AD on-prem sin copia del directorio en la nube, grupo DBA-Norte admin en 3 cuentas"
+        }
+      ]
     },
     {
       "id": "kms-requisito-servicio",
